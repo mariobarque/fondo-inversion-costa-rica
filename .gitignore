@@ -1,0 +1,9 @@
+# Datos locales y documentos originales
+/boletines/
+/*/* \[*\]/
+/.venv/
+__pycache__/
+/*.csv
+*.tmp
+*.part
+*.pyc

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fondos CR · Comparador de fondos de inversión</title>
+  <link rel="stylesheet" href="./estilos.css">
+  <script defer src="./fondos.js"></script>
+  <script defer src="./proyeccion.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <strong class="marca"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#00695b"/><path d="M6 21V16H10V21ZM13 21V11H17V21ZM20 21V6H24V21Z" fill="#fff"/></svg> Fondos CR</strong>
+    <span id="corte"></span>
+  </div></header>
+  <main class="wrap">
+    <h1>Compará fondos de inversión</h1>
+    <p>Explorá cuánto rindieron, cuánto cobran y cómo varió su valor. Empezá por la moneda en la que pensás invertir.</p>
+    <p id="estado" role="status">Cargando indicadores…</p>
+    <div hidden id="panel">
+      <nav aria-label="Herramientas">
+        <button id="verComparador" aria-pressed="true">Comparar fondos</button>
+        <button id="verSimulador" aria-pressed="false">Proyectar mi inversión</button>
+      </nav>
+      <section id="simulador" class="card" hidden>
+        <h2>¿Cuánto podría acumular?</h2>
+        <p>Probá con el rendimiento histórico del fondo o, si hay datos suficientes, con supuestos para su cartera actual. Tus montos no salen del navegador.</p>
+        <form id="plan">
+          <div class="campos">
+            <label>Moneda
+              <select id="divisa"><option value="CRC">Colones (CRC)</option><option value="USD">Dólares (USD)</option></select>
+            </label>
+            <label class="doble">Fondo y serie<select id="producto"></select></label>
+            <label>Base de la proyección<select id="historia"></select></label>
+            <label>Inversión inicial<input id="inicial" type="number" min="0" step="any" required></label>
+            <label>Aporte mensual<input id="mensual" type="number" min="0" step="any" required></label>
+            <label>Plazo en años (1–50)<input id="anios" type="number" min="1" max="50" value="10" required></label>
+          </div>
+          <div id="escenario" hidden>
+            <strong>Supuestos de rendimiento anual (%)</strong>
+            <p id="pesos"></p>
+            <div id="tasas" class="campos"></div>
+            <p id="tasaCartera" aria-live="polite"></p>
+            <small>La composición puede cambiar. Los costos de los ETF y las diferencias al seguir un índice pueden reducir el rendimiento. No se estiman cambios de moneda.</small>
+          </div>
+          <p id="condiciones"></p>
+          <details id="distribucion"><summary>Ver las inversiones del fondo</summary><div id="carteraPlan"></div></details>
+          <div id="riesgoPlan" class="riesgo-fondo"></div>
+          <details id="costos">
+            <summary>Costos y supuestos</summary>
+            <p id="administracion"></p>
+            <div class="campos">
+              <label class="doble">¿Qué gastos ya descuenta el rendimiento?
+                <select id="baseGastos">
+                  <option value="neto">Todos los gastos del fondo</option>
+                  <option value="admin">Solo administración</option>
+                  <option value="bruto">Ninguno (rendimiento bruto)</option>
+                </select>
+              </label>
+              <label>Gastos totales anuales (%)<input type="number" id="gastos" min="0" max="100" step="any" placeholder="Sin dato oficial"></label>
+              <label>Entrada por aporte (%)<input type="number" id="entrada" min="0" max="100" step="any" required></label>
+              <label>Salida al retirar (%)<input type="number" id="salida" min="0" max="100" step="any" value="0" required></label>
+              <label>Otros cargos anuales externos (%)<input type="number" id="externos" min="0" max="100" step="any" value="0" required></label>
+            </div>
+            <p>Los gastos totales incluyen administración. Si elegís una tasa bruta y no conocés el total, se usa únicamente la comisión de administración publicada. Los cargos externos son adicionales, por ejemplo, la custodia que cobra tu intermediario.</p>
+            <p id="reglaSalida"></p>
+          </details>
+        </form>
+        <p id="alerta" role="status"></p>
+        <div id="resultado" hidden>
+          <div class="resumen" aria-live="polite">
+            <div><span id="tituloSaldo"></span><strong id="saldoFinal"></strong></div>
+            <div>Tu aporte total<strong id="aportado"></strong></div>
+            <div>Ganancia o pérdida neta<strong id="ganancia"></strong></div>
+            <div>Cargos descontados aparte<strong id="cargos"></strong></div>
+          </div>
+          <p id="supuestos"></p>
+          <div class="leyenda"><span>━ Saldo al retirar</span><span>┄ Aportes acumulados</span></div>
+          <svg id="curva" role="img" aria-label="Evolución anual del saldo y los aportes. Usá el control de año para consultar los valores."></svg>
+          <label id="inspector"><output id="lectura" for="anioVista"></output>
+            <input type="range" min="0" id="anioVista" aria-label="Año de la proyección">
+          </label>
+          <small>Estimación nominal con reinversión, aportes al final de cada mes y tasa constante. No predice el mercado ni contempla inflación, impuestos personales o variaciones cambiarias.</small>
+        </div>
+      </section>
+      <div id="comparador">
+      <form id="filtros">
+        <label>Buscar<input type="search" id="buscar" placeholder="Fondo, código o serie"></label>
+        <label>Moneda<select id="Moneda"><option value="">Ambas monedas</option></select></label>
+        <label>Administradora<select id="SAFI"><option value="">Todas las SAFI</option></select></label>
+        <label>Tipo<select id="Tipo"><option value="">Todos los tipos</option></select></label>
+        <label>Objetivo<select id="Objetivo"><option value="">Todos los objetivos</option></select></label>
+        <button type="reset">Limpiar filtros</button>
+      </form>
+      <section class="card">
+        <div class="head"><h2>Rendimiento y riesgo</h2>
+          <div id="periodos" role="group" aria-label="Plazo del rendimiento"></div>
+        </div>
+        <p id="ayuda"></p>
+        <div class="head">
+          <div class="leyenda"><span>● Colones</span> <span>◆ Dólares</span></div>
+          <label>Comparar con
+            <select id="eje">
+              <option value="VolatilidadValorAnualizadaPct">Volatilidad anualizada</option>
+              <option value="ComisionAdministracionActivoPct">Comisión de administración</option>
+              <option value="CaidaMaxValorPct">Magnitud de la caída máxima</option>
+            </select>
+          </label>
+        </div>
+        <div id="grafico"><svg id="mapa" aria-label="Diagrama de dispersión. Los mismos valores están en la tabla."></svg>
+          <div id="tooltip" hidden></div>
+        </div>
+        <small id="cobertura"></small>
+      </section>
+      <section class="card lista">
+        <div class="head"><h2>Todos los fondos</h2><strong id="total" aria-live="polite"></strong></div>
+        <p>Seleccioná un fondo para ver su ficha. Tocá los encabezados para ordenar. La escala de 1 a 7 mide cuánto varió el valor de la participación, no la solvencia.</p>
+        <div class="scroll" tabindex="0" role="region" aria-label="Tabla de fondos">
+          <table><thead><tr id="columnas"></tr></thead><tbody id="filas"></tbody></table>
+        </div>
+        <p id="vacio" hidden>No hay coincidencias. Probá con otros filtros.</p>
+      </section>
+      <details class="card"><summary>Cómo interpretar los datos</summary>
+        <p>Una serie es una clase del mismo fondo y puede tener otra comisión o rendimiento. Cada punto representa una fila de la tabla. Un guion indica que no hay un dato comparable, no que sea cero.</p>
+        <p>El rendimiento a 12 meses es el total publicado. Para 3, 5 y 10 años estimamos una tasa anual compuesta con un rendimiento de 12 meses por año. Los cortes pueden diferir unos días. Los valores no se convierten entre monedas.</p>
+        <p>La volatilidad mide la variación del valor de la participación. La caída máxima mide cuánto bajó desde un máximo previo. Ambas usan el historial diario disponible, que varía por fondo, sin ajustar por distribuciones. No equivalen al riesgo de perder el capital.</p>
+        <p>La escala visual es orientativa, no una calificación oficial. Los niveles 2 a 7 comienzan en 0,5 %, 2 %, 5 %, 10 %, 15 % y 25 % de volatilidad anualizada. El nivel 1 está por debajo de 0,5 %. Un nivel bajo no garantiza que puedas retirar el dinero ni que el fondo pueda pagar sus deudas.</p>
+        <p>La comisión sobre activo neto no representa todos los costos. No la restés automáticamente del rendimiento publicado. Las notas de riesgo dependen de la escala y la calificadora; no garantizan resultados.</p>
+      </details>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">Proyecto independiente con datos de <a href="https://www.sugeval.fi.cr/">SUGEVAL</a> y <a href="https://www.fondoscostarica.com/estadisticas/">CAFI</a>. No es asesoría financiera. El rendimiento pasado no garantiza resultados futuros.</footer>
+  <dialog id="ficha" aria-labelledby="nombre">
+    <form method="dialog"><button aria-label="Cerrar ficha">Cerrar ×</button></form>
+    <small id="identidad"></small><h2 id="nombre"></h2>
+    <button id="proyectar">Proyectar con este fondo</button>
+    <h3>¿En qué invierte?</h3>
+    <div id="carteraFicha"></div>
+    <div id="riesgoFicha" class="riesgo-fondo"></div>
+    <details id="notaOficial"><summary>Ver calificación de la agencia</summary><p></p></details>
+    <h3>Rendimiento por plazo</h3><div id="barras"></div>
+    <small>3, 5 y 10 años: rendimiento anual compuesto estimado.</small>
+    <dl id="detalle"></dl><p id="notas"></p>
+  </dialog>
+</body>
+</html>

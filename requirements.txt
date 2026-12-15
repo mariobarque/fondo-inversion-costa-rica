@@ -1,0 +1,5 @@
+beautifulsoup4
+openpyxl
+playwright
+requests
+xlrd
