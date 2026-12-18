@@ -192,34 +192,49 @@ function dibujarProyeccion() {
   const curva = porId("curva");
   curva.replaceChildren();
   const ancho = curva.clientWidth, alto = curva.clientHeight;
+  if (!ancho || !alto) return;
   const anios = proyeccion.length - 1;
   const max = Math.max(...proyeccion.map(p => Math.max(p.saldo, p.aportado))) || 1;
-  const X = i => 14 + (ancho - 28) * i / anios;
-  const Y = v => alto - 32 - (alto - 52) * (v / max);
+  const X = i => 16 + (ancho - 32) * i / anios;
+  const Y = v => alto - 34 - (alto - 54) * (v / max);
   function trazo(tipo, attrs, texto = "") {
     const nodo = document.createElementNS("http://www.w3.org/2000/svg", tipo);
     for (const [k,v] of Object.entries(attrs)) nodo.setAttribute(k, v);
     nodo.textContent = texto;
     curva.append(nodo);
+    return nodo;
   }
+  const defs = trazo("defs", {});
+  const grad = document.createElementNS("http://www.w3.org/2000/svg", "linearGradient");
+  grad.setAttribute("id", "curvaGrad");
+  grad.setAttribute("x1", "0"); grad.setAttribute("y1", "0");
+  grad.setAttribute("x2", "0"); grad.setAttribute("y2", "1");
+  const s1 = document.createElementNS("http://www.w3.org/2000/svg", "stop");
+  s1.setAttribute("offset", "0%"); s1.setAttribute("stop-color", "#0a6c5d"); s1.setAttribute("stop-opacity", "0.18");
+  const s2 = document.createElementNS("http://www.w3.org/2000/svg", "stop");
+  s2.setAttribute("offset", "100%"); s2.setAttribute("stop-color", "#0a6c5d"); s2.setAttribute("stop-opacity", "0.01");
+  grad.append(s1, s2);
+  defs.append(grad);
   for (let i = 0; i <= 4; i++) {
     const y = Y(max * (i / 4));
-    trazo("line", {x1:X(0), x2:X(anios), y1:y, y2:y, stroke:"#dce5e8"});
+    trazo("line", {x1:X(0), x2:X(anios), y1:y, y2:y, stroke:"#e4ecef"});
   }
   const etiquetas = Math.min(anios, ancho < 520 ? 4 : 8);
   for (let i = 0; i <= etiquetas; i++) {
     const a = Math.round(anios * i / etiquetas);
-    trazo("text", {x:X(a), y:alto-9, "text-anchor":"middle"}, a ? `+${a}` : "Hoy");
+    trazo("text", {x:X(a), y:alto-10, "text-anchor":"middle"}, a ? `+${a}a` : "Hoy");
   }
+  const puntosSaldo = proyeccion.map((p,i) => `${X(i)},${Y(p.saldo)}`).join(" ");
+  trazo("polygon", {points:`${X(0)},${Y(0)} ${puntosSaldo} ${X(anios)},${Y(0)}`, fill:"url(#curvaGrad)"});
   for (const k of ["saldo","aportado"]) {
     const puntos = proyeccion.map((p,i) => `${X(i)},${Y(p[k])}`).join(" ");
     trazo("polyline", {points:puntos, fill:"none", stroke:k === "saldo" ? "var(--verde)" : "var(--azul)",
-      "stroke-width":3, "stroke-dasharray":k === "saldo" ? "none" : "6 5"});
+      "stroke-width":3, "stroke-linecap":"round", "stroke-linejoin":"round", "stroke-dasharray":k === "saldo" ? "none" : "6 5"});
   }
   const i = porId("anioVista").valueAsNumber, punto = proyeccion[i];
-  trazo("line", {x1:X(i), x2:X(i), y1:10, y2:Y(0), stroke:"var(--suave)"});
-  trazo("circle", {cx:X(i), cy:Y(punto.saldo), r:5, fill:"var(--verde)"});
-  trazo("circle", {cx:X(i), cy:Y(punto.aportado), r:4, fill:"var(--azul)"});
+  trazo("line", {x1:X(i), x2:X(i), y1:12, y2:Y(0), stroke:"var(--sutil)", "stroke-dasharray":"3 3"});
+  trazo("circle", {cx:X(i), cy:Y(punto.saldo), r:5.5, fill:"var(--verde)", stroke:"#fff", "stroke-width":2});
+  trazo("circle", {cx:X(i), cy:Y(punto.aportado), r:4.5, fill:"var(--azul)", stroke:"#fff", "stroke-width":2});
   porId("lectura").textContent = `${i ? "Año " + i : "Hoy"} · Saldo: ${dinero(punto.saldo)} · Aportado: ${dinero(punto.aportado)}`;
 }
 

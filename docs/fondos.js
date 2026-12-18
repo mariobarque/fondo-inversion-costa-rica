@@ -4,6 +4,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE CAPITAL DE RIESGO SENIOR PARA INFRAESTRUCTURA EN COSTA RICA BAC - CAF-AM I",
     "Codigo": "FI-000000377",
     "Serie": "",
+    "ISIN": null,
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "CAPITAL DE RIESGO",
     "Objetivo": "INGRESO",
@@ -16,11 +17,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": null,
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "CRAAF-",
     "Calificadora": "CALIFICADORA DE RIESGO PACIFIC CREDIT RATING S.A.",
     "FechaCalificacion": "2026-05-22",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": null,
     "RendimientoTotal12mPct": null,
+    "RendimientoLiquido12mPct": null,
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -33,6 +37,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": null,
     "CorteActivo": null,
+    "Cuentas": "",
+    "ActivoNetoFondoMilesCRC": null,
+    "ActivoNetoFondoMilesMoneda": "",
+    "ActivoNetoSerieMilesMoneda": null,
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -47,6 +55,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION IMPULSO C BAC CREDOMATIC",
     "Codigo": "SAJCPcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -59,11 +68,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.2",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "En el fondo los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de tres días hábiles contados a partir de la solicitud, siempre que dicha solicitud se realice antes de la hora de corte establecida actualmente. Cuando las solicitudes de reembolso superen un 10% del activo neto en un día, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% de activo neto, pueden ser liquidadas en un plazo máximo de 15 días hábiles. Las solicitudes deben atenderse por orden de presentación.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.39",
     "RendimientoTotal12mPct": "2.52",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.1282,
     "AnualizadoEstimado5aPct": 3.4865,
     "AnualizadoEstimado10aPct": 3.2729,
@@ -76,6 +88,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "2478",
+    "ActivoNetoFondoMilesCRC": "67315055",
+    "ActivoNetoFondoMilesMoneda": 67315055,
+    "ActivoNetoSerieMilesMoneda": "67315055",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 98.9433,
@@ -90,6 +106,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION IMPULSO D BAC CREDOMATIC",
     "Codigo": "SAJCP$FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -102,11 +119,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.85",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "En el fondo los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de tres días hábiles contados a partir de la solicitud, siempre que dicha solicitud se realice antes de la hora de corte establecida actualmente. En el caso de que el fondo mantenga inversiones en activos internacionales, el plazo máximo no podrá superar cinco días hábiles. Si la orden de reembolso es recibida un día previo a días no hábiles bursátiles, el valor de la participación incorporará el precio del día de la orden de reembolso, así como el devengo de intereses efectivos, comisiones de administración y otros gastos e ingresos periódicos de los días no hábiles bursátiles inmediatos posteriores. Cuando las solicitudes de reembolso superen un 10% del activo neto en un día, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% de activo neto, pueden ser liquidadas en un plazo máximo de 15 días hábiles. Las solicitudes deben atenderse por orden de presentación.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.05",
     "RendimientoTotal12mPct": "2.9",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.3361,
     "AnualizadoEstimado5aPct": 2.8474,
     "AnualizadoEstimado10aPct": 2.2753,
@@ -119,6 +139,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "3981",
+    "ActivoNetoFondoMilesCRC": "190855735",
+    "ActivoNetoFondoMilesMoneda": 428475,
+    "ActivoNetoSerieMilesMoneda": "428475",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 95.4091,
@@ -133,6 +157,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION MILLENNIUM BAC CREDOMATIC",
     "Codigo": "FI-000000063",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -145,11 +170,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.5",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "En el fondo los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de 10 días hábiles contados a partir de la solicitud, siempre que dicha solicitud se realice antes de la hora de corte. Cuando las solicitudes de reembolso superen un 10% del activo neto en un día, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% de activo neto, pueden ser liquidadas en un plazo máximo de 15 días hábiles. Las solicitudes deben atenderse por orden de presentación.",
     "Calificacion": "AArv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "2",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 13.2074,
     "AnualizadoEstimado5aPct": 6.344,
     "AnualizadoEstimado10aPct": 6.502,
@@ -162,6 +190,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.05",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "2616",
+    "ActivoNetoFondoMilesCRC": "26429540",
+    "ActivoNetoFondoMilesMoneda": 59335,
+    "ActivoNetoSerieMilesMoneda": "59335",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 69.2169,
@@ -176,6 +208,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POSIBLE BAC CREDOMATIC",
     "Codigo": "FI-000000336",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -188,11 +221,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "En el fondo los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de 10 días hábiles contados a partir de la solicitud, siempre que dicha solicitud se realice antes de la hora corte. Cuando las solicitudes de reembolso superen un 10% del activo neto en un día, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% de activo neto, pueden ser liquidadas en un plazo máximo de 15 días hábiles. Las solicitudes deben de atenderse por orden de presentación.",
     "Calificacion": "AA+rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "0.21",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 7.6763,
     "AnualizadoEstimado5aPct": 2.9577,
     "AnualizadoEstimado10aPct": "",
@@ -205,6 +241,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1678",
+    "ActivoNetoFondoMilesCRC": "14289132",
+    "ActivoNetoFondoMilesMoneda": 32079,
+    "ActivoNetoSerieMilesMoneda": "32079",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 58.2874,
@@ -219,6 +259,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION PROPOSITO BAC CREDOMATIC",
     "Codigo": "SAJINGcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -231,11 +272,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "En el fondo los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de 10 días hábiles contados a partir de la solicitud, siempre que dicha solicitud se realice antes de la hora de corte. Cuando las solicitudes de reembolso superen un 10% del activo neto en un día, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% de activo neto, pueden ser liquidadas en un plazo máximo de 15 días hábiles. Las solicitudes deben atenderse por orden de presentación.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "5.33",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 5.1772,
     "AnualizadoEstimado5aPct": 4.468,
     "AnualizadoEstimado10aPct": 5.9487,
@@ -248,6 +292,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": "0.25",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1085",
+    "ActivoNetoFondoMilesCRC": "9275292",
+    "ActivoNetoFondoMilesMoneda": 9275292,
+    "ActivoNetoSerieMilesMoneda": "9275292",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -262,6 +310,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION SIN FRONTERAS BAC CREDOMATIC",
     "Codigo": "SAJING$FI",
     "Serie": "",
+    "ISIN": "CRBACSFH0016",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -274,11 +323,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-6.79",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 0.6561,
     "AnualizadoEstimado5aPct": 1.0704,
     "AnualizadoEstimado10aPct": 2.4547,
@@ -291,6 +343,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "176",
+    "ActivoNetoFondoMilesCRC": "4602472",
+    "ActivoNetoFondoMilesMoneda": 10333,
+    "ActivoNetoSerieMilesMoneda": "10333",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 87.9122,
@@ -305,6 +361,7 @@ window.fondosCR = [
     "Fondo": "BCR FONDO DE INVERSION INMOBILIARIO",
     "Codigo": "BCRINMOB$FI",
     "Serie": "",
+    "ISIN": "CRBCRSFL0011",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -317,11 +374,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.4",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "A+.cr (POS)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-10",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "25.35",
+    "RendimientoLiquido12mPct": "0.64",
     "AnualizadoEstimado3aPct": 5.1405,
     "AnualizadoEstimado5aPct": 2.9736,
     "AnualizadoEstimado10aPct": 4.4731,
@@ -334,6 +394,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "11.23",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1489",
+    "ActivoNetoFondoMilesCRC": "138878793",
+    "ActivoNetoFondoMilesMoneda": 311786,
+    "ActivoNetoSerieMilesMoneda": "311786",
     "OcupacionPorAreaPct": 82.2312,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -348,6 +412,7 @@ window.fondosCR = [
     "Fondo": "BCR FONDO DE INVERSION INMOBILIARIO DEL COMERCIO Y LA INDUSTRIA (FCI)",
     "Codigo": "BCRINMOCOMINDFI",
     "Serie": "",
+    "ISIN": "CRBCRSFL0029",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -360,11 +425,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.8",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "A+.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "7.23",
+    "RendimientoLiquido12mPct": "3.31",
     "AnualizadoEstimado3aPct": 6.9666,
     "AnualizadoEstimado5aPct": 4.3843,
     "AnualizadoEstimado10aPct": 5.0514,
@@ -377,6 +445,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "38.15",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1310",
+    "ActivoNetoFondoMilesCRC": "96316140",
+    "ActivoNetoFondoMilesMoneda": 216232,
+    "ActivoNetoSerieMilesMoneda": "216232",
     "OcupacionPorAreaPct": 85.5432,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -391,6 +463,7 @@ window.fondosCR = [
     "Fondo": "BCR FONDO DE INVERSION INMOBILIARIO RENTAS MIXTAS",
     "Codigo": "FI-000000064",
     "Serie": "",
+    "ISIN": "CRBCRSFL0045",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -403,11 +476,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "A-.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-0.13",
+    "RendimientoLiquido12mPct": "2.01",
     "AnualizadoEstimado3aPct": 7.2021,
     "AnualizadoEstimado5aPct": 2.8662,
     "AnualizadoEstimado10aPct": 5.1946,
@@ -420,6 +496,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 5.59,
     "EndeudamientoPct": "36.86",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "176",
+    "ActivoNetoFondoMilesCRC": "16965571",
+    "ActivoNetoFondoMilesMoneda": 16965571,
+    "ActivoNetoSerieMilesMoneda": "16965571",
     "OcupacionPorAreaPct": 62.997,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -434,6 +514,7 @@ window.fondosCR = [
     "Fondo": "BCR FONDO DE INVERSION PORTAFOLIO COLONES NO DIVERSIFICADO",
     "Codigo": "FI-000000291",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -446,11 +527,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El Fondo dispondrá de un máximo de tres días hábiles, a partir de la recepción de la solicitud de retiro, para efectuar la recompra de las participaciones. Las solicitudes de reembolso de un solo inversionista que superen el 10% del activo total, pueden ser liquidadas hasta en un plazo máximo de 15 días naturales.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.35",
     "RendimientoTotal12mPct": "2.35",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.6028,
     "AnualizadoEstimado5aPct": 3.1476,
     "AnualizadoEstimado10aPct": 3.2118,
@@ -463,6 +547,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "3480",
+    "ActivoNetoFondoMilesCRC": "31306410",
+    "ActivoNetoFondoMilesMoneda": 31306410,
+    "ActivoNetoSerieMilesMoneda": "31306410",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -477,6 +565,7 @@ window.fondosCR = [
     "Fondo": "BCR FONDO DE INVERSION PORTAFOLIO DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000292",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -489,11 +578,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.85",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El Fondo dispondrá de un máximo de tres días hábiles, a partir de la recepción de la solicitud de retiro, para efectuar la recompra de las participaciones. Las solicitudes de reembolso de un solo inversionista que superen el 10% del activo total, pueden ser liquidadas hasta en un plazo máximo de 15 días naturales.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.75",
     "RendimientoTotal12mPct": "2.14",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.3494,
     "AnualizadoEstimado5aPct": 2.1211,
     "AnualizadoEstimado10aPct": 1.9807,
@@ -506,6 +598,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "902",
+    "ActivoNetoFondoMilesCRC": "15004265",
+    "ActivoNetoFondoMilesMoneda": 33685,
+    "ActivoNetoSerieMilesMoneda": "33685",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 88.515,
@@ -520,6 +616,7 @@ window.fondosCR = [
     "Fondo": "BCR FONDO DE INVERSION PROGRESO INMOBILIARIO",
     "Codigo": "FI-000000075",
     "Serie": "",
+    "ISIN": "CRFCSFIL0034",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -532,11 +629,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.9",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA-.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "1.71",
+    "RendimientoLiquido12mPct": "2.62",
     "AnualizadoEstimado3aPct": 3.154,
     "AnualizadoEstimado5aPct": 2.7148,
     "AnualizadoEstimado10aPct": 4.4177,
@@ -549,6 +649,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "16.25",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "513",
+    "ActivoNetoFondoMilesCRC": "37911790",
+    "ActivoNetoFondoMilesMoneda": 85113,
+    "ActivoNetoSerieMilesMoneda": "85113",
     "OcupacionPorAreaPct": 89.0572,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -563,6 +667,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BCR CORTO PLAZO COLONES NO DIVERSIFICADO",
     "Codigo": "BCRLIcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -575,11 +680,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.2",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo dispondrá de un máximo de un día hábil, a partir de la recepción de la solicitud de retiro, para efectuar la recompra de las participaciones.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.26",
     "RendimientoTotal12mPct": "2.55",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.7795,
     "AnualizadoEstimado5aPct": 3.1656,
     "AnualizadoEstimado10aPct": 2.959,
@@ -592,6 +700,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "10111",
+    "ActivoNetoFondoMilesCRC": "63468404",
+    "ActivoNetoFondoMilesMoneda": 63468404,
+    "ActivoNetoSerieMilesMoneda": "63468404",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -606,6 +718,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BCR LIQUIDEZ DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000022",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -618,11 +731,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.95",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo dispondrá de un máximo de un día hábil, a partir de la recepción de la solicitud de retiro, para efectuar la recompra de las participaciones.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.74",
     "RendimientoTotal12mPct": "2.41",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.7361,
     "AnualizadoEstimado5aPct": 2.482,
     "AnualizadoEstimado10aPct": 2.2194,
@@ -635,6 +751,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1482",
+    "ActivoNetoFondoMilesCRC": "25983999",
+    "ActivoNetoFondoMilesMoneda": 58335,
+    "ActivoNetoSerieMilesMoneda": "58335",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -649,6 +769,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BCR MIXTO COLONES NO DIVERSIFICADO",
     "Codigo": "BCRMX¢FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -661,11 +782,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.35",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El Fondo dispondrá de un máximo de tres días hábiles, a partir de la recepción de la solicitud de retiro, para efectuar la recompra de las participaciones.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.46",
     "RendimientoTotal12mPct": "2.59",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.9061,
     "AnualizadoEstimado5aPct": 3.2962,
     "AnualizadoEstimado10aPct": 3.1445,
@@ -678,6 +802,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "14483",
+    "ActivoNetoFondoMilesCRC": "44295523",
+    "ActivoNetoFondoMilesMoneda": 44295523,
+    "ActivoNetoSerieMilesMoneda": "44295523",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 90.7821,
@@ -692,6 +820,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BCR MIXTO DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000066",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -704,11 +833,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.95",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El Fondo dispondrá de tres días hábiles, a partir de la recepción de la solicitud de retiro, para efectuar la recompra de las participaciones. La solicitud deberá ser por escrito y cumplir los requisitos que establezca BCR SAFI. El proceso de redención será al precio de la participación correspondiente al día anterior al del desembolso de los recursos.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.38",
     "RendimientoTotal12mPct": "3.04",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.1531,
     "AnualizadoEstimado5aPct": 2.7556,
     "AnualizadoEstimado10aPct": 2.4521,
@@ -721,6 +853,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "4896",
+    "ActivoNetoFondoMilesCRC": "44553022",
+    "ActivoNetoFondoMilesMoneda": 100023,
+    "ActivoNetoSerieMilesMoneda": "100023",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 73.8129,
@@ -735,6 +871,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION CRECIMIENTO FLEXIBLE NO DIVERSIFICADO",
     "Codigo": "FI-000000329",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -747,11 +884,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.5",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"ENTRE 1 Y 365 DIAS\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención en diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Cuando la suma de los reembolsos solicitados al fondo dentro del periodo de los últimos 15 días naturales, sean superior al 10% del activo total del fondo, se establecerá un plazo de 30 días hábiles para la redención de aquellas solicitudes que por su monto resulten en el exceso del 10% antes mencionado, atendiéndose las mismas por orden de ingreso (primera en tiempo primero en derecho). Cuando la suma de los reembolsos solicitados al fondo dentro de 15 días naturales, sean igual o superior al 25% de su activo total, BCR SAFI podrá establecer un plazo mayor de liquidación de hasta 90 días naturales adicionales. En caso de iliquidez generalizada, el Superintendente General de Valores podrá autorizar la suspensión de redenciones de conformidad con la normativa establecida para tal efecto. En un caso como el anterior, se podría autorizar al fondo, por solicitud de BCR SAFI que la redención de las participaciones se haga en valores que formen parte integral del fondo.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.69",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.7833,
     "AnualizadoEstimado5aPct": 3.3045,
     "AnualizadoEstimado10aPct": "",
@@ -764,6 +904,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "330",
+    "ActivoNetoFondoMilesCRC": "3904247",
+    "ActivoNetoFondoMilesMoneda": 8765,
+    "ActivoNetoSerieMilesMoneda": "8765",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -778,6 +922,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE DESARROLLO DE PROYECTOS PARQUE EMPRESARIAL LINDORA",
     "Codigo": "FI-000000345",
     "Serie": "",
+    "ISIN": "CRBCRSFG0224",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "DESARROLLO DE PROYECTOS",
     "Objetivo": "CRECIMIENTO",
@@ -790,11 +935,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "BB.cr (NEG)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "15.79",
+    "RendimientoLiquido12mPct": "4.61",
     "AnualizadoEstimado3aPct": 2.737,
     "AnualizadoEstimado5aPct": 3.4015,
     "AnualizadoEstimado10aPct": "",
@@ -807,6 +955,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 13.165,
     "EndeudamientoPct": "44.55",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "59",
+    "ActivoNetoFondoMilesCRC": "10343290",
+    "ActivoNetoFondoMilesMoneda": 23221,
+    "ActivoNetoSerieMilesMoneda": "23221",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -821,6 +973,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION MEDIANO PLAZO COLONES NO DIVERSIFICADO",
     "Codigo": "FI-000000340",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -833,11 +986,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.25",
     "ComisionesSalida": "[{\"Porcentaje\": 3.0, \"Rango de Permanencia\": \"ENTRE 0 Y 365 DIAS\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo máximo de diez días hábiles, desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de la hora de corte establecida.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-07-13",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.42",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.7464,
     "AnualizadoEstimado5aPct": 4.7267,
     "AnualizadoEstimado10aPct": "",
@@ -850,6 +1006,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": "0.11",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "197",
+    "ActivoNetoFondoMilesCRC": "918202",
+    "ActivoNetoFondoMilesMoneda": 918202,
+    "ActivoNetoSerieMilesMoneda": "918202",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -864,6 +1024,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION AHORRO BCT D - NO DIVERSIFICADO",
     "Codigo": "FI-000000164",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -876,11 +1037,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.9",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de tres días hábiles contados a partir de la solicitud (t+3). Los reembolsos pueden realizarse hasta un plazo máximo de 15 días naturales si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales, exceda el 25% del activo neto del fondo.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.11",
     "RendimientoTotal12mPct": "3.01",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.4226,
     "AnualizadoEstimado5aPct": 2.8912,
     "AnualizadoEstimado10aPct": 2.4149,
@@ -893,6 +1057,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "735",
+    "ActivoNetoFondoMilesCRC": "18104387",
+    "ActivoNetoFondoMilesMoneda": 40645,
+    "ActivoNetoSerieMilesMoneda": "40645",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 61.8622,
@@ -907,6 +1075,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BCT FONDTESORO EUA NO DIVERSIFICADO",
     "Codigo": "FI-000000378",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -919,11 +1088,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo tendrá tres días hábiles para realizar el reembolso de las participaciones, ese plazo inicia a partir de la solicitud de reembolso del inversionista de acuerdo al día y la hora de corte indicados en este prospecto. Los reembolsos pueden realizarse hasta un plazo máximo de 15 días naturales si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales exceda el 25% del activo neto del fondo.",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "1.17",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -936,6 +1108,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "55",
+    "ActivoNetoFondoMilesCRC": "518783",
+    "ActivoNetoFondoMilesMoneda": 1165,
+    "ActivoNetoSerieMilesMoneda": "1165",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -950,6 +1126,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BCT RENTA FIJA INTERNACIONAL- NO DIVERSIFICADO",
     "Codigo": "FI-000000341",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -962,11 +1139,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.75",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo tendrá siete días hábiles para realizar el reembolso de las participaciones, ese plazo inicia a partir de la solicitud de reembolso del inversionista de acuerdo al día y la hora de corte indicados en este prospecto. Los reembolsos pueden realizarse hasta un plazo máximo de 15 días naturales si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales exceda el 25% del activo neto del fondo.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-1.44",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.977,
     "AnualizadoEstimado5aPct": -4.3774,
     "AnualizadoEstimado10aPct": "",
@@ -979,6 +1159,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "68",
+    "ActivoNetoFondoMilesCRC": "416691",
+    "ActivoNetoFondoMilesMoneda": 935,
+    "ActivoNetoSerieMilesMoneda": "935",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 50.5808,
@@ -993,6 +1177,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BCT RENTA VARIABLE USA NO DIVERSIFICADO",
     "Codigo": "FI-000000359",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1005,11 +1190,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.75",
     "ComisionesSalida": "[{\"Porcentaje\": 2.0, \"Rango de Permanencia\": \"LOS PRIMEROS SETECIENTOS TREINTA DIAS, SOBRE LOS DIAS TRANSCURRIDOS DESDE LA FECHA DE LA ORDEN DE INVERSION HASTA LA DE LIQUIDACION.\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El fondo tendrá un plazo de siete días hábiles (T+7) para realizar el reembolso de las participaciones, ese plazo inicia a partir de la solicitud en firme de reembolso por parte del inversionista. Si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales exceda el 25% del activo neto del fondo la sociedad administradora podrá liquidarlas hasta en un plazo máximo de quince días hábiles. En casos excepcionales de iliquidez generalizada del mercado, el Superintendente General de Valores podrá autorizar que la redención de los títulos de participación se haga en valores que conformen parte integrante del fondo.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "1.45",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 15.1031,
     "AnualizadoEstimado5aPct": 8.1042,
     "AnualizadoEstimado10aPct": "",
@@ -1022,6 +1210,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "167",
+    "ActivoNetoFondoMilesCRC": "868682",
+    "ActivoNetoFondoMilesMoneda": 1950,
+    "ActivoNetoSerieMilesMoneda": "1950",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1036,6 +1228,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION LIQUIDEZ BCT D NO DIVERSIFICADO",
     "Codigo": "FI-000000005",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1048,11 +1241,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.75",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de tres días hábiles contados a partir de la solicitud (t+3). Los reembolsos pueden realizarse hasta un plazo máximo de 15 días naturales si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales, exceda el 25% del activo neto del fondo.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.83",
     "RendimientoTotal12mPct": "2.81",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.2658,
     "AnualizadoEstimado5aPct": 2.759,
     "AnualizadoEstimado10aPct": 2.2777,
@@ -1065,6 +1261,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "366",
+    "ActivoNetoFondoMilesCRC": "7588996",
+    "ActivoNetoFondoMilesMoneda": 17037,
+    "ActivoNetoSerieMilesMoneda": "17037",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1079,6 +1279,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION LIQUIDO BCT C NO DIVERSIFICADO",
     "Codigo": "BCTEMPREcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1091,11 +1292,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.2",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos se realizarán a partir del día hábil siguiente a la solicitud (t+1) y hasta un plazo máximo de tres días hábiles contados a partir de la solicitud (t+3). Los reembolsos pueden realizarse hasta un plazo máximo de 15 días naturales si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales, exceda el 25% del activo neto del fondo.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.44",
     "RendimientoTotal12mPct": "2.88",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.2325,
     "AnualizadoEstimado5aPct": 3.4397,
     "AnualizadoEstimado10aPct": 3.4385,
@@ -1108,6 +1312,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.07",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "334",
+    "ActivoNetoFondoMilesCRC": "5698026",
+    "ActivoNetoFondoMilesMoneda": 5698026,
+    "ActivoNetoSerieMilesMoneda": "5698026",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 98.4561,
@@ -1122,6 +1330,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN CRECIFONDO COLONES NO DIVERSIFICADO",
     "Codigo": "BNACRECIcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1134,11 +1343,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.5",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"PERIODOS DISTINTOS A LA FECHA FOCAL\", \"Forma de Pago\": \"ANUALIZADO\"}, {\"Porcentaje\": 0.0, \"Rango de Permanencia\": \"FECHA FOCAL: PASADOS 12 MESES Y HASTA DOS DIAS HABILES DESDE LA INVERSION INICIAL O DEL ANIVERSARIO DE LA INVERSION INICIAL\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre tres y diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.46",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.6949,
     "AnualizadoEstimado5aPct": 4.1329,
     "AnualizadoEstimado10aPct": 5.728,
@@ -1151,6 +1363,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.37,
     "EndeudamientoPct": "0.12",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1475",
+    "ActivoNetoFondoMilesCRC": "11409655",
+    "ActivoNetoFondoMilesMoneda": 11409655,
+    "ActivoNetoSerieMilesMoneda": "11409655",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 91.6968,
@@ -1165,6 +1381,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN CRECIFONDO DOLARES NO DIVERSIFICADO",
     "Codigo": "BNACRECI$FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1177,11 +1394,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "[{\"Porcentaje\": 0.0, \"Rango de Permanencia\": \"FECHA FOCAL: PASADOS 12 MESES Y HASTA DOS DIAS HABILES DESDE LA INVERSION INICIAL O DEL ANIVERSARIO DE LA INVERSION INICIAL\", \"Forma de Pago\": \"ANUALIZADO\"}, {\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"PERIODOS DISTINTOS A LA FECHA FOCAL\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre tres y diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "3.55",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.4948,
     "AnualizadoEstimado5aPct": 3.8211,
     "AnualizadoEstimado10aPct": 4.7433,
@@ -1194,6 +1414,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "864",
+    "ActivoNetoFondoMilesCRC": "14804418",
+    "ActivoNetoFondoMilesMoneda": 33236,
+    "ActivoNetoSerieMilesMoneda": "33236",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 87.6778,
@@ -1208,6 +1432,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN DINERFONDO COLONES NO DIVERSIFICADO",
     "Codigo": "FI-000000001",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1220,11 +1445,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención a partir del día hábil siguiente (t+1) de haber realizado la solicitud de reembolso, sin embargo el Fondo cuenta con un plazo máximo de tres días hábiles desde la presentación de la solicitud de redención, para redimir las participaciones. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Cuando las solicitudes de reembolso en un solo día superen el 10% del activo neto, o cuando las solicitudes presentadas en un plazo de quince días naturales excedan el 25% del activo neto del Fondo, podrán ser liquidadas hasta en un plazo máximo de 10 días hábiles. En este caso, el activo neto del Fondo será el vigente al día en que inicia el cálculo de los 10 días hábiles. El mecanismo a aplicar en ambos casos, consistirá en realizar reembolsos diarios que no superen el 10% del activo neto vigente del Fondo, mediante distribución por orden de presentación para los reembolsos solicitados. En caso de que resulten saldos pendientes de reembolsar, los mismos se acumularán para el día siguiente de pago, como nuevos reembolsos, aplicando la distribución por orden de presentación. En caso de que los reembolsos para ese día también representen más del 10% del activo neto del Fondo se aplicará este mecanismo y así, sucesivamente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.26",
     "RendimientoTotal12mPct": "2.46",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.5929,
     "AnualizadoEstimado5aPct": 2.9545,
     "AnualizadoEstimado10aPct": 3.0038,
@@ -1237,6 +1465,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "5637",
+    "ActivoNetoFondoMilesCRC": "98122755",
+    "ActivoNetoFondoMilesMoneda": 98122755,
+    "ActivoNetoSerieMilesMoneda": "98122755",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1251,6 +1483,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN DINERFONDO DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000002",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1263,11 +1496,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención a partir del día hábil siguiente (t+1) de haber realizado la solicitud de reembolso, sin embargo el Fondo cuenta con un plazo máximo de tres días hábiles desde la presentación de la solicitud de redención, para redimir las participaciones. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Cuando las solicitudes de reembolso en un solo día superen el 10% del activo neto, o cuando las solicitudes presentadas en un plazo de quince días naturales excedan el 25% del activo neto del Fondo, podrán ser liquidadas hasta en un plazo máximo de 10 días hábiles. En este caso, el activo neto del Fondo será el vigente al día en que inicia el cálculo de los 10 días hábiles. El mecanismo a aplicar en ambos casos, consistirá en realizar reembolsos diarios que no superen el 10% del activo neto vigente del Fondo, mediante distribución por orden de presentación para los reembolsos solicitados. En caso de que resulten saldos pendientes de reembolsar, los mismos se acumularán para el día siguiente de pago, como nuevos reembolsos, aplicando la distribución por orden de presentación. En caso de que los reembolsos para ese día también representen más del 10% del activo neto del Fondo se aplicará este mecanismo y así, sucesivamente",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.43",
     "RendimientoTotal12mPct": "2.29",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.6927,
     "AnualizadoEstimado5aPct": 2.2886,
     "AnualizadoEstimado10aPct": 1.8751,
@@ -1280,6 +1516,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "3205",
+    "ActivoNetoFondoMilesCRC": "53043052",
+    "ActivoNetoFondoMilesMoneda": 119083,
+    "ActivoNetoSerieMilesMoneda": "119083",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1294,6 +1534,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN ETF GOLD",
     "Codigo": "FI-000000386",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1306,11 +1547,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 2.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre dos y cinco días hábiles contados a partir del día hábil siguiente de presentada la solicitud. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de dos a cinco días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "",
     "Calificadora": "",
     "FechaCalificacion": "",
     "NotaRiesgo": "ESTE PRODUCTO CUENTA CON UN PLAZO DE DOCE MESES A PARTIR DE LA FECHA DE CUMPLIMIENTO DE REQUISITOS PARA CONTAR CON LA PRIMERA CALIFICACION.",
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -1323,6 +1567,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.01",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "327",
+    "ActivoNetoFondoMilesCRC": "459929",
+    "ActivoNetoFondoMilesMoneda": 1033,
+    "ActivoNetoSerieMilesMoneda": "1033",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1337,6 +1585,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSIÓN BN ETF500 NO DIVERSIFICADO",
     "Codigo": "FI-000000383",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1349,11 +1598,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 2.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre dos y cinco días hábiles contados a partir del día hábil siguiente de presentada la solicitud. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de tres a quince días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "AAF M4 (N)",
     "Calificadora": "FELLER RATE COSTA RICA CALIFICADORA DE RIESGO SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "1",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -1366,6 +1618,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.43",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "2155",
+    "ActivoNetoFondoMilesCRC": "10093551",
+    "ActivoNetoFondoMilesMoneda": 22660,
+    "ActivoNetoSerieMilesMoneda": "22660",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1380,6 +1636,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN FONDEPOSITO COLONES",
     "Codigo": "FI-000000162",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1392,11 +1649,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención a partir del día hábil siguiente (t+1) de haber realizado la solicitud de reembolso, sin embargo el Fondo cuenta con un plazo máximo de tres días hábiles desde la presentación de la solicitud de redención, para redimir las participaciones. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Cuando las solicitudes de reembolso en un solo día superen el 10% del activo neto, o cuando las solicitudes presentadas en un plazo de quince días naturales excedan el 25% del activo neto del Fondo, podrán ser liquidadas hasta en un plazo máximo de 10 días hábiles. En este caso, el activo neto del Fondo será el vigente al día en que inicia el cálculo de los 10 días hábiles. El mecanismo a aplicar en ambos casos, consistirá en realizar reembolsos diarios que no superen el 10% del activo neto vigente del Fondo, mediante distribución por orden de presentación para los reembolsos solicitados. En caso de que resulten saldos pendientes de reembolsar, los mismos se acumularán para el día siguiente de pago, como nuevos reembolsos, aplicando la distribución por orden de presentación. En caso de que los reembolsos para ese día también representen más del 10% del activo neto del Fondo se aplicará este mecanismo y así, sucesivamente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.24",
     "RendimientoTotal12mPct": "2.42",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.5564,
     "AnualizadoEstimado5aPct": 2.9004,
     "AnualizadoEstimado10aPct": 2.8729,
@@ -1409,6 +1669,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "11780",
+    "ActivoNetoFondoMilesCRC": "70380552",
+    "ActivoNetoFondoMilesMoneda": 70380552,
+    "ActivoNetoSerieMilesMoneda": "70380552",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1423,6 +1687,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN FONDEPOSITO DOLARES",
     "Codigo": "FI-000000163",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1435,11 +1700,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención a partir del día hábil siguiente (t+1) de haber realizado la solicitud de reembolso, sin embargo el Fondo cuenta con un plazo máximo de tres días hábiles desde la presentación de la solicitud de redención, para redimir las participaciones. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Cuando las solicitudes de reembolso en un solo día superen el 10% del activo neto, o cuando las solicitudes presentadas en un plazo de quince días naturales excedan el 25% del activo neto del Fondo, podrán ser liquidadas hasta en un plazo máximo de 10 días hábiles. En este caso, el activo neto del Fondo será el vigente al día en que inicia el cálculo de los 10 días hábiles. El mecanismo a aplicar en ambos casos, consistirá en realizar reembolsos diarios que no superen el 10% del activo neto vigente del Fondo, mediante distribución por orden de presentación para los reembolsos solicitados. En caso de que resulten saldos pendientes de reembolsar, los mismos se acumularán para el día siguiente de pago, como nuevos reembolsos, aplicando la distribución por orden de presentación. En caso de que los reembolsos para ese día también representen más del 10% del activo neto del Fondo se aplicará este mecanismo y así, sucesivamente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.76",
     "RendimientoTotal12mPct": "2.79",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.386,
     "AnualizadoEstimado5aPct": 1.7882,
     "AnualizadoEstimado10aPct": 1.586,
@@ -1452,6 +1720,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "2749",
+    "ActivoNetoFondoMilesCRC": "25326629",
+    "ActivoNetoFondoMilesMoneda": 56859,
+    "ActivoNetoSerieMilesMoneda": "56859",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1466,6 +1738,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN INTERNACIONAL CRECE NO DIVERSIFICADO",
     "Codigo": "FI-000000352",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1478,11 +1751,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "[{\"Porcentaje\": 5.0, \"Rango de Permanencia\": \"1 AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre tres y quince días hábiles contados a partir del día hábil siguiente de presentada la solicitud. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de tres a quince días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "AArv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-1.79",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 7.5619,
     "AnualizadoEstimado5aPct": 4.4454,
     "AnualizadoEstimado10aPct": "",
@@ -1495,6 +1771,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "1.74",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "319",
+    "ActivoNetoFondoMilesCRC": "2681952",
+    "ActivoNetoFondoMilesMoneda": 6021,
+    "ActivoNetoSerieMilesMoneda": "6021",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 66.8332,
@@ -1509,6 +1789,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN INTERNACIONAL LIQUIDEZ NO DIVERSIFICADO",
     "Codigo": "FI-000000355",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1521,11 +1802,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención al tercer día hábil contado a partir del día hábil siguiente de presentada la solicitud. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.64",
     "RendimientoTotal12mPct": "2.8",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.3688,
     "AnualizadoEstimado5aPct": 2.9081,
     "AnualizadoEstimado10aPct": "",
@@ -1538,6 +1822,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1331",
+    "ActivoNetoFondoMilesCRC": "26935001",
+    "ActivoNetoFondoMilesMoneda": 60470,
+    "ActivoNetoSerieMilesMoneda": "60470",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 82.6826,
@@ -1552,6 +1840,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN INTERNACIONAL SUMA NO DIVERSIFICADO",
     "Codigo": "FI-000000351",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1564,11 +1853,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "[{\"Porcentaje\": 5.0, \"Rango de Permanencia\": \"1 AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre tres y quince días hábiles contados a partir del día hábil siguiente de presentada la solicitud. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de tres a quince días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "AArv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-0.79",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 5.4947,
     "AnualizadoEstimado5aPct": 3.4183,
     "AnualizadoEstimado10aPct": "",
@@ -1581,6 +1873,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "1.66",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "203",
+    "ActivoNetoFondoMilesCRC": "1849960",
+    "ActivoNetoFondoMilesMoneda": 4153,
+    "ActivoNetoSerieMilesMoneda": "4153",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 73.3498,
@@ -1595,6 +1891,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN INTERNACIONAL VALOR NO DIVERSIFICADO",
     "Codigo": "FI-000000350",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1607,11 +1904,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "[{\"Porcentaje\": 5.0, \"Rango de Permanencia\": \"1 AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre tres y diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de tres a diez días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "0.4",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.9579,
     "AnualizadoEstimado5aPct": 1.9137,
     "AnualizadoEstimado10aPct": "",
@@ -1624,6 +1924,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "118",
+    "ActivoNetoFondoMilesCRC": "889836",
+    "ActivoNetoFondoMilesMoneda": 1998,
+    "ActivoNetoSerieMilesMoneda": "1998",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 78.5126,
@@ -1638,6 +1942,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN REDIFONDO MENSUAL COLONES NO DIVERSIFICADO",
     "Codigo": "BNAREDIMFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1650,11 +1955,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.5",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"PERIODOS DISTINTOS A LA FECHA FOCAL\", \"Forma de Pago\": \"ANUALIZADO\"}, {\"Porcentaje\": 0.0, \"Rango de Permanencia\": \"FECHA FOCAL: PASADOS 6 MESES Y HASTA DOS DIAS HABILES DESDE LA INVERSION INICIAL O DEL ANIVERSARIO DE LA INVERSION INICIAL\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre tres y diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud de retiro, considerando la hora de corte. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de tres a diez días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.3941,
     "AnualizadoEstimado5aPct": 4.3894,
     "AnualizadoEstimado10aPct": 5.6989,
@@ -1667,6 +1975,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.37,
     "EndeudamientoPct": "0.07",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "2750",
+    "ActivoNetoFondoMilesCRC": "26129953",
+    "ActivoNetoFondoMilesMoneda": 26129953,
+    "ActivoNetoSerieMilesMoneda": "26129953",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 89.1598,
@@ -1681,6 +1993,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN REDIFONDO MENSUAL DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000011",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1693,11 +2006,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"PERIODOS DISTINTOS A LA FECHA FOCAL\", \"Forma de Pago\": \"ANUALIZADO\"}, {\"Porcentaje\": 0.0, \"Rango de Permanencia\": \"FECHA FOCAL: PASADOS 6 MESES Y HASTA DOS DIAS HABILES DESDE LA INVERSION INICIAL O DEL ANIVERSARIO DE LA INVERSION INICIAL\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre tres y diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud de retiro, considerando la hora de corte. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de tres a diez días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "3.14",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.1281,
     "AnualizadoEstimado5aPct": 3.6074,
     "AnualizadoEstimado10aPct": 4.2578,
@@ -1710,6 +2026,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1107",
+    "ActivoNetoFondoMilesCRC": "22823370",
+    "ActivoNetoFondoMilesMoneda": 51239,
+    "ActivoNetoSerieMilesMoneda": "51239",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 88.8346,
@@ -1724,6 +2044,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN SUPERFONDO COLONES NO DIVERSIFICADO",
     "Codigo": "BNASUPERcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1736,11 +2057,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención a partir del día hábil siguiente (t+1) de haber realizado la solicitud de reembolso, sin embargo el Fondo cuenta con un plazo máximo de tres días hábiles desde la presentación de la solicitud de redención, para redimir las participaciones. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Cuando las solicitudes de reembolso en un solo día superen el 10% del activo neto, o cuando las solicitudes presentadas en un plazo de quince días naturales excedan el 25% del activo neto del Fondo, podrán ser liquidadas hasta en un plazo máximo de 10 días hábiles. En este caso, el activo neto del Fondo será el vigente al día en que inicia el cálculo de los 10 días hábiles. El mecanismo a aplicar en ambos casos, consistirá en realizar reembolsos diarios que no superen el 10% del activo neto vigente del Fondo, mediante distribución por orden de presentación para los reembolsos solicitados. En caso de que resulten saldos pendientes de reembolsar, los mismos se acumularán para el día siguiente de pago, como nuevos reembolsos, aplicando la distribución por orden de presentación. En caso de que los reembolsos para ese día también representen más del 10% del activo neto del Fondo se aplicará este mecanismo y así, sucesivamente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.59",
     "RendimientoTotal12mPct": "2.62",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.7728,
     "AnualizadoEstimado5aPct": 3.1148,
     "AnualizadoEstimado10aPct": 3.2119,
@@ -1753,6 +2077,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "135088",
+    "ActivoNetoFondoMilesCRC": "325735402",
+    "ActivoNetoFondoMilesMoneda": 325735402,
+    "ActivoNetoSerieMilesMoneda": "325735402",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 98.3231,
@@ -1767,6 +2095,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION BN SUPERFONDO DOLARES PLUS NO DIVERSIFICADO",
     "Codigo": "FI-000000296",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1779,11 +2108,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención a partir del día hábil siguiente (t+1) de haber realizado la solicitud de reembolso, sin embargo el Fondo cuenta con un plazo máximo de tres días hábiles desde la presentación de la solicitud de redención, para redimir las participaciones. Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Cuando las solicitudes de reembolso en un solo día superen el 10% del activo neto, o cuando las solicitudes presentadas en un plazo de quince días naturales excedan el 25% del activo neto del Fondo, podrán ser liquidadas hasta en un plazo máximo de 10 días hábiles. En este caso, el activo neto del Fondo será el vigente al día en que inicia el cálculo de los 10 días hábiles. El mecanismo a aplicar en ambos casos, consistirá en realizar reembolsos diarios que no superen el 10% del activo neto vigente del Fondo, mediante distribución por orden de presentación para los reembolsos solicitados. En caso de que resulten saldos pendientes de reembolsar, los mismos se acumularán para el día siguiente de pago, como nuevos reembolsos, aplicando la distribución por orden de presentación. En caso de que los reembolsos para ese día también representen más del 10% del activo neto del Fondo se aplicará este mecanismo y así, sucesivamente.",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.77",
     "RendimientoTotal12mPct": "2.58",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.0391,
     "AnualizadoEstimado5aPct": 2.6337,
     "AnualizadoEstimado10aPct": 2.1972,
@@ -1796,6 +2128,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "22104",
+    "ActivoNetoFondoMilesCRC": "200870458",
+    "ActivoNetoFondoMilesMoneda": 450959,
+    "ActivoNetoSerieMilesMoneda": "450959",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 92.5417,
@@ -1810,6 +2146,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE DESARROLLO DE PROYECTOS BN I",
     "Codigo": "FI-000000334",
     "Serie": "",
+    "ISIN": "CRBNSFIV0322",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "DESARROLLO DE PROYECTOS",
     "Objetivo": "CRECIMIENTO",
@@ -1822,11 +2159,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.7",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "10.54",
+    "RendimientoLiquido12mPct": "10.68",
     "AnualizadoEstimado3aPct": 4.4525,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -1839,6 +2179,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 13.165,
     "EndeudamientoPct": "34.18",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "129",
+    "ActivoNetoFondoMilesCRC": "11405151",
+    "ActivoNetoFondoMilesMoneda": 25605,
+    "ActivoNetoSerieMilesMoneda": "25605",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -1853,6 +2197,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE DESARROLLO DE PROYECTOS DE INFRAESTRUCTURA PUBLICA - 1",
     "Codigo": "FI-000000314",
     "Serie": "",
+    "ISIN": "CRBNSFIL0290",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "DESARROLLO DE PROYECTOS",
     "Objetivo": "CRECIMIENTO",
@@ -1865,11 +2210,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.65",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "CRAAF",
     "Calificadora": "CALIFICADORA DE RIESGO PACIFIC CREDIT RATING S.A.",
     "FechaCalificacion": "2026-09-09",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "5.09",
+    "RendimientoLiquido12mPct": "8.4",
     "AnualizadoEstimado3aPct": 8.331,
     "AnualizadoEstimado5aPct": 7.6722,
     "AnualizadoEstimado10aPct": "",
@@ -1882,6 +2230,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 13.165,
     "EndeudamientoPct": "32.94",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "117",
+    "ActivoNetoFondoMilesCRC": "15924474",
+    "ActivoNetoFondoMilesMoneda": 35751,
+    "ActivoNetoSerieMilesMoneda": "35751",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1896,6 +2248,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE ELECTROMOVILIDAD, FONDO DE CAPITAL DE RIESGO",
     "Codigo": "FI-000000381",
     "Serie": "",
+    "ISIN": null,
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "CAPITAL DE RIESGO",
     "Objetivo": "INGRESO",
@@ -1908,11 +2261,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": null,
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "",
     "Calificadora": "",
     "FechaCalificacion": "",
     "NotaRiesgo": "ESTE PRODUCTO CUENTA CON UN PLAZO DE DOCE MESES A PARTIR DE LA FECHA DE CUMPLIMIENTO DE REQUISITOS PARA CONTAR CON LA PRIMERA CALIFICACION.",
+    "Rendimiento30dPct": null,
     "RendimientoTotal12mPct": null,
+    "RendimientoLiquido12mPct": null,
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -1925,6 +2281,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": null,
     "CorteActivo": null,
+    "Cuentas": "",
+    "ActivoNetoFondoMilesCRC": null,
+    "ActivoNetoFondoMilesMoneda": "",
+    "ActivoNetoSerieMilesMoneda": null,
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -1939,6 +2299,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION ETF BITCOIN NO DIVERSIFICADO",
     "Codigo": "FI-000000384",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -1951,11 +2312,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 2.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención entre dos y cinco días hábiles contados a partir del día hábil siguiente de presentada la solicitud. BN Fondos comunicará el plazo de redención que regirá con al menos 10 días hábiles de anticipación mediante comunicado de Hecho Relevante. El plazo de redención podrá modificarse siempre y cuando hayan transcurrido tres meses desde la última modificación y se mantenga dentro del rango establecido de tres a quince días hábiles. El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "BBBF M6 (N)",
     "Calificadora": "FELLER RATE COSTA RICA CALIFICADORA DE RIESGO SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-48.71",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -1968,6 +2332,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "971",
+    "ActivoNetoFondoMilesCRC": "1389902",
+    "ActivoNetoFondoMilesMoneda": 3120,
+    "ActivoNetoSerieMilesMoneda": "3120",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -1982,6 +2350,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO C",
     "Codigo": "FI-000000277",
     "Serie": "Serie A",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -1994,11 +2363,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.24",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.03",
     "RendimientoTotal12mPct": "2.42",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.7828,
     "AnualizadoEstimado5aPct": 3.0776,
     "AnualizadoEstimado10aPct": 3.2471,
@@ -2011,6 +2383,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "449",
+    "ActivoNetoFondoMilesCRC": "5043761",
+    "ActivoNetoFondoMilesMoneda": 5043761,
+    "ActivoNetoSerieMilesMoneda": "646450",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2025,6 +2401,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO C",
     "Codigo": "FI-000000277",
     "Serie": "Serie AA",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -2037,11 +2414,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.13",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.14",
     "RendimientoTotal12mPct": "2.54",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.8962,
     "AnualizadoEstimado5aPct": 3.1916,
     "AnualizadoEstimado10aPct": 3.3581,
@@ -2054,6 +2434,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "449",
+    "ActivoNetoFondoMilesCRC": "5043761",
+    "ActivoNetoFondoMilesMoneda": 5043761,
+    "ActivoNetoSerieMilesMoneda": "1470407",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2068,6 +2452,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO C",
     "Codigo": "FI-000000277",
     "Serie": "Serie AAA",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -2080,11 +2465,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.13",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.14",
     "RendimientoTotal12mPct": "2.54",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.8962,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -2097,6 +2485,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "449",
+    "ActivoNetoFondoMilesCRC": "5043761",
+    "ActivoNetoFondoMilesMoneda": 5043761,
+    "ActivoNetoSerieMilesMoneda": "1116713",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2111,6 +2503,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO C",
     "Codigo": "FI-000000277",
     "Serie": "Serie B",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -2123,11 +2516,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "1.98",
     "RendimientoTotal12mPct": "2.36",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.7228,
     "AnualizadoEstimado5aPct": 3.0156,
     "AnualizadoEstimado10aPct": 3.1871,
@@ -2140,6 +2536,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "449",
+    "ActivoNetoFondoMilesCRC": "5043761",
+    "ActivoNetoFondoMilesMoneda": 5043761,
+    "ActivoNetoSerieMilesMoneda": "1810191",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2154,6 +2554,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO D",
     "Codigo": "FI-000000278",
     "Serie": "Serie A",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -2166,11 +2567,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.69",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.05",
     "RendimientoTotal12mPct": "2.92",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.2329,
     "AnualizadoEstimado5aPct": 2.7147,
     "AnualizadoEstimado10aPct": 2.2178,
@@ -2183,6 +2587,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1397",
+    "ActivoNetoFondoMilesCRC": "18422455",
+    "ActivoNetoFondoMilesMoneda": 41359,
+    "ActivoNetoSerieMilesMoneda": "3302",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2197,6 +2605,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO D",
     "Codigo": "FI-000000278",
     "Serie": "Serie AA",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -2209,11 +2618,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.63",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.11",
     "RendimientoTotal12mPct": "2.98",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.2929,
     "AnualizadoEstimado5aPct": 2.7747,
     "AnualizadoEstimado10aPct": 2.2758,
@@ -2226,6 +2638,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1397",
+    "ActivoNetoFondoMilesCRC": "18422455",
+    "ActivoNetoFondoMilesMoneda": 41359,
+    "ActivoNetoSerieMilesMoneda": "11123",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2240,6 +2656,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO D",
     "Codigo": "FI-000000278",
     "Serie": "Serie AAA",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -2252,11 +2669,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.63",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.11",
     "RendimientoTotal12mPct": "2.98",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.2929,
     "AnualizadoEstimado5aPct": 2.7747,
     "AnualizadoEstimado10aPct": 2.2758,
@@ -2269,6 +2689,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1397",
+    "ActivoNetoFondoMilesCRC": "18422455",
+    "ActivoNetoFondoMilesMoneda": 41359,
+    "ActivoNetoSerieMilesMoneda": "21022",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2283,6 +2707,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK CERTIFONDO D",
     "Codigo": "FI-000000278",
     "Serie": "Serie B",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -2295,11 +2720,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.75",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3",
     "RendimientoTotal12mPct": "2.86",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.1729,
     "AnualizadoEstimado5aPct": 2.6527,
     "AnualizadoEstimado10aPct": 2.1598,
@@ -2312,6 +2740,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1397",
+    "ActivoNetoFondoMilesCRC": "18422455",
+    "ActivoNetoFondoMilesMoneda": 41359,
+    "ActivoNetoSerieMilesMoneda": "5912",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2326,6 +2758,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES ESTADOS UNIDOS.",
     "Codigo": "FI-000000145",
     "Serie": "Serie A",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2338,11 +2771,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2.35",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"UN AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de diez días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-4.56",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 7.3564,
     "AnualizadoEstimado5aPct": 2.1763,
     "AnualizadoEstimado10aPct": 5.6451,
@@ -2355,6 +2791,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.11",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "725",
+    "ActivoNetoFondoMilesCRC": "3073832",
+    "ActivoNetoFondoMilesMoneda": 6901,
+    "ActivoNetoSerieMilesMoneda": "2616",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 74.8047,
@@ -2369,6 +2809,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES ESTADOS UNIDOS.",
     "Codigo": "FI-000000145",
     "Serie": "Serie AA",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2381,11 +2822,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2.1",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"UN AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de diez días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-4.32",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 7.629,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -2398,6 +2842,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.11",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "725",
+    "ActivoNetoFondoMilesCRC": "3073832",
+    "ActivoNetoFondoMilesMoneda": 6901,
+    "ActivoNetoSerieMilesMoneda": "609",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 74.8047,
@@ -2412,6 +2860,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES ESTADOS UNIDOS.",
     "Codigo": "FI-000000145",
     "Serie": "Serie B",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2424,11 +2873,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2.6",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"UN AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de diez días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-4.8",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 7.0903,
     "AnualizadoEstimado5aPct": 1.9213,
     "AnualizadoEstimado10aPct": 5.382,
@@ -2441,6 +2893,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.11",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "725",
+    "ActivoNetoFondoMilesCRC": "3073832",
+    "ActivoNetoFondoMilesMoneda": 6901,
+    "ActivoNetoSerieMilesMoneda": "3676",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 74.8047,
@@ -2455,6 +2911,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES GLOBALES",
     "Codigo": "FI-000000146",
     "Serie": "Serie A",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2467,11 +2924,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2.35",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"UN AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de diez días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "5.56",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 10.5001,
     "AnualizadoEstimado5aPct": 3.7393,
     "AnualizadoEstimado10aPct": 5.6068,
@@ -2484,6 +2944,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.14",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "699",
+    "ActivoNetoFondoMilesCRC": "1978912",
+    "ActivoNetoFondoMilesMoneda": 4442,
+    "ActivoNetoSerieMilesMoneda": "1576",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 76.5285,
@@ -2498,6 +2962,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES GLOBALES",
     "Codigo": "FI-000000146",
     "Serie": "Serie B",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2510,11 +2975,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2.6",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"UN AÑO\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de diez días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "5.29",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 10.2201,
     "AnualizadoEstimado5aPct": 3.4788,
     "AnualizadoEstimado10aPct": 5.3432,
@@ -2527,6 +2995,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.14",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "699",
+    "ActivoNetoFondoMilesCRC": "1978912",
+    "ActivoNetoFondoMilesMoneda": 4442,
+    "ActivoNetoSerieMilesMoneda": "2866",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 76.5285,
@@ -2541,6 +3013,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK EXPOSICION A RENTA FIJA GLOBAL",
     "Codigo": "FI-000000147",
     "Serie": "Serie A",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2553,11 +3026,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.45",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de diez días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-1.53",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.368,
     "AnualizadoEstimado5aPct": -0.6764,
     "AnualizadoEstimado10aPct": 0.4422,
@@ -2570,6 +3046,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.10",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "684",
+    "ActivoNetoFondoMilesCRC": "2103699",
+    "ActivoNetoFondoMilesMoneda": 4723,
+    "ActivoNetoSerieMilesMoneda": "1583",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2584,6 +3064,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO DAVIBANK EXPOSICION A RENTA FIJA GLOBAL",
     "Codigo": "FI-000000147",
     "Serie": "Serie B",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2596,11 +3077,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.7",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Davibank Sociedad de Fondos de Inversión Costa Rica, S.A.; sin embargo el fondo podrá efectuar el reembolso de las participaciones hasta un plazo máximo de diez días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-1.77",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.1113,
     "AnualizadoEstimado5aPct": -0.9239,
     "AnualizadoEstimado10aPct": 0.1905,
@@ -2613,6 +3097,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.10",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "684",
+    "ActivoNetoFondoMilesCRC": "2103699",
+    "ActivoNetoFondoMilesMoneda": 4723,
+    "ActivoNetoSerieMilesMoneda": "3140",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2627,6 +3115,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION IMPRO RENTA",
     "Codigo": "FI-000000388",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -2639,11 +3128,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "[{\"Porcentaje\": 5.0, \"Rango de Permanencia\": \"UN AÑO DE PERMANENCIA POR CADA ORDEN DE INVERSION.\", \"Forma de Pago\": \"FLAT\"}]",
+    "PlazoReembolsoProspecto": "Los inversionistas que soliciten el reembolso de sus participaciones en la ventana de salida predefinida antes de las 1:30 p.m. se hará el reembolso de estas en los primeros 10 días hábiles del mes siguiente. Para el reembolso de las participaciones en fechas no focales se hará el reembolso de estas en los siguientes 10 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se realice antes de las 1:30 p.m. Las solicitudes de reembolso de un solo inversionista que superen el 10% del activo neto del fondo y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por diferentes inversionistas exceda el 25% del activo neto, las ordenes pueden ser liquidadas hasta en un plazo máximo de quince días hábiles. Las solicitudes serán atendidas por orden de presentación.",
     "Calificacion": "",
     "Calificadora": "",
     "FechaCalificacion": "",
     "NotaRiesgo": "ESTE PRODUCTO CUENTA CON UN PLAZO DE DOCE MESES A PARTIR DE LA FECHA DE CUMPLIMIENTO DE REQUISITOS PARA CONTAR CON LA PRIMERA CALIFICACION.",
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -2656,6 +3148,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "44",
+    "ActivoNetoFondoMilesCRC": "406263",
+    "ActivoNetoFondoMilesMoneda": 912,
+    "ActivoNetoSerieMilesMoneda": "912",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 63.0578,
@@ -2670,6 +3166,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSIÓN IMPROCASH COLONES, NO DIVERSIFICADO",
     "Codigo": "FI-000000368",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CORTO PLAZO",
@@ -2682,11 +3179,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos podrán realizarse a partir del día hábil siguiente a la solicitud (t+1). Las solicitudes de reembolso de un solo inversionista que superen el 10% del activo neto del fondo y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por diferentes inversionistas exceda el 25% del activo neto, las ordenes pueden ser liquidadas hasta en un plazo máximo de quince días hábiles. Las solicitudes serán atendidas por orden de presentación.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "2.92",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.5251,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -2699,6 +3199,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": "0.07",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "289",
+    "ActivoNetoFondoMilesCRC": "3594877",
+    "ActivoNetoFondoMilesMoneda": 3594877,
+    "ActivoNetoSerieMilesMoneda": "3594877",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2713,6 +3217,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSIÓN IMPROCASH DÓLARES, NO DIVERSIFICADO",
     "Codigo": "FI-000000367",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CORTO PLAZO",
@@ -2725,11 +3230,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.8",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos podrán realizarse a partir del día hábil siguiente a la solicitud (t+1). Las solicitudes de reembolso de un solo inversionista que superen el 10% del activo neto del fondo y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por diferentes inversionistas exceda el 25% del activo neto, las ordenes pueden ser liquidadas hasta en un plazo máximo de quince días hábiles. Las solicitudes serán atendidas por orden de presentación.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "3.21",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.8153,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -2742,6 +3250,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "786",
+    "ActivoNetoFondoMilesCRC": "19585214",
+    "ActivoNetoFondoMilesMoneda": 43969,
+    "ActivoNetoSerieMilesMoneda": "43969",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 94.4159,
@@ -2756,6 +3268,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION IMPROGO NO DIVERSIFICADO",
     "Codigo": "FI-000000382",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2768,11 +3281,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "[{\"Porcentaje\": 5.0, \"Rango de Permanencia\": \"1 AÑO POR CADA ORDEN DE INVERSION\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Los inversionistas que soliciten el reembolso de sus participaciones en las ventanas de salida predefinidas y antes de las 1:30 p.m. se hará el reembolso de estas en los primeros 10 días hábiles del mes siguiente. Para el reembolso de las participaciones en fechas no focales se hará el reembolso de estas en los siguientes 10 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se realice antes de las 1:30 p.m.",
     "Calificacion": "A+rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "0.73",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -2785,6 +3301,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.12",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "335",
+    "ActivoNetoFondoMilesCRC": "4646374",
+    "ActivoNetoFondoMilesMoneda": 10431,
+    "ActivoNetoSerieMilesMoneda": "10431",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 57.1753,
@@ -2799,6 +3319,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INMOBILIARIO GIBRALTAR",
     "Codigo": "GIBRALINMOB$FI",
     "Serie": "",
+    "ISIN": "CRFGSFIL0014",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -2811,11 +3332,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "1.29",
+    "RendimientoLiquido12mPct": "2.23",
     "AnualizadoEstimado3aPct": 2.1712,
     "AnualizadoEstimado5aPct": 1.9954,
     "AnualizadoEstimado10aPct": 4.0308,
@@ -2828,6 +3352,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "23.64",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1037",
+    "ActivoNetoFondoMilesCRC": "137923261",
+    "ActivoNetoFondoMilesMoneda": 309641,
+    "ActivoNetoSerieMilesMoneda": "309641",
     "OcupacionPorAreaPct": 73.7139,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -2842,6 +3370,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INMOBILIARIO LOS CRESTONES",
     "Codigo": "FI-000000086",
     "Serie": "",
+    "ISIN": "CRFGSFIL0030",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -2854,11 +3383,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA-.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "1.16",
+    "RendimientoLiquido12mPct": "2.51",
     "AnualizadoEstimado3aPct": 1.7277,
     "AnualizadoEstimado5aPct": 1.6307,
     "AnualizadoEstimado10aPct": 3.0151,
@@ -2871,6 +3403,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "32.56",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "681",
+    "ActivoNetoFondoMilesCRC": "80117018",
+    "ActivoNetoFondoMilesMoneda": 179864,
+    "ActivoNetoSerieMilesMoneda": "179864",
     "OcupacionPorAreaPct": 88.7483,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -2885,6 +3421,7 @@ window.fondosCR = [
     "Fondo": "IMPROSA FONDO DE INVERSION INMOBILIARIO CUATRO",
     "Codigo": "BNAINMOFIO1FI",
     "Serie": "",
+    "ISIN": "CRINTSFL0134",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -2897,11 +3434,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.75",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "A+.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-02",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.78",
+    "RendimientoLiquido12mPct": "5.07",
     "AnualizadoEstimado3aPct": 5.9377,
     "AnualizadoEstimado5aPct": 5.6418,
     "AnualizadoEstimado10aPct": 5.8797,
@@ -2914,6 +3454,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "14.63",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "174",
+    "ActivoNetoFondoMilesCRC": "15439896",
+    "ActivoNetoFondoMilesMoneda": 34663,
+    "ActivoNetoSerieMilesMoneda": "34663",
     "OcupacionPorAreaPct": 91.1841,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -2928,6 +3472,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION CONCENTRADO EN DOLARES EL MERCADO (THE MARKET)",
     "Codigo": "FI-000000387",
     "Serie": "",
+    "ISIN": null,
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -2940,11 +3485,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": null,
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención de hasta cinco días hábiles contados a partir del día hábil siguiente de presentada la solicitud de acuerdo con lo que señala el Acuerdo SUGEVAL 8-09 (Reglamento sobre Sociedades Administradoras y Fondos de Inversión) Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. De acuerdo con el Acuerdo SUGEVAL 8-09 (Reglamento sobre Sociedades Administradoras y Fondos de Inversión), cuando las solicitudes de reembolsos superen un 10% del total de activo neto del fondo en un día, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto del fondo, el plazo para el reembolso podrá ser de hasta quince (15) días hábiles. Las solicitudes se atenderán por orden de presentación. Las solicitudes que entren después de la hora de corte son consideradas como del día hábil siguiente y de presentarse una ampliación del plazo de reembolso la prioridad se dará en la regla \"primero en tiempo, primero en derecho\". El Fondo advierte a los inversionistas que ante una situación extraordinaria en la cual se presente un cierre generalizado del mercado local o internacional y el Fondo no pueda, consecuentemente realizar las ventas de valores necesarias para atender retiros de los clientes, el Fondo informará mediante Hecho Relevante, la suspensión de las redenciones previa autorización de la SUGEVAL hasta tanto, los mercados no hayan vuelto a la normalidad.",
     "Calificacion": "",
     "Calificadora": "",
     "FechaCalificacion": "",
     "NotaRiesgo": "ESTE PRODUCTO CUENTA CON UN PLAZO DE DOCE MESES A PARTIR DE LA FECHA DE CUMPLIMIENTO DE REQUISITOS PARA CONTAR CON LA PRIMERA CALIFICACION.",
+    "Rendimiento30dPct": null,
     "RendimientoTotal12mPct": null,
+    "RendimientoLiquido12mPct": null,
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -2957,6 +3505,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": null,
     "CorteActivo": null,
+    "Cuentas": "",
+    "ActivoNetoFondoMilesCRC": null,
+    "ActivoNetoFondoMilesMoneda": "",
+    "ActivoNetoSerieMilesMoneda": null,
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -2971,6 +3523,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INMOBILIARIO CENTROS DE SALUD INS",
     "Codigo": "FI-000000349",
     "Serie": "",
+    "ISIN": "CRINSSFL0119",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -2983,11 +3536,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "10.84",
+    "RendimientoLiquido12mPct": "15.26",
     "AnualizadoEstimado3aPct": 29.5951,
     "AnualizadoEstimado5aPct": 19.2462,
     "AnualizadoEstimado10aPct": "",
@@ -3000,6 +3556,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "29.97",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "76",
+    "ActivoNetoFondoMilesCRC": "13446427",
+    "ActivoNetoFondoMilesMoneda": 30188,
+    "ActivoNetoSerieMilesMoneda": "30188",
     "OcupacionPorAreaPct": 100.0,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3014,6 +3574,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INS INMOBILIARIO",
     "Codigo": "FI-000000133",
     "Serie": "",
+    "ISIN": "CRINSSFL0028",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -3026,11 +3587,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.75",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA-.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "6.2",
+    "RendimientoLiquido12mPct": "5.56",
     "AnualizadoEstimado3aPct": 5.0786,
     "AnualizadoEstimado5aPct": 3.6628,
     "AnualizadoEstimado10aPct": 5.262,
@@ -3043,6 +3607,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "20.93",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "205",
+    "ActivoNetoFondoMilesCRC": "20969646",
+    "ActivoNetoFondoMilesMoneda": 47077,
+    "ActivoNetoSerieMilesMoneda": "47077",
     "OcupacionPorAreaPct": 88.6099,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -3057,6 +3625,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO INS - LIQUIDEZ C",
     "Codigo": "BACLACcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3069,11 +3638,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.15",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El plazo para reembolso será el día hábil siguiente a la solicitud (T+1) y hasta el plazo máximo de tres días hábiles contados a partir de la solicitud (T+3). Para los rembolsos, el precio que se utilizará será el que se determine al cierre contable del día de la orden de rembolso en firme, o el precio que se determine al cierre contable del día anterior a la fecha de liquidación, en el caso de la liquidación total de un fondo. De acuerdo con lo señalado en el Reglamento General sobre Sociedades Administradoras y Fondos de Inversión. Cuando las solicitudes de reembolso superen un 10% del total de activo neto del fondo, y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto, éstas pueden ser liquidadas en un plazo máximo de 15 días naturales. En el caso de que se reciban órdenes de rembolso un día previo a días no hábiles bursátiles, el valor de la participación que se aplique para el rembolso debe incorporar el precio del día de la orden de reembolso, así como el devengo de intereses efectivos, comisiones de administración y otros gastos e ingresos periódicos de los días no hábiles bursátiles inmediatos posteriores.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.41",
     "RendimientoTotal12mPct": "2.49",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.8557,
     "AnualizadoEstimado5aPct": 3.1076,
     "AnualizadoEstimado10aPct": 3.1442,
@@ -3086,6 +3658,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.05",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "802",
+    "ActivoNetoFondoMilesCRC": "11582364",
+    "ActivoNetoFondoMilesMoneda": 11582364,
+    "ActivoNetoSerieMilesMoneda": "11582364",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 94.2515,
@@ -3100,6 +3676,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO INS - LIQUIDEZ D",
     "Codigo": "BACLAD$FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3112,11 +3689,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.5",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El plazo para reembolso será el día hábil siguiente a la solicitud (T+1) y hasta el plazo máximo de tres días hábiles contados a partir de la solicitud (T+3). Para los rembolsos, el precio que se utilizará será el que se determine al cierre contable del día de la orden de rembolso en firme, o el precio que se determine al cierre contable del día anterior a la fecha de liquidación, en el caso de la liquidación total de un fondo. De acuerdo con lo señalado en el Reglamento General sobre Sociedades Administradoras y Fondos de Inversión. Cuando las solicitudes de reembolso superen un 10% del total de activo neto del fondo, y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto, éstas pueden ser liquidadas en un plazo máximo de 15 días naturales. En el caso de que se reciban órdenes de rembolso un día previo a días no hábiles bursátiles, el valor de la participación que se aplique para el rembolso debe incorporar el precio del día de la orden de reembolso, así como el devengo de intereses efectivos, comisiones de administración y otros gastos e ingresos periódicos de los días no hábiles bursátiles inmediatos posteriores.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.73",
     "RendimientoTotal12mPct": "2.92",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.1598,
     "AnualizadoEstimado5aPct": 2.6738,
     "AnualizadoEstimado10aPct": 2.2172,
@@ -3129,6 +3709,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "828",
+    "ActivoNetoFondoMilesCRC": "15065244",
+    "ActivoNetoFondoMilesMoneda": 33822,
+    "ActivoNetoSerieMilesMoneda": "33822",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3143,6 +3727,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO INS - LIQUIDEZ PUBLICO C",
     "Codigo": "BACREDILASC¢FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3155,11 +3740,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.2",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El plazo para reembolso será el día hábil siguiente a la solicitud (T+1) y hasta el plazo máximo de tres días hábiles contados a partir de la solicitud (T+3). Para los rembolsos, el precio que se utilizará será el que se determine al cierre contable del día de la orden de rembolso en firme, o el precio que se determine al cierre contable del día anterior a la fecha de liquidación, en el caso de la liquidación total de un fondo. De acuerdo con lo señalado en el Reglamento General sobre Sociedades Administradoras y Fondos de Inversión. Cuando las solicitudes de reembolso superen un 10% del total de activo neto del fondo, y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto, éstas pueden ser liquidadas en un plazo máximo de 15 días naturales. En el caso de que se reciban órdenes de rembolso un día previo a días no hábiles bursátiles, el valor de la participación que se aplique para el rembolso debe incorporar el precio del día de la orden de reembolso, así como el devengo de intereses efectivos, comisiones de administración y otros gastos e ingresos periódicos de los días no hábiles bursátiles inmediatos posteriores.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.25",
     "RendimientoTotal12mPct": "2.42",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.709,
     "AnualizadoEstimado5aPct": 2.9481,
     "AnualizadoEstimado10aPct": "",
@@ -3172,6 +3760,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "261",
+    "ActivoNetoFondoMilesCRC": "53922206",
+    "ActivoNetoFondoMilesMoneda": 53922206,
+    "ActivoNetoSerieMilesMoneda": "53922206",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3186,6 +3778,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO INS - LIQUIDEZ PUBLICO D",
     "Codigo": "BANCREDILASD$FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3198,11 +3791,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.8",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El plazo para reembolso será el día hábil siguiente a la solicitud (T+1) y hasta el plazo máximo de tres días hábiles contados a partir de la solicitud (T+3). Para los rembolsos, el precio que se utilizará será el que se determine al cierre contable del día de la orden de rembolso en firme, o el precio que se determine al cierre contable del día anterior a la fecha de liquidación, en el caso de la liquidación total de un fondo. De acuerdo con lo señalado en el Reglamento General sobre Sociedades Administradoras y Fondos de Inversión. Cuando las solicitudes de reembolso superen un 10% del total de activo neto del fondo, y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto, éstas pueden ser liquidadas en un plazo máximo de 15 días naturales. En el caso de que se reciban órdenes de rembolso un día previo a días no hábiles bursátiles, el valor de la participación que se aplique para el rembolso debe incorporar el precio del día de la orden de reembolso, así como el devengo de intereses efectivos, comisiones de administración y otros gastos e ingresos periódicos de los días no hábiles bursátiles inmediatos posteriores.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.49",
     "RendimientoTotal12mPct": "2.43",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.7664,
     "AnualizadoEstimado5aPct": 2.3342,
     "AnualizadoEstimado10aPct": 1.9022,
@@ -3215,6 +3811,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.05",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "227",
+    "ActivoNetoFondoMilesCRC": "9029508",
+    "ActivoNetoFondoMilesMoneda": 20271,
+    "ActivoNetoSerieMilesMoneda": "20271",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3229,6 +3829,7 @@ window.fondosCR = [
     "Fondo": "INS FONDO DE INVERSION  FINANCIERO ABIERTO DE CRECIMIENTO NO DIVERSIFICADO COLONES",
     "Codigo": "FI-000000226",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -3241,11 +3842,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención en un tiempo máximo de diez hábiles contados a partir del día hábil siguiente de presentada la solicitud de acuerdo con lo que señala el Reglamento General sobre Sociedades Administradoras y Fondos de Inversión (RGSAFI). Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Para las redenciones que superen el 10% del activo total, podrán ser liquidadas has un plazo máximo de 15 días naturales según el Reglamento General de Sociedades de Fondos de Inversión. En caso de que las solicitudes de reembolso superen el 25% del activo del fondo en una fecha determinada, el plazo para reembolso podrá ser de hasta 30 días naturales. Las solicitudes se atenderán por orden de presentación. Las solicitudes que entren después de la hora de corte son consideradas como del día hábil siguiente y de presentarse una ampliación del plazo de reembolso la prioridad se dará en la regla \"primero en tiempo, primero en derecho\".",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "3.46",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.6945,
     "AnualizadoEstimado5aPct": 4.4142,
     "AnualizadoEstimado10aPct": 5.2813,
@@ -3258,6 +3862,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.37,
     "EndeudamientoPct": "0.46",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "226",
+    "ActivoNetoFondoMilesCRC": "4212014",
+    "ActivoNetoFondoMilesMoneda": 4212014,
+    "ActivoNetoSerieMilesMoneda": "4212014",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3272,6 +3880,7 @@ window.fondosCR = [
     "Fondo": "INS FONDO DE INVERSION FINANCIERO ABIERTO DE CRECIMIENTO NO DIVERSIFICADO DOLARES",
     "Codigo": "FI-000000311",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -3284,11 +3893,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.5",
     "ComisionesSalida": "[{\"Porcentaje\": 5.0, \"Rango de Permanencia\": \"FECHA FOCAL DE SEIS MESES\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "El inversionista podrá disponer de su redención en un tiempo máximo diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud de acuerdo con lo que señala el Reglamento General sobre Sociedades Administradoras y Fondos de Inversión (RGSAFI). Se entiende como día hábil los días en los cuales opera el Sistema Bancario Nacional y la Bolsa Nacional de Valores. Para las redenciones que superen el 10% del activo total, podrán ser liquidadas has un plazo máximo de 15 días naturales según el Reglamento General de Sociedades de Fondos de Inversión. En caso de que las solicitudes de reembolso superen el 25% del activo del fondo en una fecha determinada, el plazo para reembolso podrá ser de hasta 30 días naturales. Las solicitudes se atenderán por orden de presentación. Las solicitudes que entren después de la hora de corte son consideradas como del día hábil siguiente y de presentarse una ampliación del plazo de reembolso la prioridad se dará en la regla \"primero en tiempo, primero en derecho\".",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-09-30",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "3.09",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.3306,
     "AnualizadoEstimado5aPct": 3.5253,
     "AnualizadoEstimado10aPct": 4.0109,
@@ -3301,6 +3913,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.50",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "174",
+    "ActivoNetoFondoMilesCRC": "1111032",
+    "ActivoNetoFondoMilesMoneda": 2494,
+    "ActivoNetoSerieMilesMoneda": "2494",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3315,6 +3931,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION CONCENTRADO CERRADO DE DEUDAS SOBERANAS MUNDIALES MULTIFONDOS NO DIVERSIFICADO",
     "Codigo": "FI-000000057",
     "Serie": "",
+    "ISIN": "CRMULTIG0056",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -3327,11 +3944,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AAAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.27",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.0566,
     "AnualizadoEstimado5aPct": 3.9759,
     "AnualizadoEstimado10aPct": 4.4015,
@@ -3344,6 +3964,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "0.05",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "280",
+    "ActivoNetoFondoMilesCRC": "10178294",
+    "ActivoNetoFondoMilesMoneda": 22850,
+    "ActivoNetoSerieMilesMoneda": "22850",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 55.4294,
@@ -3358,6 +3982,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE DESARROLLO DE PROYECTOS MULTIFONDOS",
     "Codigo": "FI-000000131",
     "Serie": "",
+    "ISIN": "CRMULTIL0166",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "DESARROLLO DE PROYECTOS",
     "Objetivo": "CRECIMIENTO",
@@ -3370,11 +3995,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "B.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -3387,6 +4015,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 13.165,
     "EndeudamientoPct": "1.51",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "48",
+    "ActivoNetoFondoMilesCRC": "345743",
+    "ActivoNetoFondoMilesMoneda": 776,
+    "ActivoNetoSerieMilesMoneda": "776",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -3401,6 +4033,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE DESARROLLO DE PROYECTOS MULTIFONDOS SECRT ESCALANTE",
     "Codigo": "FI-000000380",
     "Serie": "",
+    "ISIN": "CRMULTIG0262",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "DESARROLLO DE PROYECTOS",
     "Objetivo": "CRECIMIENTO",
@@ -3413,11 +4046,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-12-07",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "19.21",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -3430,6 +4066,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 13.165,
     "EndeudamientoPct": "22.99",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "66",
+    "ActivoNetoFondoMilesCRC": "2795358",
+    "ActivoNetoFondoMilesMoneda": 6276,
+    "ActivoNetoSerieMilesMoneda": "6276",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -3444,6 +4084,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE INGRESO CERRADO C MULTIFONDOS NO DIVERSIFICADO",
     "Codigo": "FI-000000056",
     "Serie": "",
+    "ISIN": "CRMULTIH0030",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -3456,11 +4097,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.5",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "6.44",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 6.5433,
     "AnualizadoEstimado5aPct": 6.8034,
     "AnualizadoEstimado10aPct": 7.0682,
@@ -3473,6 +4117,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 5.59,
     "EndeudamientoPct": "0.07",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "613",
+    "ActivoNetoFondoMilesCRC": "63212269",
+    "ActivoNetoFondoMilesMoneda": 63212269,
+    "ActivoNetoSerieMilesMoneda": "63212269",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -3487,6 +4135,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION DE INGRESO CERRADO MULTIFONDOS NO DIVERSIFICADO",
     "Codigo": "FI-000000040",
     "Serie": "",
+    "ISIN": "CRMULTIH0022",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -3499,11 +4148,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.8",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.9",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 5.0065,
     "AnualizadoEstimado5aPct": 5.1035,
     "AnualizadoEstimado10aPct": 4.6136,
@@ -3516,6 +4168,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "0.52",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "614",
+    "ActivoNetoFondoMilesCRC": "25278371",
+    "ActivoNetoFondoMilesMoneda": 56750,
+    "ActivoNetoSerieMilesMoneda": "56750",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3530,6 +4186,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSIÓN EQUILIBRIO MULTIFONDOS NO DIVERSIFICADO",
     "Codigo": "FI-000000366",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -3542,11 +4199,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"MINIMO DE PERMANENCIA 6 MESES\", \"Forma de Pago\": \"FLAT\"}]",
+    "PlazoReembolsoProspecto": "Los reembolsos de las instrucciones que se reciban el primer miércoles del mes, antes de las 2.00 pm, se realizarán el tercer miércoles del mismo mes en que se recibió la orden. Los reembolsos de las instrucciones que se reciban posterior al día y hora de corte, se realizarán el mes siguiente.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-0.11",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 6.7736,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -3559,6 +4219,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "316",
+    "ActivoNetoFondoMilesCRC": "5960294",
+    "ActivoNetoFondoMilesMoneda": 13381,
+    "ActivoNetoSerieMilesMoneda": "13381",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 34.5675,
@@ -3573,6 +4237,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION FLUJO MULTIFONDOS COLONES",
     "Codigo": "FI-000000389",
     "Serie": "",
+    "ISIN": null,
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -3585,11 +4250,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": null,
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"SI EL INVERSIONISTA SOLICITA EL REEMBOLSO PARCIAL O TOTAL DE LAS PARTICIPACIONES ANTES DE CUMPLIDO EL AÑO EN EL FONDO (PLAZO MINIMO DE PERMANENCIA).\", \"Forma de Pago\": \"FLAT\"}]",
+    "PlazoReembolsoProspecto": "El fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo de diez días hábiles, desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de la hora de corte establecida.",
     "Calificacion": "",
     "Calificadora": "",
     "FechaCalificacion": "",
     "NotaRiesgo": "ESTE PRODUCTO CUENTA CON UN PLAZO DE DOCE MESES A PARTIR DE LA FECHA DE CUMPLIMIENTO DE REQUISITOS PARA CONTAR CON LA PRIMERA CALIFICACION.",
+    "Rendimiento30dPct": null,
     "RendimientoTotal12mPct": null,
+    "RendimientoLiquido12mPct": null,
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -3602,6 +4270,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": null,
     "CorteActivo": null,
+    "Cuentas": "",
+    "ActivoNetoFondoMilesCRC": null,
+    "ActivoNetoFondoMilesMoneda": "",
+    "ActivoNetoSerieMilesMoneda": null,
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -3616,6 +4288,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION GLOBAL MULTIFONDOS NO DIVERSIFICADO",
     "Codigo": "FI-000000323",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -3628,11 +4301,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "[{\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"SI EL INVERSIONISTA SOLICITA EL REEMBOLSO PARCIAL O TOTAL DE LAS PARTICIPACIONES ANTES DE CUMPLIDOS LOS SEIS MESES EN EL FONDO\", \"Forma de Pago\": \"FLAT\"}]",
+    "PlazoReembolsoProspecto": "Los reembolsos de las instrucciones que se reciban hasta el día miércoles antes de la hora de corte se realizarán el miércoles siguiente a la solicitud (t+7) o bien, en caso de días feriados, al día hábil siguiente. Los reembolsos de las instrucciones que se reciban a partir del día miércoles después de la hora de corte se realizarán el miércoles de la semana subsiguiente al último pago realizado por el fondo (t+14), o bien en caso de días feriados, el pago se efectuará al día hábil siguiente.",
     "Calificacion": "AA-rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "0.46",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 8.6167,
     "AnualizadoEstimado5aPct": 2.8825,
     "AnualizadoEstimado10aPct": 5.3558,
@@ -3645,6 +4321,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "443",
+    "ActivoNetoFondoMilesCRC": "7973121",
+    "ActivoNetoFondoMilesMoneda": 17900,
+    "ActivoNetoSerieMilesMoneda": "17900",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 29.3735,
@@ -3659,6 +4339,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INMOBILIARIO MULTIFONDOS",
     "Codigo": "FI-000000015",
     "Serie": "",
+    "ISIN": "CRMULTIL0018",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -3671,11 +4352,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.75",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "2.26",
+    "RendimientoLiquido12mPct": "3.95",
     "AnualizadoEstimado3aPct": 2.9073,
     "AnualizadoEstimado5aPct": 3.5177,
     "AnualizadoEstimado10aPct": 5.0836,
@@ -3688,6 +4372,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "30.96",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1111",
+    "ActivoNetoFondoMilesCRC": "93572117",
+    "ActivoNetoFondoMilesMoneda": 210071,
+    "ActivoNetoSerieMilesMoneda": "210071",
     "OcupacionPorAreaPct": 84.6763,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3702,6 +4390,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION NO DIVERSIFICADO CERRADO DE PRODUCTOS FINANCIEROS MULTIFONDOS",
     "Codigo": "FI-000000092",
     "Serie": "",
+    "ISIN": "CRMULTIG0106",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -3714,11 +4403,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.75",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.91",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 4.8366,
     "AnualizadoEstimado5aPct": 5.0593,
     "AnualizadoEstimado10aPct": 5.3552,
@@ -3731,6 +4423,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "0.08",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1012",
+    "ActivoNetoFondoMilesCRC": "42965772",
+    "ActivoNetoFondoMilesMoneda": 96459,
+    "ActivoNetoSerieMilesMoneda": "96459",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3745,6 +4441,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION PREMIUM NO DIVERSIFICADO",
     "Codigo": "MULPREMIUM$FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3757,11 +4454,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos de las participaciones se realizarán a partir del día hábil siguiente a la solicitud (t + 1). Cuando las solicitudes de reembolso de un solo inversionista superen el 10% del activo neto, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto, el fondo podría redimir las participaciones en un plazo máximo de hasta 20 días naturales; respetando las fechas de recepción de cada una de las ordenes de reembolso, es decir, primero en tiempo, primero en derecho.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.97",
     "RendimientoTotal12mPct": "2.91",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.4057,
     "AnualizadoEstimado5aPct": 2.9074,
     "AnualizadoEstimado10aPct": 2.3316,
@@ -3774,6 +4474,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "3360",
+    "ActivoNetoFondoMilesCRC": "55576074",
+    "ActivoNetoFondoMilesMoneda": 124769,
+    "ActivoNetoSerieMilesMoneda": "124769",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 99.7165,
@@ -3788,6 +4492,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION SUMA NO DIVERSIFICADO",
     "Codigo": "MULSUMAcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3800,11 +4505,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos de las participaciones se realizarán a partir del día hábil siguiente a la solicitud (t + 1). Cuando las solicitudes de reembolso de un solo inversionista superen el 10% del activo neto, o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto, el fondo podría redimir las participaciones en un plazo máximo de hasta 20 días naturales; respetando las fechas de recepción de cada una de las ordenes de reembolso, es decir, primero en tiempo, primero en derecho.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.52",
     "RendimientoTotal12mPct": "2.58",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.8562,
     "AnualizadoEstimado5aPct": 3.0012,
     "AnualizadoEstimado10aPct": 2.8764,
@@ -3817,6 +4525,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1389",
+    "ActivoNetoFondoMilesCRC": "19652903",
+    "ActivoNetoFondoMilesMoneda": 19652903,
+    "ActivoNetoSerieMilesMoneda": "19652903",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3831,6 +4543,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION CONFIANZA BP COLONES (NO DIVERSIFICADO)",
     "Codigo": "FI-000000357",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3843,11 +4556,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.15",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo realizará los rembolsos (recompra de las participaciones) a partir del día hábil siguiente a la solicitud (t+1), siempre y cuando se haya realizado la solicitud dentro del horario establecido. El plazo máximo para los rembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el rembolso se realizará el siguiente día hábil correspondiente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "0.91",
     "RendimientoTotal12mPct": "1.36",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.3763,
     "AnualizadoEstimado5aPct": 3.278,
     "AnualizadoEstimado10aPct": "",
@@ -3860,6 +4576,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "216",
+    "ActivoNetoFondoMilesCRC": "9079481",
+    "ActivoNetoFondoMilesMoneda": 9079481,
+    "ActivoNetoSerieMilesMoneda": "9079481",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3874,6 +4594,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION CONFIANZA BP DOLARES (NO DIVERSIFICADO)",
     "Codigo": "FI-000000356",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -3886,11 +4607,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo realizará los rembolsos (recompra de las participaciones) a partir del día hábil siguiente a la solicitud (t+1), siempre y cuando se haya realizado la solicitud dentro del horario establecido. El plazo máximo para los rembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el rembolso se realizará el siguiente día hábil correspondiente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "0.61",
     "RendimientoTotal12mPct": "0.86",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 1.1663,
     "AnualizadoEstimado5aPct": 1.1167,
     "AnualizadoEstimado10aPct": "",
@@ -3903,6 +4627,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.00",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "51",
+    "ActivoNetoFondoMilesCRC": "1370686",
+    "ActivoNetoFondoMilesMoneda": 3077,
+    "ActivoNetoSerieMilesMoneda": "3077",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3917,6 +4645,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR CRECIMIENTO MIXTO COLONES (NO DIVERSIFICADO)",
     "Codigo": "FI-000000374",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -3929,11 +4658,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.75",
     "ComisionesSalida": "[{\"Porcentaje\": 5.0, \"Rango de Permanencia\": \"6 MESES (APLICA POR ORDEN DE INVERSION)\", \"Forma de Pago\": \"FLAT\"}]",
+    "PlazoReembolsoProspecto": "El fondo realizará los reembolsos (recompra de las participaciones) a partir de cinco a diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud de retiro, considerando la hora de corte. El plazo máximo para los reembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el reembolso se realizará el siguiente día hábil correspondiente.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.37",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -3946,6 +4678,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.37,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "98",
+    "ActivoNetoFondoMilesCRC": "1375071",
+    "ActivoNetoFondoMilesMoneda": 1375071,
+    "ActivoNetoSerieMilesMoneda": "1375071",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -3960,6 +4696,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR CRECIMIENTO MIXTO DOLARES (NO DIVERSIFICADO)",
     "Codigo": "FI-000000375",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -3972,11 +4709,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.5",
     "ComisionesSalida": "[{\"Porcentaje\": 3.0, \"Rango de Permanencia\": \"6 MESES (APLICA POR ORDEN DE INVERSION)\", \"Forma de Pago\": \"FLAT\"}]",
+    "PlazoReembolsoProspecto": "El fondo realizará los reembolsos (recompra de las participaciones) a partir de cinco a diez días hábiles contados a partir del día hábil siguiente de presentada la solicitud de retiro, considerando la hora de corte. El plazo máximo para los reembolsos que superen el 10% del total de activo neto del fondo será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el reembolso se realizará el siguiente día hábil correspondiente.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "3.09",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -3989,6 +4729,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.01",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "56",
+    "ActivoNetoFondoMilesCRC": "607767",
+    "ActivoNetoFondoMilesMoneda": 1364,
+    "ActivoNetoSerieMilesMoneda": "1364",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4003,6 +4747,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR INMOBILIARIO (FINPO INMOBILIARIO)",
     "Codigo": "FI-000000061",
     "Serie": "",
+    "ISIN": "CRPSFI0L0027",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -4015,11 +4760,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.5",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "A+.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "0.9",
+    "RendimientoLiquido12mPct": "7.16",
     "AnualizadoEstimado3aPct": 2.1823,
     "AnualizadoEstimado5aPct": 1.0735,
     "AnualizadoEstimado10aPct": 1.8715,
@@ -4032,6 +4780,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "3.74",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "83",
+    "ActivoNetoFondoMilesCRC": "15575141",
+    "ActivoNetoFondoMilesMoneda": 34967,
+    "ActivoNetoSerieMilesMoneda": "34967",
     "OcupacionPorAreaPct": 66.0448,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -4046,6 +4798,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR INMOBILIARIO ZETA",
     "Codigo": "FI-000000240",
     "Serie": "",
+    "ISIN": "CRPSFI0L0076",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -4058,11 +4811,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.66",
+    "RendimientoLiquido12mPct": "3.22",
     "AnualizadoEstimado3aPct": 5.0348,
     "AnualizadoEstimado5aPct": 3.413,
     "AnualizadoEstimado10aPct": 3.7166,
@@ -4075,6 +4831,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "2.70",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "266",
+    "ActivoNetoFondoMilesCRC": "31225249",
+    "ActivoNetoFondoMilesMoneda": 70101,
+    "ActivoNetoSerieMilesMoneda": "70101",
     "OcupacionPorAreaPct": 89.3766,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -4089,6 +4849,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR LIQUIDEZ MIXTO COLONES NO DIVERSIFICADO",
     "Codigo": "FI-000000182",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4101,11 +4862,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.35",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo realizará los rembolsos (recompra de las participaciones) a partir del día hábil siguiente a la solicitud (t+1), siempre y cuando se haya realizado la solicitud dentro del horario establecido. El plazo máximo para los rembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el rembolso se realizará el siguiente día hábil correspondiente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.35",
     "RendimientoTotal12mPct": "2.36",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.6325,
     "AnualizadoEstimado5aPct": 3.1329,
     "AnualizadoEstimado10aPct": 3.4481,
@@ -4118,6 +4882,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "731",
+    "ActivoNetoFondoMilesCRC": "17963389",
+    "ActivoNetoFondoMilesMoneda": 17963389,
+    "ActivoNetoSerieMilesMoneda": "17963389",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 98.5661,
@@ -4132,6 +4900,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR LIQUIDEZ MIXTO DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000183",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4144,11 +4913,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.7",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo realizará los rembolsos (recompra de las participaciones) a partir del día hábil siguiente a la solicitud (t+1), siempre y cuando se haya realizado la solicitud dentro del horario establecido. El plazo máximo para los rembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el rembolso se realizará el siguiente día hábil correspondiente.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.02",
     "RendimientoTotal12mPct": "2.67",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.956,
     "AnualizadoEstimado5aPct": 2.5855,
     "AnualizadoEstimado10aPct": 2.3528,
@@ -4161,6 +4933,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "354",
+    "ActivoNetoFondoMilesCRC": "2611565",
+    "ActivoNetoFondoMilesMoneda": 5863,
+    "ActivoNetoSerieMilesMoneda": "5863",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4175,6 +4951,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR MERCADO DE DINERO COLONES (NO DIVERSIFICADO)",
     "Codigo": "FI-000000006",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4187,11 +4964,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo realizará los rembolsos (recompra de las participaciones) a partir del día hábil siguiente a la solicitud (t+1), siempre y cuando se haya realizado la solicitud dentro del horario establecido. El plazo máximo para los rembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el rembolso se realizará el siguiente día hábil correspondiente. Finalmente se debe indicar que las liquidaciones de las órdenes de redención estarán disponibles después de las 2:00 p.m.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.01",
     "RendimientoTotal12mPct": "2.19",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.6952,
     "AnualizadoEstimado5aPct": 3.1796,
     "AnualizadoEstimado10aPct": 3.2521,
@@ -4204,6 +4984,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.04",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "433",
+    "ActivoNetoFondoMilesCRC": "140003029",
+    "ActivoNetoFondoMilesMoneda": 140003029,
+    "ActivoNetoSerieMilesMoneda": "140003029",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4218,6 +5002,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION POPULAR MERCADO DE DINERO DOLARES (NO DIVERSIFICADO)",
     "Codigo": "FI-000000007",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4230,11 +5015,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.8",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo realizará los rembolsos (recompra de las participaciones) a partir del día hábil siguiente a la solicitud (t+1), siempre y cuando se haya realizado la solicitud dentro del horario establecido. El plazo máximo para los rembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de veinte días naturales y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto del fondo, el plazo máximo será de veinticinco días naturales. En el caso de las solicitudes de retiro que se presenten los días viernes, el rembolso se realizará el siguiente día hábil correspondiente. Finalmente se debe indicar que las liquidaciones de las órdenes de redención estarán disponibles después de las 2:00 p.m.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-04",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.76",
     "RendimientoTotal12mPct": "2.52",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.8058,
     "AnualizadoEstimado5aPct": 2.5295,
     "AnualizadoEstimado10aPct": 2.2598,
@@ -4247,6 +5035,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "379",
+    "ActivoNetoFondoMilesCRC": "25491968",
+    "ActivoNetoFondoMilesMoneda": 57230,
+    "ActivoNetoSerieMilesMoneda": "57230",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4261,6 +5053,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INMOBILIARIO PRIVAL",
     "Codigo": "FI-000000335",
     "Serie": "",
+    "ISIN": "CRPRSFIL0019",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -4273,11 +5066,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "4.75",
+    "RendimientoLiquido12mPct": "3.68",
     "AnualizadoEstimado3aPct": 5.1933,
     "AnualizadoEstimado5aPct": 4.5291,
     "AnualizadoEstimado10aPct": "",
@@ -4290,6 +5086,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "24.68",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "294",
+    "ActivoNetoFondoMilesCRC": "58546068",
+    "ActivoNetoFondoMilesMoneda": 131437,
+    "ActivoNetoSerieMilesMoneda": "131437",
     "OcupacionPorAreaPct": 81.2331,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4304,6 +5104,7 @@ window.fondosCR = [
     "Fondo": "PRIVAL FONDO DE INVERSION CERRADO DE RENTAS",
     "Codigo": "FI-000000339",
     "Serie": "",
+    "ISIN": "CRPRSFIH0023",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -4316,11 +5117,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "0.68",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 6.1511,
     "AnualizadoEstimado5aPct": 5.7399,
     "AnualizadoEstimado10aPct": "",
@@ -4333,6 +5137,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "5.42",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "593",
+    "ActivoNetoFondoMilesCRC": "43560230",
+    "ActivoNetoFondoMilesMoneda": 97794,
+    "ActivoNetoSerieMilesMoneda": "97794",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 63.3129,
@@ -4347,6 +5155,7 @@ window.fondosCR = [
     "Fondo": "PRIVAL FONDO DE INVERSION CERRADO DE RENTAS COLONES",
     "Codigo": "FI-000000369",
     "Serie": "",
+    "ISIN": "CRPRSFIH0031",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "INGRESO",
@@ -4359,11 +5168,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "5.59",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 5.384,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -4376,6 +5188,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 5.59,
     "EndeudamientoPct": "7.37",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "87",
+    "ActivoNetoFondoMilesCRC": "12238444",
+    "ActivoNetoFondoMilesMoneda": 12238444,
+    "ActivoNetoSerieMilesMoneda": "12238444",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -4390,6 +5206,7 @@ window.fondosCR = [
     "Fondo": "PRIVAL FONDO DE INVERSION CRECIMIENTO DE MEGATENDENCIAS NO DIVERSIFICADO",
     "Codigo": "FI-000000361",
     "Serie": "Serie A",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -4402,11 +5219,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "[{\"Porcentaje\": 2.0, \"Rango de Permanencia\": \"EL FONDO COBRARA UN 2% ANUALIZADO SOBRE EL MONTO DE RETIRO, SI ESTE SE REALIZA EN UNA FECHA DISTINTA A FECHA FOCAL.\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Los inversionistas que soliciten el reembolso de sus participaciones en las fechas focales y antes de las 2:00 p.m. se harán el reembolso de estas en las fechas establecidas (los días 22 de cada mes). En caso de no ser día hábil, el pago se traslada día hábil siguiente y la fecha de solicitud al día hábil anterior. Para el reembolso de las participaciones en fechas no focales el fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo máximo de 5 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de las 2:00p.m.",
     "Calificacion": "A+rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-1.58",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 5.4534,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -4419,6 +5239,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "2.21",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "61",
+    "ActivoNetoFondoMilesCRC": "9209163",
+    "ActivoNetoFondoMilesMoneda": 20674,
+    "ActivoNetoSerieMilesMoneda": "2950",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4433,6 +5257,7 @@ window.fondosCR = [
     "Fondo": "PRIVAL FONDO DE INVERSION CRECIMIENTO DE MEGATENDENCIAS NO DIVERSIFICADO",
     "Codigo": "FI-000000361",
     "Serie": "Serie B",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -4445,11 +5270,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.5",
     "ComisionesSalida": "[{\"Porcentaje\": 2.0, \"Rango de Permanencia\": \"EL FONDO COBRARA UN 2% ANUALIZADO SOBRE EL MONTO DE RETIRO, SI ESTE SE REALIZA EN UNA FECHA DISTINTA A FECHA FOCAL.\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Los inversionistas que soliciten el reembolso de sus participaciones en las fechas focales y antes de las 2:00 p.m. se harán el reembolso de estas en las fechas establecidas (los días 22 de cada mes). En caso de no ser día hábil, el pago se traslada día hábil siguiente y la fecha de solicitud al día hábil anterior. Para el reembolso de las participaciones en fechas no focales el fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo máximo de 5 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de las 2:00p.m.",
     "Calificacion": "A+rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-0.75",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 6.5047,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -4462,6 +5290,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "2.21",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "61",
+    "ActivoNetoFondoMilesCRC": "9209163",
+    "ActivoNetoFondoMilesMoneda": 20674,
+    "ActivoNetoSerieMilesMoneda": "17724",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4476,6 +5308,7 @@ window.fondosCR = [
     "Fondo": "PRIVAL FONDO DE INVERSION MERCADO DE DINERO DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000326",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4488,11 +5321,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.95",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Prival S.F.I. Sin embargo el Fondo podrá efectuar la redención de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.88",
     "RendimientoTotal12mPct": "2.82",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.342,
     "AnualizadoEstimado5aPct": 2.901,
     "AnualizadoEstimado10aPct": 2.4108,
@@ -4505,6 +5341,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.09",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1428",
+    "ActivoNetoFondoMilesCRC": "40005302",
+    "ActivoNetoFondoMilesMoneda": 89813,
+    "ActivoNetoSerieMilesMoneda": "89813",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4519,6 +5359,7 @@ window.fondosCR = [
     "Fondo": "PRIVAL FONDO DE INVERSION PUBLICO COLONES NO DIVERSIFICADO",
     "Codigo": "FI-000000327",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4531,11 +5372,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.15",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Las participaciones se liquidarán a partir del día hábil siguiente luego de recibida la orden ante Prival S.F.I.; sin embargo el Fondo podrá efectuar la redención de las participaciones hasta un plazo máximo de tres días hábiles a partir de la solicitud del inversionista.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.47",
     "RendimientoTotal12mPct": "2.54",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.9225,
     "AnualizadoEstimado5aPct": 3.0974,
     "AnualizadoEstimado10aPct": "",
@@ -4548,6 +5392,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.11",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "410",
+    "ActivoNetoFondoMilesCRC": "17964704",
+    "ActivoNetoFondoMilesMoneda": 17964704,
+    "ActivoNetoSerieMilesMoneda": "17964704",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4562,6 +5410,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION SAMA LIQUIDEZ COLONES - NO DIVERSIFICADO",
     "Codigo": "FI-000000010",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4574,11 +5423,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos se realizarán el día hábil siguiente a la solicitud de retiro. Como excepción a lo dispuesto anteriormente, para los reembolsos que superen un 10% del total del activo neto del fondo, y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto, se establece un plazo máximo para la liquidación de quince días hábiles. Las solicitudes deben atenderse por orden de presentación.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.39",
     "RendimientoTotal12mPct": "2.46",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.8224,
     "AnualizadoEstimado5aPct": 3.2135,
     "AnualizadoEstimado10aPct": 3.0748,
@@ -4591,6 +5443,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.03",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "368",
+    "ActivoNetoFondoMilesCRC": "4455573",
+    "ActivoNetoFondoMilesMoneda": 4455573,
+    "ActivoNetoSerieMilesMoneda": "4455573",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4605,6 +5461,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION SAMA LIQUIDEZ DOLARES - NO DIVERSIFICADO",
     "Codigo": "FI-000000041",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4617,11 +5474,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.8",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "Los reembolsos se realizarán el día hábil siguiente a la solicitud de retiro. Como excepción a lo dispuesto anteriormente, para los reembolsos que superen un 10% del total del activo neto del fondo, y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes, exceda el 25% del activo neto, se establece un plazo máximo para la liquidación de quince días hábiles. Las solicitudes deben atenderse por orden de presentación.",
     "Calificacion": "AAf.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-11-05",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.24",
     "RendimientoTotal12mPct": "2.86",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.2195,
     "AnualizadoEstimado5aPct": 2.7037,
     "AnualizadoEstimado10aPct": 2.2493,
@@ -4634,6 +5494,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.02",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1472",
+    "ActivoNetoFondoMilesCRC": "28465075",
+    "ActivoNetoFondoMilesMoneda": 63905,
+    "ActivoNetoSerieMilesMoneda": "63905",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4648,6 +5512,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION ACCIONARIO VISTA PREMIER NO DIVERSIFICADO",
     "Codigo": "FI-000000385",
     "Serie": "",
+    "ISIN": null,
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -4660,11 +5525,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": null,
     "ComisionesSalida": "[{\"Porcentaje\": 0.5, \"Rango de Permanencia\": \"LA SERIE B: APLICA COMISION SI PLAZO DE PERMANENCIA ES MENOR A 2 AÑOS. SE CALCULA POR EL TIEMPO QUE LE FALTE PARA LLEGAR AL MINIMO DE PERMANENCIA. \", \"Forma de Pago\": \"FLAT\"}, {\"Porcentaje\": 1.0, \"Rango de Permanencia\": \"LA SERIE A: APLICA COMISION SI PLAZO DE PERMANENCIA ES MENOR A 2 AÑOS. SE CALCULA POR EL TIEMPO QUE LE FALTE PARA LLEGAR AL MINIMO DE PERMANENCIA. \", \"Forma de Pago\": \"FLAT\"}]",
+    "PlazoReembolsoProspecto": "El plazo de permanencia mínima del fondo es de 2 años. Después, se harán las redenciones de cualquiera de las 3 series del Fondo, cada mes y pagaderas el día 15 o el hábil siguiente del mes siguiente a la solicitud de reembolso de las participaciones. (Todas las solicitudes recibidas en el mes T, se cancelarán en el mes T+1). Si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto la sociedad administradora podrá liquidarlas a mayor plazo, siendo el mismo, hasta en un máximo de quince días naturales adicionales. Además, cuando la suma de las solicitudes presentadas por inversionistas diferentes durante el plazo de quince días naturales exceda el 25% del activo neto del fondo la sociedad administradora podrá liquidarlas a mayor plazo, siendo el mismo, hasta en un máximo de treinta días hábiles adicionales. En casos excepcionales de iliquidez generalizada del mercado, el Superintendente General de Valores podrá autorizar que la redención de los títulos de participación se haga en valores que conformen parte integrante del fondo.",
     "Calificacion": "",
     "Calificadora": "",
     "FechaCalificacion": "",
     "NotaRiesgo": "ESTE PRODUCTO CUENTA CON UN PLAZO DE DOCE MESES A PARTIR DE LA FECHA DE CUMPLIMIENTO DE REQUISITOS PARA CONTAR CON LA PRIMERA CALIFICACION.",
+    "Rendimiento30dPct": null,
     "RendimientoTotal12mPct": null,
+    "RendimientoLiquido12mPct": null,
     "AnualizadoEstimado3aPct": "",
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -4677,6 +5545,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": "",
     "EndeudamientoPct": null,
     "CorteActivo": null,
+    "Cuentas": "",
+    "ActivoNetoFondoMilesCRC": null,
+    "ActivoNetoFondoMilesMoneda": "",
+    "ActivoNetoSerieMilesMoneda": null,
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -4691,6 +5563,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION CONEXION VISTA DOLARES NO DIVERSIFICADO",
     "Codigo": "FI-000000360",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -4703,11 +5576,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "2",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo tendrá un plazo de diez días naturales (T+10) para realizar el reembolso de las participaciones, ese plazo inicia a partir de la solicitud en firme de reembolso por parte del inversionista. Si una solicitud o bien la suma de las solicitudes de reembolso de varios inversionistas superan el 10% del activo neto o cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales exceda el 25% del activo neto del fondo la sociedad administradora podrá liquidarlas hasta en un plazo máximo de quince días hábiles. En casos excepcionales de iliquidez generalizada del mercado, el Superintendente General de Valores podrá autorizar que la redención de los títulos de participación se haga en valores que conformen parte integrante del fondo.",
     "Calificacion": "A+rv.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-2.9451",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 11.9787,
     "AnualizadoEstimado5aPct": "",
     "AnualizadoEstimado10aPct": "",
@@ -4720,6 +5596,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.25",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1021",
+    "ActivoNetoFondoMilesCRC": "7555712",
+    "ActivoNetoFondoMilesMoneda": 16963,
+    "ActivoNetoSerieMilesMoneda": "16963",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4734,6 +5614,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION FUTURO COLONES VISTA NO DIVERSIFICADO",
     "Codigo": "VISCREcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -4746,11 +5627,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.65",
     "ComisionesSalida": "[{\"Porcentaje\": 3.0, \"Rango de Permanencia\": \"TRES MESES\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Los inversionistas que soliciten el reembolso de sus participaciones en las fechas focales y antes de las 4:00 p.m. se hará el reembolso de estas en las fechas focales establecidas: Fecha Pago 15 noviembre 15 febrero 15 mayo 15 agosto En caso de no ser día hábil, el pago se traslada al día hábil siguientes y la fecha de solicitud al día hábil anterior. Para el reembolso de las participaciones en fechas no focales el fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo máximo de 10 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de las 4:00p.m.",
     "Calificacion": "CR AAA          | AAf.cr",
     "Calificadora": "FITCH COSTA RICA CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA | MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "0001-01-01 | 2026-08-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "6.9683",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 6.0537,
     "AnualizadoEstimado5aPct": 4.9586,
     "AnualizadoEstimado10aPct": 7.1802,
@@ -4763,6 +5647,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.37,
     "EndeudamientoPct": "0.35",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "680",
+    "ActivoNetoFondoMilesCRC": "4341971",
+    "ActivoNetoFondoMilesMoneda": 4341971,
+    "ActivoNetoSerieMilesMoneda": "4341971",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 98.9862,
@@ -4777,6 +5665,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION FUTURO DOLARES VISTA NO DIVERSIFICADO",
     "Codigo": "FI-000000319",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "CRECIMIENTO",
@@ -4789,11 +5678,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "[{\"Porcentaje\": 3.0, \"Rango de Permanencia\": \"TRES MESES\", \"Forma de Pago\": \"ANUALIZADO\"}]",
+    "PlazoReembolsoProspecto": "Los inversionistas que soliciten el reembolso de sus participaciones en las fechas focales y antes de las 4:00 p.m. se hará el reembolso de estas en las fechas establecidas: Fecha Pago 15 noviembre 15 febrero 15 mayo 15 agosto En caso de no ser día hábil, el pago se traslada al día hábil siguientes y la fecha de solicitud al día hábil anterior. Para el reembolso de las participaciones en fechas no focales el fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo máximo de 10 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de las 4:00p.m.",
     "Calificacion": "AA-f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "-3.6391",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 2.5178,
     "AnualizadoEstimado5aPct": 2.7018,
     "AnualizadoEstimado10aPct": 4.2244,
@@ -4806,6 +5698,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 0.43,
     "EndeudamientoPct": "0.09",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "492",
+    "ActivoNetoFondoMilesCRC": "1427747",
+    "ActivoNetoFondoMilesMoneda": 3205,
+    "ActivoNetoSerieMilesMoneda": "3205",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 88.0833,
@@ -4820,6 +5716,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INMOBILIARIA  DE RENTA Y PLUSVALIA",
     "Codigo": "ALDINMRENTAFI",
     "Serie": "",
+    "ISIN": "CRALDSFL0066",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -4832,11 +5729,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "BBB+.cr (POS)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "8.329",
+    "RendimientoLiquido12mPct": "8.5423",
     "AnualizadoEstimado3aPct": 4.8689,
     "AnualizadoEstimado5aPct": 4.6454,
     "AnualizadoEstimado10aPct": 3.3506,
@@ -4849,6 +5749,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "10.08",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "435",
+    "ActivoNetoFondoMilesCRC": "28928867",
+    "ActivoNetoFondoMilesMoneda": 64946,
+    "ActivoNetoSerieMilesMoneda": "64946",
     "OcupacionPorAreaPct": 72.9926,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": "",
@@ -4863,6 +5767,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION INMOBILIARIO VISTA",
     "Codigo": "VISINMOFI",
     "Serie": "",
+    "ISIN": "CRVISTAL0014",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "INMOBILIARIO",
     "Objetivo": "INGRESO",
@@ -4875,11 +5780,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.25",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "",
     "Calificacion": "AA-.cr (EST)",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "",
     "RendimientoTotal12mPct": "0.6591",
+    "RendimientoLiquido12mPct": "1.7703",
     "AnualizadoEstimado3aPct": 1.3055,
     "AnualizadoEstimado5aPct": 1.9994,
     "AnualizadoEstimado10aPct": 3.4737,
@@ -4892,6 +5800,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 4.66,
     "EndeudamientoPct": "17.42",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "795",
+    "ActivoNetoFondoMilesCRC": "103481143",
+    "ActivoNetoFondoMilesMoneda": 232317,
+    "ActivoNetoSerieMilesMoneda": "232317",
     "OcupacionPorAreaPct": 78.0189,
     "CorteInmuebles": "2026-11-30",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4906,6 +5818,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION LIQUIDEZ COLONES VISTA NO DIVERSIFICADO",
     "Codigo": "VISLIcFI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "COLON (COSTA RICA)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4918,11 +5831,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "1.3",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo máximo de 2 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de las 4:00 p.m. y serán atendidas por orden de presentación. El plazo máximo para los rembolsos que superen el 10% del total de activo neto del fondo, será hasta un máximo de 5 días naturales, y para los casos cuando la suma de las solicitudes presentadas durante el plazo de quince días naturales por inversionistas diferentes exceda el 25% del activo neto del fondo, el plazo máximo será de 10 días naturales.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "3.4098",
     "RendimientoTotal12mPct": "3.5046",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.4166,
     "AnualizadoEstimado5aPct": 3.7192,
     "AnualizadoEstimado10aPct": 3.6441,
@@ -4935,6 +5851,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.485,
     "EndeudamientoPct": "0.68",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "939",
+    "ActivoNetoFondoMilesCRC": "3418410",
+    "ActivoNetoFondoMilesMoneda": 3418410,
+    "ActivoNetoSerieMilesMoneda": "3418410",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 100.0,
@@ -4949,6 +5869,7 @@ window.fondosCR = [
     "Fondo": "FONDO DE INVERSION LIQUIDEZ DOLARES VISTA NO DIVERSIFICADO",
     "Codigo": "VISLI$FI",
     "Serie": "",
+    "ISIN": "",
     "Moneda": "DOLAR (ESTADOS UNIDOS)",
     "Tipo": "FINANCIERO",
     "Objetivo": "MERCADO DE DINERO",
@@ -4961,11 +5882,14 @@ window.fondosCR = [
     "ComisionEntradaPct": 0.0,
     "ComisionAdministracionActivoPct": "0.9",
     "ComisionesSalida": "",
+    "PlazoReembolsoProspecto": "El fondo ofrecerá a sus inversionistas la redención de las participaciones respectivas en un plazo máximo de 2 días hábiles desde el momento en que presente la solicitud de redención, siempre y cuando se haga antes de las 4:00 p.m. y serán atendidas por orden de presentación.",
     "Calificacion": "AA+f.cr",
     "Calificadora": "MOODYS LOCAL CR CALIFICADORA DE RIESGO, SOCIEDAD ANONIMA",
     "FechaCalificacion": "2026-08-27",
     "NotaRiesgo": null,
+    "Rendimiento30dPct": "2.9264",
     "RendimientoTotal12mPct": "2.8918",
+    "RendimientoLiquido12mPct": "",
     "AnualizadoEstimado3aPct": 3.4421,
     "AnualizadoEstimado5aPct": 2.9775,
     "AnualizadoEstimado10aPct": 2.6124,
@@ -4978,6 +5902,10 @@ window.fondosCR = [
     "MedianaGrupo12mPct": 2.805,
     "EndeudamientoPct": "0.06",
     "CorteActivo": "2026-12-15",
+    "Cuentas": "1145",
+    "ActivoNetoFondoMilesCRC": "8217789",
+    "ActivoNetoFondoMilesMoneda": 18449,
+    "ActivoNetoSerieMilesMoneda": "18449",
     "OcupacionPorAreaPct": "",
     "CorteInmuebles": "",
     "Top5EmisoresCarteraFinancieraPct": 98.1657,
@@ -5014,217 +5942,248 @@ window.carterasCR = {
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E37D1 · Vence 06/01/2027",
-            "peso": 4.102584
+            "peso": 4.102584,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44B1 · Vence 22/01/2027",
-            "peso": 4.102428
+            "peso": 4.102428,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44I6 · Vence 22/01/2027",
-            "peso": 2.734949
+            "peso": 2.734949,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49K1 · Vence 29/04/2027",
-            "peso": 2.734335
+            "peso": 2.734335,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48G1 · Vence 02/07/2027",
-            "peso": 2.733769
+            "peso": 2.733769,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTIE3258 · Vence 28/10/2027",
-            "peso": 2.732014
+            "peso": 2.732014,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCT00E49P6 · Vence 04/08/2027",
-            "peso": 2.050017
+            "peso": 2.050017,
+            "simbolo": "BCT"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTIE37J0 · Vence 08/01/2027",
-            "peso": 1.36747
+            "peso": 1.36747,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E45H5 · Vence 05/02/2027",
-            "peso": 1.367447
+            "peso": 1.367447,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E45K9 · Vence 12/02/2027",
-            "peso": 1.367416
+            "peso": 1.367416,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN COLONES (ARTÍCULO 10) · 00BPROME48V6 · Vence 09/04/2027",
-            "peso": 1.367242
+            "peso": 1.367242,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44J4 · Vence 23/04/2027",
-            "peso": 1.367166
+            "peso": 1.367166,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44K2 · Vence 29/04/2027",
-            "peso": 1.367129
+            "peso": 1.367129,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48H9 · Vence 02/07/2027",
-            "peso": 1.366884
+            "peso": 1.366884,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN COLONES (ARTÍCULO 10) · 00BPROME2334 · Vence 08/07/2027",
-            "peso": 1.366847
+            "peso": 1.366847,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E47L3 · Vence 18/06/2027",
-            "peso": 1.366844
+            "peso": 1.366844,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE3517 · Vence 04/08/2027",
-            "peso": 1.366585
+            "peso": 1.366585,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE3897 · Vence 09/09/2027",
-            "peso": 1.36629
+            "peso": 1.36629,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE3509 · Vence 16/09/2027",
-            "peso": 1.366251
+            "peso": 1.366251,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE52J4 · Vence 19/11/2027",
-            "peso": 1.365972
+            "peso": 1.365972,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E52F5 · Vence 23/11/2027",
-            "peso": 1.36595
+            "peso": 1.36595,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E39H8 · Vence 29/01/2027",
-            "peso": 1.346863
+            "peso": 1.346863,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E47A6 · Vence 04/12/2026",
-            "peso": 0.683886
+            "peso": 0.683886,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E43Z2 · Vence 15/01/2027",
-            "peso": 0.683758
+            "peso": 0.683758,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E45F9 · Vence 05/02/2027",
-            "peso": 0.683724
+            "peso": 0.683724,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E45C6 · Vence 29/01/2027",
-            "peso": 0.683718
+            "peso": 0.683718,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44A3 · Vence 15/04/2027",
-            "peso": 0.683611
+            "peso": 0.683611,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E47T6 · Vence 29/06/2027",
-            "peso": 0.683393
+            "peso": 0.683393,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCT00E49T8 · Vence 06/08/2027",
-            "peso": 0.683333
+            "peso": 0.683333,
+            "simbolo": "BCT"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B35H1",
-            "peso": 0.359293
+            "peso": 0.359293,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP013 · CRBPDC0B7887 · Vence 25/01/2027",
-            "peso": 0.136862
+            "peso": 0.136862,
+            "simbolo": "BPDC"
           }
         ]
       }
@@ -5257,343 +6216,392 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RESERVA FEDERAL DE ESTADOS UNIDOS · pus26 · US912797VZ72 · Vence 01/12/2026",
-            "peso": 11.044573
+            "peso": 11.044573,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu27 · USP5015VAG16 · Vence 05/06/2027",
-            "peso": 9.320928
+            "peso": 9.320928,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RESERVA FEDERAL DE ESTADOS UNIDOS · pus26 · US912797VG91 · Vence 10/12/2026",
-            "peso": 7.355999
+            "peso": 7.355999,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 5.628121
+            "peso": 5.628121,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RESERVA FEDERAL DE ESTADOS UNIDOS · bus26 · US91282CJP77 · Vence 15/12/2026",
-            "peso": 4.909945
+            "peso": 4.909945,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YN782 · Vence 25/10/2027",
-            "peso": 3.681089
+            "peso": 3.681089,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YPC56 · Vence 30/04/2027",
-            "peso": 3.679796
+            "peso": 3.679796,
+            "simbolo": "BLX"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 2.864041
+            "peso": 2.864041,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx26 · US05973YWS26 · Vence 10/12/2026",
-            "peso": 2.699761
+            "peso": 2.699761,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YWU71 · Vence 11/01/2027",
-            "peso": 2.454237
+            "peso": 2.454237,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RESERVA FEDERAL DE ESTADOS UNIDOS · pus26 · US912797VA22 · Vence 03/12/2026",
-            "peso": 2.453838
+            "peso": 2.453838,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 2.163313
+            "peso": 2.163313,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YT490 · Vence 20/01/2027",
-            "peso": 1.96328
+            "peso": 1.96328,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YBQ98 · Vence 12/10/2027",
-            "peso": 1.962193
+            "peso": 1.962193,
+            "simbolo": "BLX"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 1.372747
+            "peso": 1.372747,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YWV54 · Vence 11/02/2027",
-            "peso": 1.22705
+            "peso": 1.22705,
+            "simbolo": "BLX"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E41D3 · Vence 17/02/2027",
-            "peso": 1.226723
+            "peso": 1.226723,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43V1 · Vence 09/04/2027",
-            "peso": 1.226679
+            "peso": 1.226679,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YQJ90 · Vence 24/05/2027",
-            "peso": 1.226525
+            "peso": 1.226525,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BANCO LATINOAMERICO DE COMERCIO · pbx27 · US05973YUZ86 · Vence 09/07/2027",
-            "peso": 1.226431
+            "peso": 1.226431,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO IMPROSA, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00BIMPRE2324 · Vence 03/09/2027",
-            "peso": 1.103099
+            "peso": 1.103099,
+            "simbolo": "BIMPR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO LAFISE S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00BLAFIE3126 · Vence 28/09/2027",
-            "peso": 1.103031
+            "peso": 1.103031,
+            "simbolo": "BLAFI"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 1.08734
+            "peso": 1.08734,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 0.814408
+            "peso": 0.814408,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 0.758029
+            "peso": 0.758029,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E46W2 · Vence 03/06/2027",
-            "peso": 0.735831
+            "peso": 0.735831,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 0.667945
+            "peso": 0.667945,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 0.544719
+            "peso": 0.544719,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E38N8 · Vence 22/01/2027",
-            "peso": 0.490743
+            "peso": 0.490743,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E38S7 · Vence 26/01/2027",
-            "peso": 0.490735
+            "peso": 0.490735,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E39F2 · Vence 29/01/2027",
-            "peso": 0.490728
+            "peso": 0.490728,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E39U1 · Vence 29/01/2027",
-            "peso": 0.490728
+            "peso": 0.490728,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E40H6 · Vence 05/02/2027",
-            "peso": 0.490715
+            "peso": 0.490715,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 0.481732
+            "peso": 0.481732,
+            "simbolo": "ICE"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 0.368838
+            "peso": 0.368838,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1",
-            "peso": 0.333055
+            "peso": 0.333055,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B61J3",
-            "peso": 0.245934
+            "peso": 0.245934,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA DÓLARES (ART 10) · 00MUCAPE37U2 · Vence 07/01/2027",
-            "peso": 0.245386
+            "peso": 0.245386,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA DÓLARES (ART 10) · 00MUCAPE3282 · Vence 15/01/2027",
-            "peso": 0.245376
+            "peso": 0.245376,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA DÓLARES (ART 10) · 00MUCAPE37N7 · Vence 08/01/2027",
-            "peso": 0.245366
+            "peso": 0.245366,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA DÓLARES (ART 10) · 00MUCAPE43O3 · Vence 09/04/2027",
-            "peso": 0.245338
+            "peso": 0.245338,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2043 · USP3699PGF82",
-            "peso": 0.235693
+            "peso": 0.235693,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53I2",
-            "peso": 0.137862
+            "peso": 0.137862,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2034 · USP3699PGM34",
-            "peso": 0.136925
+            "peso": 0.136925,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "BONO BAC SAN JOSE SERIE EN · CRBSJ00B2598",
-            "peso": 0.108207
+            "peso": 0.108207,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 0.101412
+            "peso": 0.101412,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 0.07114
+            "peso": 0.07114,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0",
-            "peso": 0.070124
+            "peso": 0.070124,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6",
-            "peso": 0.05557
+            "peso": 0.05557,
+            "simbolo": "G"
           }
         ]
       }
@@ -5620,28 +6628,32 @@ window.carterasCR = {
             "nombre": "MGK",
             "descripcion": "Grandes empresas de crecimiento de EE. UU.",
             "detalle": "VANGUARD MEGA CAP · amgk · US9219108167",
-            "peso": 16.956043
+            "peso": 16.956043,
+            "simbolo": "MGK"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "MGV",
             "descripcion": "Grandes empresas de EE. UU. con enfoque en valor.",
             "detalle": "VANGUARD MEGA CAP 300 VALUE ETF · US9219108407",
-            "peso": 14.298145
+            "peso": 14.298145,
+            "simbolo": "MGV"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VGK",
             "descripcion": "Acciones de empresas europeas.",
             "detalle": "VANGUARD EUROPEAN ETF · US9220428745",
-            "peso": 13.400396
+            "peso": 13.400396,
+            "simbolo": "VGK"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VWO",
             "descripcion": "Acciones de mercados emergentes.",
             "detalle": "VANGUARD MSCI EMERGING MARKE · avwo · US9220428588",
-            "peso": 9.451567
+            "peso": 9.451567,
+            "simbolo": "VWO"
           },
           {
             "clase": "Efectivo",
@@ -5655,63 +6667,72 @@ window.carterasCR = {
             "nombre": "VO",
             "descripcion": "Acciones de empresas medianas de EE. UU.",
             "detalle": "VANGUARD MID-CAP ETF · avo · US9229086296",
-            "peso": 8.845199
+            "peso": 8.845199,
+            "simbolo": "VO"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "EWJ",
             "descripcion": "Acciones de empresas japonesas.",
             "detalle": "ISHARES MSCI JAPAN INDEX FD · ISHARES MSCI JAPAN · US46434G8226",
-            "peso": 5.251261
+            "peso": 5.251261,
+            "simbolo": "EWJ"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VOOG",
             "descripcion": "Empresas de crecimiento del S&P 500, no el índice completo.",
             "detalle": "VANGUARD ADMIRAL S+P 500 GROWTH IDX · avoog · US9219325050",
-            "peso": 5.246035
+            "peso": 5.246035,
+            "simbolo": "VOOG"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VHT",
             "descripcion": "Empresas del sector salud de EE. UU.",
             "detalle": "VANGUARD HEALTH CARE ETF · avht · US92204A5048",
-            "peso": 3.749757
+            "peso": 3.749757,
+            "simbolo": "VHT"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VB",
             "descripcion": "Acciones de empresas pequeñas de EE. UU.",
             "detalle": "VANGUARD SMALL-CAP ETF · US9229087518",
-            "peso": 3.16577
+            "peso": 3.16577,
+            "simbolo": "VB"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "MSCI",
             "descripcion": "Acciones de la región del Pacífico, sin Japón.",
             "detalle": "ISHARES MSCI PACIFIC EX JPN · amsci · US4642866655",
-            "peso": 3.07637
+            "peso": 3.07637,
+            "simbolo": "MSCI"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VFH",
             "descripcion": "Empresas financieras de EE. UU.",
             "detalle": "VANGUARD FINANCIALS ETF · avfh · US92204A4058",
-            "peso": 2.781533
+            "peso": 2.781533,
+            "simbolo": "VFH"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VGT",
             "descripcion": "Empresas tecnológicas de EE. UU.",
             "detalle": "VANGUARD INFORMATION TECHNOLOGY INDEX ET · avgt · US92204A7028",
-            "peso": 2.669792
+            "peso": 2.669792,
+            "simbolo": "VGT"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IBB",
             "descripcion": "Empresas de biotecnología.",
             "detalle": "ISHARES NASDAQ BIOTECHNOLOGY ETF · US4642875565",
-            "peso": 2.056138
+            "peso": 2.056138,
+            "simbolo": "IBB"
           }
         ]
       }
@@ -5735,63 +6756,72 @@ window.carterasCR = {
             "nombre": "ID30",
             "descripcion": "iShares: bonos de empresas en dólares que vencen en 2030.",
             "detalle": "aid30 · IE0008TDJ461",
-            "peso": 15.330009
+            "peso": 15.330009,
+            "simbolo": "ID30"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "MGC",
             "descripcion": "Acciones de empresas estadounidenses de muy gran tamaño.",
             "detalle": "amgc · US9219108738",
-            "peso": 12.778847
+            "peso": 12.778847,
+            "simbolo": "MGC"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "D28A",
             "descripcion": "iShares: bonos de empresas en dólares que vencen en 2028.",
             "detalle": "ad28a · IE0000UJ3480",
-            "peso": 9.14969
+            "peso": 9.14969,
+            "simbolo": "D28A"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VEA",
             "descripcion": "Acciones de países desarrollados fuera de EE. UU.",
             "detalle": "VANGUARD FTSE DEVELOPED MARKETS · avea · US9219438580",
-            "peso": 7.377337
+            "peso": 7.377337,
+            "simbolo": "VEA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO · bde45 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 6.685004
+            "peso": 6.685004,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "PIMIN",
             "descripcion": "PIMCO: bonos de distintos tipos para generar ingresos.",
             "detalle": "PIMCO-GL.INV.SER-INC.FD INST ACC · apim · IE00B87KCF77",
-            "peso": 5.0035
+            "peso": 5.0035,
+            "simbolo": "PIMIN"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO · bde44 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 4.796512
+            "peso": 4.796512,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "PIMEI",
             "descripcion": "PIMCO: bonos de mercados emergentes.",
             "detalle": "apiin · IE0030760429",
-            "peso": 4.342195
+            "peso": 4.342195,
+            "simbolo": "PIMEI"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "NUSHY",
             "descripcion": "Nomura: bonos en dólares de mayor riesgo de impago.",
             "detalle": "NIMURA FDS · anush · IE00B3RW8498",
-            "peso": 3.996067
+            "peso": 3.996067,
+            "simbolo": "NUSHY"
           },
           {
             "clase": "Efectivo",
@@ -5805,105 +6835,120 @@ window.carterasCR = {
             "nombre": "EMLP",
             "descripcion": "Empresas de infraestructura energética norteamericana.",
             "detalle": "FIRST TRUST NORTH AMERICAN ENERGY INFR · aemlp · US33738D1019",
-            "peso": 3.362789
+            "peso": 3.362789,
+            "simbolo": "EMLP"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VWO",
             "descripcion": "Acciones de mercados emergentes.",
             "detalle": "VANGUARD MSCI EMERGING MARKE · avwo · US9220428588",
-            "peso": 3.118383
+            "peso": 3.118383,
+            "simbolo": "VWO"
           },
           {
             "clase": "Oro",
             "nombre": "GLD",
             "descripcion": "Vehículo respaldado por oro que sigue su precio.",
             "detalle": "SPDR GOLD TRUST · acciones · US78463V1070",
-            "peso": 2.824178
+            "peso": 2.824178,
+            "simbolo": "GLD"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 2.507268
+            "peso": 2.507268,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VB",
             "descripcion": "Acciones de empresas pequeñas de EE. UU.",
             "detalle": "VANGUARD SMALL-CAP ETF · US9229087518",
-            "peso": 2.012001
+            "peso": 2.012001,
+            "simbolo": "VB"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 1.761695
+            "peso": 1.761695,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VHT",
             "descripcion": "Empresas del sector salud de EE. UU.",
             "detalle": "VANGUARD HEALTH CARE ETF · avht · US92204A5048",
-            "peso": 1.732059
+            "peso": 1.732059,
+            "simbolo": "VHT"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VNQ",
             "descripcion": "Empresas que poseen o gestionan bienes raíces en EE. UU.",
             "detalle": "VANGUARD REIT ETF · acciones · US9229085538",
-            "peso": 1.730416
+            "peso": 1.730416,
+            "simbolo": "VNQ"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5 · Vence 19/11/2036",
-            "peso": 1.521726
+            "peso": 1.521726,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VPU",
             "descripcion": "Empresas de servicios públicos de EE. UU.",
             "detalle": "avpu · US92204A8760",
-            "peso": 1.352255
+            "peso": 1.352255,
+            "simbolo": "VPU"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VFH",
             "descripcion": "Empresas financieras de EE. UU.",
             "detalle": "VANGUARD FINANCIALS ETF · avfh · US92204A4058",
-            "peso": 1.199238
+            "peso": 1.199238,
+            "simbolo": "VFH"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "GSEMC",
             "descripcion": "Bonos emitidos por empresas de mercados emergentes.",
             "detalle": "GS FDS-EMERGING.MAR.CO.BD.PTF-USD-I · agsec · LU0622305927",
-            "peso": 1.09117
+            "peso": 1.09117,
+            "simbolo": "GSEMC"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VGT",
             "descripcion": "Empresas tecnológicas de EE. UU.",
             "detalle": "VANGUARD INFORMATION TECHNOLOGY INDEX ET · avgt · US92204A7028",
-            "peso": 0.912283
+            "peso": 0.912283,
+            "simbolo": "VGT"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "INGIU",
             "descripcion": "Préstamos a empresas con prioridad de pago.",
             "detalle": "FLEX-SENIOR LOANS I DIS · aingi · LU0428438658",
-            "peso": 0.901393
+            "peso": 0.901393,
+            "simbolo": "INGIU"
           },
           {
             "clase": "Mercado de dinero",
             "nombre": "BAC FONDO IMPULSO D",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BAC CREDOMATIC FONDO IMPULSO D",
-            "peso": 0.79113
+            "peso": 0.79113,
+            "simbolo": "SAJCP$FI"
           }
         ]
       }
@@ -5931,168 +6976,192 @@ window.carterasCR = {
             "nombre": "BAC FONDO IMPULSO C",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BAC CREDOMATIC FONDO IMPULSO C",
-            "peso": 16.624
+            "peso": 16.624,
+            "simbolo": "SAJCPcFI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1 · Vence 23/04/2036",
-            "peso": 8.196856
+            "peso": 8.196856,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B67J0 · Vence 26/07/2034",
-            "peso": 5.934532
+            "peso": 5.934532,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B52J2 · Vence 27/08/2031",
-            "peso": 5.883618
+            "peso": 5.883618,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B73J8 · Vence 25/10/2034",
-            "peso": 5.656275
+            "peso": 5.656275,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B72J0 · Vence 22/10/2042",
-            "peso": 5.610283
+            "peso": 5.610283,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28I4 · Vence 19/06/2030",
-            "peso": 5.152362
+            "peso": 5.152362,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9 · Vence 20/06/2046",
-            "peso": 5.039663
+            "peso": 5.039663,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B40J7 · Vence 17/03/2032",
-            "peso": 3.962671
+            "peso": 3.962671,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B57J1 · Vence 19/10/2033",
-            "peso": 3.809228
+            "peso": 3.809228,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B50J6 · Vence 27/07/2033",
-            "peso": 3.622522
+            "peso": 3.622522,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B59J7 · Vence 24/04/2030",
-            "peso": 3.501908
+            "peso": 3.501908,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B48J0 · Vence 25/03/2037",
-            "peso": 3.393225
+            "peso": 3.393225,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6 · Vence 26/09/2029",
-            "peso": 3.332397
+            "peso": 3.332397,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B25J8 · Vence 22/06/2033",
-            "peso": 3.323806
+            "peso": 3.323806,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B89I6 · Vence 25/06/2036",
-            "peso": 3.287406
+            "peso": 3.287406,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MADAP SERIE X8 · CRMADAPB2871 · Vence 26/02/2027",
-            "peso": 2.774647
+            "peso": 2.774647,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5301 · Vence 20/09/2028",
-            "peso": 1.786104
+            "peso": 1.786104,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 1.662547
+            "peso": 1.662547,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B56J3 · Vence 22/10/2031",
-            "peso": 1.401136
+            "peso": 1.401136,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B47J2 · Vence 26/03/2031",
-            "peso": 1.131133
+            "peso": 1.131133,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B43J1 · Vence 25/09/2030",
-            "peso": 1.130017
+            "peso": 1.130017,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B99I5 · Vence 25/08/2032",
-            "peso": 0.857485
+            "peso": 0.857485,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE ET · CRBSJ00B2655 · Vence 30/01/2030",
-            "peso": 0.840814
+            "peso": 0.840814,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Efectivo",
@@ -6106,35 +7175,40 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B68J8 · Vence 28/07/2032",
-            "peso": 0.563876
+            "peso": 0.563876,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B51J4 · Vence 22/03/2028",
-            "peso": 0.554333
+            "peso": 0.554333,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B79I7 · Vence 26/01/2028",
-            "peso": 0.103224
+            "peso": 0.103224,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE DX · CRBSJ00B2408 · Vence 29/06/2027",
-            "peso": 0.053141
+            "peso": 0.053141,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE DZ · CRBSJ00B2424 · Vence 07/07/2027",
-            "peso": 0.044131
+            "peso": 0.044131,
+            "simbolo": "BSJ"
           }
         ]
       }
@@ -6160,105 +7234,120 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO · bde44 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 27.690042
+            "peso": 27.690042,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED MEXICAN STATES · bmx53 · US91087BAX82 · Vence 04/05/2053",
-            "peso": 15.346769
+            "peso": 15.346769,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE PANAMA · brp35 · US698299BT07 · Vence 14/02/2035",
-            "peso": 11.929315
+            "peso": 11.929315,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DOMINICANA · bdo45 · USP3579EBE60 · Vence 27/01/2045",
-            "peso": 8.719623
+            "peso": 8.719623,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE COLOMBIA · rco35 · US195325EL56 · Vence 14/11/2035",
-            "peso": 8.148161
+            "peso": 8.148161,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu32 · USP5015VAR70 · Vence 04/10/2032",
-            "peso": 5.192834
+            "peso": 5.192834,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE COLOMBIA · rco41 · US195325BM66 · Vence 18/01/2041",
-            "peso": 4.918359
+            "peso": 4.918359,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO · bde54 · USP3699PGN17 · Vence 13/11/2054",
-            "peso": 4.833696
+            "peso": 4.833696,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE PANAMA · brp38 · US698299BY91 · Vence 01/03/2038",
-            "peso": 3.475705
+            "peso": 3.475705,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "USP56226AQ94 · Vence 15/05/2043",
-            "peso": 2.897628
+            "peso": 2.897628,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE COLOMBIA · rco33 · US195325EF88 · Vence 20/04/2033",
-            "peso": 2.730834
+            "peso": 2.730834,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Mercado de dinero",
             "nombre": "BAC FONDO IMPULSO D",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BAC CREDOMATIC FONDO IMPULSO D",
-            "peso": 1.550557
+            "peso": 1.550557,
+            "simbolo": "SAJCP$FI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RESERVA FEDERAL DE ESTADOS UNIDOS · pus26 · US912797VG91 · Vence 10/12/2026",
-            "peso": 1.165986
+            "peso": 1.165986,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 1.113514
+            "peso": 1.113514,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1 · Vence 22/11/2030",
-            "peso": 0.15081
+            "peso": 0.15081,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -6375,7 +7464,8 @@ window.carterasCR = {
             "nombre": "BCR Mixto Dolares",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BCRFondos de Inversión",
-            "peso": 73.394475
+            "peso": 73.394475,
+            "simbolo": "FI-000000066"
           },
           {
             "clase": "Efectivo",
@@ -6641,7 +7731,8 @@ window.carterasCR = {
             "nombre": "BCR Mixto Dolares",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BCRFondos de Inversión",
-            "peso": 95.58973
+            "peso": 95.58973,
+            "simbolo": "FI-000000066"
           },
           {
             "clase": "Efectivo",
@@ -6732,7 +7823,8 @@ window.carterasCR = {
             "nombre": "F.I. BCR Mixto Colones No Diversificado",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BCRFondos de Inversión",
-            "peso": 94.81079
+            "peso": 94.81079,
+            "simbolo": "BCRMX¢FI"
           },
           {
             "clase": "Efectivo",
@@ -6760,7 +7852,8 @@ window.carterasCR = {
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN143 · Vence 21/01/2027",
-            "peso": 14.231669
+            "peso": 14.231669,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Efectivo",
@@ -6774,91 +7867,104 @@ window.carterasCR = {
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BPDC0CNG86 · Vence 04/08/2027",
-            "peso": 10.673814
+            "peso": 10.673814,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN309 · Vence 18/05/2027",
-            "peso": 7.115901
+            "peso": 7.115901,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN291 · Vence 08/03/2027",
-            "peso": 7.11587
+            "peso": 7.11587,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN226 · Vence 20/01/2027",
-            "peso": 7.115849
+            "peso": 7.115849,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN218 · Vence 17/12/2026",
-            "peso": 7.115834
+            "peso": 7.115834,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN192 · Vence 08/12/2026",
-            "peso": 7.11583
+            "peso": 7.11583,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48W8 · Vence 09/04/2027",
-            "peso": 5.344319
+            "peso": 5.344319,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BPDC0CNF20 · Vence 13/04/2027",
-            "peso": 3.565637
+            "peso": 3.565637,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN259 · Vence 26/05/2027",
-            "peso": 3.557966
+            "peso": 3.557966,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN242 · Vence 05/02/2027",
-            "peso": 3.557943
+            "peso": 3.557943,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN234 · Vence 28/01/2027",
-            "peso": 3.55794
+            "peso": 3.55794,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN176 · Vence 08/02/2027",
-            "peso": 3.557924
+            "peso": 3.557924,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN168 · Vence 29/01/2027",
-            "peso": 3.557922
+            "peso": 3.557922,
+            "simbolo": "BNCR"
           }
         ]
       }
@@ -6889,154 +7995,176 @@ window.carterasCR = {
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RGUAT · USP5015VAG16 · Vence 05/06/2027",
-            "peso": 9.810626
+            "peso": 9.810626,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 7.961227
+            "peso": 7.961227,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · USP3579EBV85 · Vence 25/01/2027",
-            "peso": 7.864862
+            "peso": 7.864862,
+            "simbolo": "DOM"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 5.919551
+            "peso": 5.919551,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "México",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED MEXICAN STATES · bmx54 · US91087BBA70",
-            "peso": 4.818084
+            "peso": 4.818084,
+            "simbolo": "MEX"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 4.585514
+            "peso": 4.585514,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 3.929063
+            "peso": 3.929063,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "USTES · US912797VG91 · Vence 10/12/2026",
-            "peso": 3.919565
+            "peso": 3.919565,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "USTES · US912797VH74 · Vence 17/12/2026",
-            "peso": 3.916431
+            "peso": 3.916431,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "México",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED MEXICAN STATES · bmx55 · US91087BBD10",
-            "peso": 3.69152
+            "peso": 3.69152,
+            "simbolo": "MEX"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 2.757815
+            "peso": 2.757815,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 2.451108
+            "peso": 2.451108,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 2.177256
+            "peso": 2.177256,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RBRA · US105756AE07 · Vence 15/05/2027",
-            "peso": 2.008072
+            "peso": 2.008072,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Perú",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RPERU · US715638BU55 · Vence 25/08/2027",
-            "peso": 1.9665
+            "peso": 1.9665,
+            "simbolo": "RPERU"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BPDC0CNG94 · Vence 04/05/2027",
-            "peso": 1.961947
+            "peso": 1.961947,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Reportos",
             "nombre": "República Dominicana",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DOMINICANA · BONOS DOMINICAN REPUBLIC 2044 · USP3579EAY34",
-            "peso": 1.847693
+            "peso": 1.847693,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 1.338524
+            "peso": 1.338524,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B58J9",
-            "peso": 1.014272
+            "peso": 1.014272,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "México",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED MEXICAN STATES · BONOS UNITED MEXICAN STATES 2045 · US91086QBE70",
-            "peso": 0.988987
+            "peso": 0.988987,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RCHIL · US168863DX33 · Vence 31/01/2027",
-            "peso": 0.978937
+            "peso": 0.978937,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B61J3",
-            "peso": 0.393145
+            "peso": 0.393145,
+            "simbolo": "G"
           }
         ]
       }
@@ -7188,7 +8316,8 @@ window.carterasCR = {
             "nombre": "BCR Mixto Dolares",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BCRFondos de Inversión",
-            "peso": 83.221537
+            "peso": 83.221537,
+            "simbolo": "FI-000000066"
           },
           {
             "clase": "Efectivo",
@@ -7223,168 +8352,192 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9609 · Vence 13/01/2027",
-            "peso": 11.233175
+            "peso": 11.233175,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 6.271833
+            "peso": 6.271833,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9971 · Vence 27/01/2027",
-            "peso": 5.617289
+            "peso": 5.617289,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9989 · Vence 07/04/2027",
-            "peso": 5.595342
+            "peso": 5.595342,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9690 · Vence 03/02/2027",
-            "peso": 5.337809
+            "peso": 5.337809,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C15A5 · Vence 18/05/2027",
-            "peso": 4.189067
+            "peso": 4.189067,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7448 · Vence 20/10/2027",
-            "peso": 2.82611
+            "peso": 2.82611,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48C0 · Vence 01/07/2027",
-            "peso": 2.819604
+            "peso": 2.819604,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48X6 · Vence 09/04/2027",
-            "peso": 2.818558
+            "peso": 2.818558,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B70J4",
-            "peso": 2.813259
+            "peso": 2.813259,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN176 · Vence 08/02/2027",
-            "peso": 2.812963
+            "peso": 2.812963,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN168 · Vence 29/01/2027",
-            "peso": 2.812962
+            "peso": 2.812962,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9997 · Vence 14/04/2027",
-            "peso": 2.796842
+            "peso": 2.796842,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C14A8 · Vence 11/05/2027",
-            "peso": 2.793542
+            "peso": 2.793542,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9856 · Vence 24/02/2027",
-            "peso": 1.40133
+            "peso": 1.40133,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9831 · Vence 17/02/2027",
-            "peso": 1.268231
+            "peso": 1.268231,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B50J6",
-            "peso": 1.237631
+            "peso": 1.237631,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B74J6",
-            "peso": 0.47294
+            "peso": 0.47294,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B68J8",
-            "peso": 0.457133
+            "peso": 0.457133,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28I4",
-            "peso": 0.342164
+            "peso": 0.342164,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B55J5",
-            "peso": 0.31003
+            "peso": 0.31003,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B89I6",
-            "peso": 0.260182
+            "peso": 0.260182,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B01J9",
-            "peso": 0.246057
+            "peso": 0.246057,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B46J4",
-            "peso": 0.210605
+            "peso": 0.210605,
+            "simbolo": "G"
           }
         ]
       }
@@ -7417,133 +8570,152 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 16.237478
+            "peso": 16.237478,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 9.211383
+            "peso": 9.211383,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0CN275 · Vence 28/02/2028",
-            "peso": 5.914371
+            "peso": 5.914371,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 5.89476
+            "peso": 5.89476,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 5.696301
+            "peso": 5.696301,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 4.083648
+            "peso": 4.083648,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B58J9",
-            "peso": 3.119339
+            "peso": 3.119339,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 3.118863
+            "peso": 3.118863,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 2.973308
+            "peso": 2.973308,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 2.859763
+            "peso": 2.859763,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 2.527963
+            "peso": 2.527963,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 2.116861
+            "peso": 2.116861,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 1.695937
+            "peso": 1.695937,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0CN267 · Vence 28/05/2027",
-            "peso": 1.478626
+            "peso": 1.478626,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2043 · USP3699PGF82",
-            "peso": 1.101598
+            "peso": 1.101598,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 0.919737
+            "peso": 0.919737,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 0.489989
+            "peso": 0.489989,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5",
-            "peso": 0.404028
+            "peso": 0.404028,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B61J3",
-            "peso": 0.251818
+            "peso": 0.251818,
+            "simbolo": "G"
           }
         ]
       }
@@ -7576,133 +8748,152 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9609 · Vence 13/01/2027",
-            "peso": 10.899175
+            "peso": 10.899175,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTICK422 · Vence 11/05/2027",
-            "peso": 6.995314
+            "peso": 6.995314,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPC67A5 · Vence 27/04/2027",
-            "peso": 4.663555
+            "peso": 4.663555,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPC66A7 · Vence 16/04/2027",
-            "peso": 4.663551
+            "peso": 4.663551,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPCEF41 · Vence 23/03/2027",
-            "peso": 4.663545
+            "peso": 4.663545,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0CN150 · Vence 25/01/2027",
-            "peso": 4.663522
+            "peso": 4.663522,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9625 · Vence 27/01/2027",
-            "peso": 4.653475
+            "peso": 4.653475,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9856 · Vence 24/02/2027",
-            "peso": 4.646437
+            "peso": 4.646437,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9823 · Vence 16/03/2027",
-            "peso": 4.642381
+            "peso": 4.642381,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9690 · Vence 03/02/2027",
-            "peso": 4.424689
+            "peso": 4.424689,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCT00C66K5 · Vence 19/08/2027",
-            "peso": 2.331794
+            "peso": 2.331794,
+            "simbolo": "BCT"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPCEG16 · Vence 07/04/2027",
-            "peso": 2.331794
+            "peso": 2.331794,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPCEE59 · Vence 08/03/2027",
-            "peso": 2.331784
+            "peso": 2.331784,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCT00C65K7 · Vence 23/04/2027",
-            "peso": 2.331784
+            "peso": 2.331784,
+            "simbolo": "BCT"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN COLONES (ARTÍCULO 10) · 00BPROMC26H5 · Vence 22/02/2027",
-            "peso": 2.33178
+            "peso": 2.33178,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTICK398 · Vence 08/03/2027",
-            "peso": 2.331775
+            "peso": 2.331775,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCT00C63K2 · Vence 04/12/2026",
-            "peso": 2.331756
+            "peso": 2.331756,
+            "simbolo": "BCT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9476 · Vence 09/12/2026",
-            "peso": 2.330963
+            "peso": 2.330963,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9989 · Vence 07/04/2027",
-            "peso": 2.319083
+            "peso": 2.319083,
+            "simbolo": "BCCR"
           }
         ]
       }
@@ -7735,266 +8926,304 @@ window.carterasCR = {
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · USP3579EBV85 · Vence 25/01/2027",
-            "peso": 7.931177
+            "peso": 7.931177,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RGUAT · USP5015VAG16 · Vence 05/06/2027",
-            "peso": 7.912499
+            "peso": 7.912499,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 6.228016
+            "peso": 6.228016,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 5.421152
+            "peso": 5.421152,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO IMPROSA, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00BIMPRC03A1 · Vence 04/05/2027",
-            "peso": 3.958142
+            "peso": 3.958142,
+            "simbolo": "BIMPR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCT00C61K6 · Vence 03/02/2027",
-            "peso": 3.958129
+            "peso": 3.958129,
+            "simbolo": "BCT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOMINICAN REPUBLIC · BONOS DE REP. DOMINICANA VCTO 2027 · USP3579EBV85 · Vence 25/01/2027",
-            "peso": 3.470766
+            "peso": 3.470766,
+            "simbolo": "DOM"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 3.15706
+            "peso": 3.15706,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 3.094863
+            "peso": 3.094863,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BLX · US05973YLS45 · Vence 24/08/2027",
-            "peso": 2.969451
+            "peso": 2.969451,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BLX · US05973YTV91 · Vence 04/01/2027",
-            "peso": 2.968703
+            "peso": 2.968703,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO IMPROSA, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00BIMPRC02A3 · Vence 02/03/2027",
-            "peso": 2.968603
+            "peso": 2.968603,
+            "simbolo": "BIMPR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 2.892121
+            "peso": 2.892121,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2034 · USP3699PGM34",
-            "peso": 2.674785
+            "peso": 2.674785,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BLX · US05973YWN39 · Vence 11/02/2027",
-            "peso": 2.47402
+            "peso": 2.47402,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BLX · US05973YVQ78 · Vence 25/01/2027",
-            "peso": 2.473975
+            "peso": 2.473975,
+            "simbolo": "BLX"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 2.454311
+            "peso": 2.454311,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA DE COSTA RICA , S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bpc27 · PAL7510211G1 · Vence 28/05/2027",
-            "peso": 2.016447
+            "peso": 2.016447,
+            "simbolo": "BPCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0CN283 · Vence 27/08/2027",
-            "peso": 1.980902
+            "peso": 1.980902,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA DÓLARES (ART 10) · 00MUCAPE2706 · Vence 20/05/2027",
-            "peso": 1.978088
+            "peso": 1.978088,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 1.815061
+            "peso": 1.815061,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RBRA · US105756AE07 · Vence 15/05/2027",
-            "peso": 1.519256
+            "peso": 1.519256,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00SCOTIE4389 · Vence 26/08/2027",
-            "peso": 1.484894
+            "peso": 1.484894,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 1.071463
+            "peso": 1.071463,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 0.993696
+            "peso": 0.993696,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BLX · US05973YZP59 · Vence 29/03/2027",
-            "peso": 0.989659
+            "peso": 0.989659,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "PANOT · PAL950025FM1 · Vence 09/04/2027",
-            "peso": 0.973965
+            "peso": 0.973965,
+            "simbolo": "PANOT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "PANOT · PAL950025FT6 · Vence 19/11/2027",
-            "peso": 0.939331
+            "peso": 0.939331,
+            "simbolo": "PANOT"
           },
           {
             "clase": "Reportos",
             "nombre": "México",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED MEXICAN STATES · bmx55 · US91087BBD10",
-            "peso": 0.89311
+            "peso": 0.89311,
+            "simbolo": "MEX"
           },
           {
             "clase": "Reportos",
             "nombre": "REFINADORA COSTARRICENSE DE PETROLEO",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "BONO RECOPE SERIE A4 · CRRECOPB0046",
-            "peso": 0.821654
+            "peso": 0.821654,
+            "simbolo": "RECOP"
           },
           {
             "clase": "Reportos",
             "nombre": "REFINADORA COSTARRICENSE DE PETROLEO",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "BONO RECOPE SERIE A2 · CRRECOPB0020",
-            "peso": 0.758812
+            "peso": 0.758812,
+            "simbolo": "RECOP"
           },
           {
             "clase": "Reportos",
             "nombre": "Panamá",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DE PANAMA · BONOS PANAMA, REPUBLIC OF 2054 · US698299BV52",
-            "peso": 0.540074
+            "peso": 0.540074,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RPANA · US698299AD63 · Vence 30/09/2027",
-            "peso": 0.510869
+            "peso": 0.510869,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Paraguay",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "PARGU · USP75744AE59 · Vence 27/03/2027",
-            "peso": 0.49503
+            "peso": 0.49503,
+            "simbolo": "PARGU"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BPDC0CNG94 · Vence 04/05/2027",
-            "peso": 0.494786
+            "peso": 0.494786,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B71J2",
-            "peso": 0.451887
+            "peso": 0.451887,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RCHIL · US168863DX33 · Vence 31/01/2027",
-            "peso": 0.24688
+            "peso": 0.24688,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B61J3",
-            "peso": 0.162782
+            "peso": 0.162782,
+            "simbolo": "G"
           }
         ]
       }
@@ -8021,7 +9250,8 @@ window.carterasCR = {
             "nombre": "BCR Fondo Inmob.Rentas Mixtas No Diversi",
             "descripcion": "Participación en un fondo que invierte en inmuebles.",
             "detalle": "BCR SOCIEDAD DE FONDOS DE INVERSION S.A. · CRBCRSFL0045",
-            "peso": 100.0
+            "peso": 100.0,
+            "simbolo": "BCRSF"
           }
         ]
       },
@@ -8035,189 +9265,216 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 10.481643
+            "peso": 10.481643,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · USP3579ECB13 · Vence 19/07/2028",
-            "peso": 10.323133
+            "peso": 10.323133,
+            "simbolo": "DOM"
           },
           {
             "clase": "Mercado de dinero",
             "nombre": "BCR Mixto Dolares",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BCRFondos de Inversión",
-            "peso": 7.601111
+            "peso": 7.601111,
+            "simbolo": "FI-000000066"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "MEX · US91087BAM28 · Vence 24/05/2031",
-            "peso": 5.01785
+            "peso": 5.01785,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 5.015687
+            "peso": 5.015687,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPROM SERIE M 25 · CRBPROMB2696 · Vence 25/08/2027",
-            "peso": 4.631619
+            "peso": 4.631619,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · USP3579ECP09 · Vence 22/02/2029",
-            "peso": 4.612851
+            "peso": 4.612851,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RGUAT · USP5015VAH98 · Vence 01/06/2030",
-            "peso": 4.519963
+            "peso": 4.519963,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Paraguay",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "PARGU · USP75744AJ47 · Vence 28/04/2031",
-            "peso": 4.511601
+            "peso": 4.511601,
+            "simbolo": "PARGU"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4 · Vence 23/05/2029",
-            "peso": 4.244227
+            "peso": 4.244227,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 3.852311
+            "peso": 3.852311,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RGUAT · USP5015VAE67 · Vence 13/02/2028",
-            "peso": 3.586226
+            "peso": 3.586226,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0 · Vence 24/05/2028",
-            "peso": 3.515913
+            "peso": 3.515913,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8 · Vence 21/05/2031",
-            "peso": 3.456497
+            "peso": 3.456497,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1 · Vence 22/11/2030",
-            "peso": 3.02621
+            "peso": 3.02621,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RPANA · USP90603AP97 · Vence 30/06/2031",
-            "peso": 2.586085
+            "peso": 2.586085,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RGUAT · USP5015VAP15 · Vence 10/08/2029",
-            "peso": 2.318839
+            "peso": 2.318839,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BRAZI · US105756CC23 · Vence 12/06/2030",
-            "peso": 2.185859
+            "peso": 2.185859,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RCHIL · US168863DP09 · Vence 31/01/2031",
-            "peso": 2.061299
+            "peso": 2.061299,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RCHIL · US168863DN50 · Vence 27/01/2032",
-            "peso": 1.991291
+            "peso": 1.991291,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 1.965753
+            "peso": 1.965753,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Perú",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RPERU · PERU · US715638DP43 · Vence 01/12/2032",
-            "peso": 1.851423
+            "peso": 1.851423,
+            "simbolo": "RPERU"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 1.816633
+            "peso": 1.816633,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RPANA · US698299AK07 · Vence 01/04/2029",
-            "peso": 1.267346
+            "peso": 1.267346,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6",
-            "peso": 1.175342
+            "peso": 1.175342,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos inmobiliarios",
             "nombre": "BCR FONDO DE INVERSIÓN PROGRESO INM.",
             "descripcion": "Participación en un fondo que invierte en inmuebles.",
             "detalle": "BCR SOCIEDAD DE FONDOS DE INVERSION S.A. · CRFCSFIL0034",
-            "peso": 1.099806
+            "peso": 1.099806,
+            "simbolo": "FCSFI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Perú",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RPERU · US715638DF60 · Vence 23/01/2031",
-            "peso": 1.040368
+            "peso": 1.040368,
+            "simbolo": "RPERU"
           },
           {
             "clase": "Efectivo",
@@ -8245,7 +9502,8 @@ window.carterasCR = {
             "nombre": "BCR Mixto Dolares",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BCRFondos de Inversión",
-            "peso": 85.951049
+            "peso": 85.951049,
+            "simbolo": "FI-000000066"
           },
           {
             "clase": "Efectivo",
@@ -8273,70 +9531,80 @@ window.carterasCR = {
             "nombre": "F.I. BCR Mixto Colones No Diversificado",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "BCRFondos de Inversión",
-            "peso": 23.607751
+            "peso": 23.607751,
+            "simbolo": "BCRMX¢FI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B9121 · Vence 19/07/2028",
-            "peso": 14.331746
+            "peso": 14.331746,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9666 · Vence 28/07/2027",
-            "peso": 12.298473
+            "peso": 12.298473,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5301 · Vence 20/09/2028",
-            "peso": 11.759626
+            "peso": 11.759626,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B55J5 · Vence 18/04/2029",
-            "peso": 11.202537
+            "peso": 11.202537,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9088 · Vence 24/02/2027",
-            "peso": 8.323626
+            "peso": 8.323626,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B23H7",
-            "peso": 6.216271
+            "peso": 6.216271,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C05A6 · Vence 20/10/2027",
-            "peso": 5.56221
+            "peso": 5.56221,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B05J0 · Vence 25/08/2027",
-            "peso": 3.354679
+            "peso": 3.354679,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B51J4 · Vence 22/03/2028",
-            "peso": 2.941948
+            "peso": 2.941948,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -8376,231 +9644,264 @@ window.carterasCR = {
             "nombre": "México",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED MEXICAN STATES · bmx38 · US91087BBF67",
-            "peso": 8.025769
+            "peso": 8.025769,
+            "simbolo": "MEX"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCT00E0301 · Vence 30/04/2027",
-            "peso": 7.971295
+            "peso": 7.971295,
+            "simbolo": "BCT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797WB95 · Vence 11/02/2027",
-            "peso": 7.908123
+            "peso": 7.908123,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Rumanía",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "ROMANIA · Bonos ordinarios · XS2434895988 · Vence 27/02/2027",
-            "peso": 6.613813
+            "peso": 6.613813,
+            "simbolo": "ROMAN"
           },
           {
             "clase": "Reportos",
             "nombre": "República Dominicana",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "DOMINICAN REPUBLIC · BONOS REPUBLICA DOMINICANA 2060 · USP3579ECG00",
-            "peso": 6.202854
+            "peso": 6.202854,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797TM97 · Vence 21/01/2027",
-            "peso": 5.282689
+            "peso": 5.282689,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797WC78 · Vence 25/02/2027",
-            "peso": 5.263405
+            "peso": 5.263405,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Paraguay",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE PARAGUAR · USP75744AE59 · Vence 27/03/2027",
-            "peso": 4.864888
+            "peso": 4.864888,
+            "simbolo": "PARGU"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BLADEX · US05973YVD65 · Vence 20/01/2027",
-            "peso": 3.984033
+            "peso": 3.984033,
+            "simbolo": "BLX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797WD51 · Vence 04/03/2027",
-            "peso": 3.944307
+            "peso": 3.944307,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 2.797764
+            "peso": 2.797764,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E48I7 · Vence 02/04/2027",
-            "peso": 2.659161
+            "peso": 2.659161,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Sudáfrica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA OF SOUTH AFRICA · US836205AW44 · Vence 27/09/2027",
-            "peso": 2.657407
+            "peso": 2.657407,
+            "simbolo": "SOAF"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912828Z781 · Vence 31/01/2027",
-            "peso": 2.645532
+            "peso": 2.645532,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Colombia",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DE COLOMBIA · BONOS REPUBLICA DE COLOMBIA VENC. 2037 · US195325BK01",
-            "peso": 2.400391
+            "peso": 2.400391,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus54 · US912810UC08",
-            "peso": 2.255954
+            "peso": 2.255954,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "México",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED MEXICAN STATES · bmx54 · US91087BBA70",
-            "peso": 2.04541
+            "peso": 2.04541,
+            "simbolo": "MEX"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 1.669707
+            "peso": 1.669707,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "LATIN AMERICAN KRAFT INVESTMENTS, INC.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "blk27 · PAL2400913M4 · Vence 28/05/2027",
-            "peso": 1.646646
+            "peso": 1.646646,
+            "simbolo": "LAKI"
           },
           {
             "clase": "Reportos",
             "nombre": "Brasil",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "FED REPUBLIC OF BRAZIL · bbz35 · US105756CL22",
-            "peso": 1.572887
+            "peso": 1.572887,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Reportos",
             "nombre": "República Dominicana",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DOMINICANA · BONOS DOMINICAN REPUBLIC 2044 · USP3579EAY34",
-            "peso": 1.414448
+            "peso": 1.414448,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Reportos",
             "nombre": "Brasil",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "FED REPUBLIC OF BRAZIL · BONOS BRAZIL, FEDERATIVE REPUBLIC OF2045 · US105756BW95",
-            "peso": 0.859618
+            "peso": 0.859618,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B61J3",
-            "peso": 0.810614
+            "peso": 0.810614,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 0.711192
+            "peso": 0.711192,
+            "simbolo": "ICE"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1",
-            "peso": 0.700172
+            "peso": 0.700172,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "BONOS INST. COSTARRICENSE DE ELEC 31 · USP56226AV89",
-            "peso": 0.666928
+            "peso": 0.666928,
+            "simbolo": "ICE"
           },
           {
             "clase": "Reportos",
             "nombre": "ECOPETROL SA",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "bec36 · US279158AV11",
-            "peso": 0.652288
+            "peso": 0.652288,
+            "simbolo": "ECOPE"
           },
           {
             "clase": "Reportos",
             "nombre": "Colombia",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DE COLOMBIA · BONOS REPUBLICA DE COLOMBIA 2041 · US195325BM66",
-            "peso": 0.650773
+            "peso": 0.650773,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Reportos",
             "nombre": "Brasil",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DE BRASIL · bbr36 · US105756CQ19",
-            "peso": 0.531827
+            "peso": 0.531827,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Reportos",
             "nombre": "Brasil",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "FED REPUBLIC OF BRAZIL · bbz56 · US105756CN87",
-            "peso": 0.439557
+            "peso": 0.439557,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Reportos",
             "nombre": "Brasil",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DE BRASIL · glb54 · US105756CJ75",
-            "peso": 0.334554
+            "peso": 0.334554,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus44 · US912810UD80",
-            "peso": 0.219072
+            "peso": 0.219072,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "República Dominicana",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "DOMINICAN REPUBLIC · BONOS DOMINICAN, REPUBLIC OF 2033 · USP3579ECN50",
-            "peso": 0.057966
+            "peso": 0.057966,
+            "simbolo": "DOM"
           }
         ]
       }
@@ -8627,42 +9928,48 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912810FE39 · Vence 15/08/2028",
-            "peso": 29.802614
+            "peso": 29.802614,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797VR56 · Vence 05/08/2027",
-            "peso": 25.202422
+            "peso": 25.202422,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US91282CFL00 · Vence 30/09/2029",
-            "peso": 16.927157
+            "peso": 16.927157,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US91282CCH25 · Vence 30/06/2028",
-            "peso": 13.128519
+            "peso": 13.128519,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US91282CDL28 · Vence 30/11/2028",
-            "peso": 7.317364
+            "peso": 7.317364,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US91282CJJ18 · Vence 15/11/2033",
-            "peso": 4.244813
+            "peso": 4.244813,
+            "simbolo": "USTES"
           },
           {
             "clase": "Efectivo",
@@ -8693,84 +10000,96 @@ window.carterasCR = {
             "nombre": "EMGA",
             "descripcion": "Bonos de gobiernos emergentes en sus monedas locales.",
             "detalle": "iShares J.P. Morgan EM Local Govt Bond · IE00BFZPF546",
-            "peso": 12.76692
+            "peso": 12.76692,
+            "simbolo": "EMGA"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "LQD",
             "descripcion": "Bonos corporativos en dólares con grado de inversión.",
             "detalle": "ISHARES IBOXX INVESTMENT GRA · US4642872422",
-            "peso": 12.000772
+            "peso": 12.000772,
+            "simbolo": "LQD"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED MEXICAN STATES · US91087BAV27 · Vence 09/02/2035",
-            "peso": 8.426365
+            "peso": 8.426365,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Perú",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DEL PERU · US715638FC12 · Vence 30/03/2036",
-            "peso": 8.276802
+            "peso": 8.276802,
+            "simbolo": "RPERU"
           },
           {
             "clase": "Deuda",
             "nombre": "ENERGUATE T",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "USG3040LAB83 · Vence 15/09/2035",
-            "peso": 7.637409
+            "peso": 7.637409,
+            "simbolo": "EGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912810PT97 · Vence 15/02/2037",
-            "peso": 7.555229
+            "peso": 7.555229,
+            "simbolo": "USTES"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "EMB",
             "descripcion": "Deuda de mercados emergentes en dólares.",
             "detalle": "ISHARES JP MORGAN USD EMERGI · US4642882819",
-            "peso": 7.45658
+            "peso": 7.45658,
+            "simbolo": "EMB"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "FED REPUBLIC OF BRAZIL · US105756CL22 · Vence 15/03/2035",
-            "peso": 6.947778
+            "peso": 6.947778,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOMINICAN REPUBLIC · USP3579ECN50 · Vence 22/02/2033",
-            "peso": 6.740082
+            "peso": 6.740082,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Rumanía",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "ROMANIA · Bonos ordinarios · XS3114897633 · Vence 16/05/2036",
-            "peso": 6.684099
+            "peso": 6.684099,
+            "simbolo": "ROMAN"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "VGLT",
             "descripcion": "Bonos de largo plazo del Tesoro de EE. UU.",
             "detalle": "VANGUARD LONG-TERM TREASURY · US92206C8477",
-            "peso": 6.604062
+            "peso": 6.604062,
+            "simbolo": "VGLT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · USP5015VAQ97 · Vence 13/06/2036",
-            "peso": 5.992702
+            "peso": 5.992702,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Efectivo",
@@ -8803,28 +10122,32 @@ window.carterasCR = {
             "nombre": "SPDR",
             "descripcion": "ETF de State Street que sigue las grandes empresas de EE. UU. del S&P 500.",
             "detalle": "SPDR S&P500 index · US78462F1030",
-            "peso": 55.504495
+            "peso": 55.504495,
+            "simbolo": "SPDR"
           },
           {
             "clase": "S&P 500",
             "nombre": "VOO",
             "descripcion": "ETF de Vanguard que replica el S&P 500.",
             "detalle": "VANGUARD S&P 500 ETF · Acciones Comunes · US9229083632",
-            "peso": 28.483502
+            "peso": 28.483502,
+            "simbolo": "VOO"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "XLC",
             "descripcion": "Empresas estadounidenses de servicios de comunicación.",
             "detalle": "TELECOMUNICATION SELECT SECTOR SPDR · Acciones Comunes · US81369Y8527",
-            "peso": 5.633224
+            "peso": 5.633224,
+            "simbolo": "XLC"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "XLK",
             "descripcion": "Empresas estadounidenses de tecnología.",
             "detalle": "TECHNOLOGY SELECT SECT SPDR · Acciones Comunes · US81369Y8030",
-            "peso": 4.917577
+            "peso": 4.917577,
+            "simbolo": "XLK"
           },
           {
             "clase": "Efectivo",
@@ -8838,7 +10161,8 @@ window.carterasCR = {
             "nombre": "NVIDIA CORP",
             "descripcion": "Acciones de una empresa de chips y computación.",
             "detalle": "Acciones comunes · US67066G1040",
-            "peso": 2.23803
+            "peso": 2.23803,
+            "simbolo": "NVIDI"
           }
         ]
       }
@@ -8864,28 +10188,32 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912828Z781 · Vence 31/01/2027",
-            "peso": 29.164666
+            "peso": 29.164666,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797WB95 · Vence 11/02/2027",
-            "peso": 14.530017
+            "peso": 14.530017,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797WF00 · Vence 15/12/2026",
-            "peso": 10.962103
+            "peso": 10.962103,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797WD51 · Vence 04/03/2027",
-            "peso": 10.870629
+            "peso": 10.870629,
+            "simbolo": "USTES"
           },
           {
             "clase": "Efectivo",
@@ -8899,63 +10227,72 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797VA22 · Vence 03/12/2026",
-            "peso": 7.317414
+            "peso": 7.317414,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "TREASURY BILL · tbill · US912797TM97 · Vence 21/01/2027",
-            "peso": 7.279525
+            "peso": 7.279525,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 2.802046
+            "peso": 2.802046,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6",
-            "peso": 2.400367
+            "peso": 2.400367,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus54 · US912810UC08",
-            "peso": 2.288894
+            "peso": 2.288894,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2043 · USP3699PGF82",
-            "peso": 1.851784
+            "peso": 1.851784,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · US TREASURY BOND VENC. 2036 · US912810FT08",
-            "peso": 1.29619
+            "peso": 1.29619,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.93488
+            "peso": 0.93488,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 0.902033
+            "peso": 0.902033,
+            "simbolo": "G"
           }
         ]
       }
@@ -8980,14 +10317,16 @@ window.carterasCR = {
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E51E0 · Vence 30/03/2027",
-            "peso": 12.949848
+            "peso": 12.949848,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B39J9",
-            "peso": 11.815418
+            "peso": 11.815418,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -9001,112 +10340,128 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B46J4",
-            "peso": 6.525545
+            "peso": 6.525545,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E52A6 · Vence 11/08/2027",
-            "peso": 6.477798
+            "peso": 6.477798,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9815 · Vence 09/03/2027",
-            "peso": 6.446193
+            "peso": 6.446193,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C16A3 · Vence 25/05/2027",
-            "peso": 6.429578
+            "peso": 6.429578,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C15A5 · Vence 18/05/2027",
-            "peso": 6.424875
+            "peso": 6.424875,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS MADAP-B9 · CRMADAPB3101 · Vence 12/02/2027",
-            "peso": 5.200951
+            "peso": 5.200951,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C14A8 · Vence 11/05/2027",
-            "peso": 5.143785
+            "peso": 5.143785,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1",
-            "peso": 4.500551
+            "peso": 4.500551,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B70J4",
-            "peso": 3.932328
+            "peso": 3.932328,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9476 · Vence 09/12/2026",
-            "peso": 3.882108
+            "peso": 3.882108,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B48J0",
-            "peso": 3.763901
+            "peso": 3.763901,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCR00E3570 · Vence 09/07/2027",
-            "peso": 2.925912
+            "peso": 2.925912,
+            "simbolo": "BCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28I4",
-            "peso": 1.722691
+            "peso": 1.722691,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE3035 · Vence 23/07/2027",
-            "peso": 1.402379
+            "peso": 1.402379,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9",
-            "peso": 0.770053
+            "peso": 0.770053,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897 · Vence 21/04/2027",
-            "peso": 0.521383
+            "peso": 0.521383,
+            "simbolo": "BCCR"
           }
         ]
       }
@@ -9133,112 +10488,128 @@ window.carterasCR = {
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE DT · CRBSJ00B2374 · Vence 20/05/2027",
-            "peso": 7.165077
+            "peso": 7.165077,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5905 · Vence 21/02/2029",
-            "peso": 4.561592
+            "peso": 4.561592,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE ET · CRBSJ00B2655 · Vence 30/01/2030",
-            "peso": 4.520317
+            "peso": 4.520317,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BNCR SERIE BNCR7A · CRBNCR0B1950 · Vence 27/03/2028",
-            "peso": 4.482416
+            "peso": 4.482416,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MADAP SERIE X8 · CRMADAPB2871 · Vence 26/02/2027",
-            "peso": 4.475052
+            "peso": 4.475052,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP013 · CRBPDC0B7887 · Vence 25/01/2027",
-            "peso": 4.472747
+            "peso": 4.472747,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B51J4 · Vence 22/03/2028",
-            "peso": 4.47024
+            "peso": 4.47024,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B55J5 · Vence 18/04/2029",
-            "peso": 4.459188
+            "peso": 4.459188,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5301 · Vence 20/09/2028",
-            "peso": 3.717024
+            "peso": 3.717024,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28I4 · Vence 19/06/2030",
-            "peso": 3.617501
+            "peso": 3.617501,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B43J1 · Vence 25/09/2030",
-            "peso": 3.600414
+            "peso": 3.600414,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MUCAP SERIE T4 · CRMUCAPB1730 · Vence 19/03/2029",
-            "peso": 3.593627
+            "peso": 3.593627,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9542 · Vence 30/06/2027",
-            "peso": 3.537913
+            "peso": 3.537913,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B56J3 · Vence 22/10/2031",
-            "peso": 3.163726
+            "peso": 3.163726,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B59J7 · Vence 24/04/2030",
-            "peso": 3.13778
+            "peso": 3.13778,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6 · Vence 26/09/2029",
-            "peso": 3.014279
+            "peso": 3.014279,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -9252,112 +10623,128 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B65H8 · Vence 23/06/2027",
-            "peso": 2.705109
+            "peso": 2.705109,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MADAP-C7 · CRMADAPB3234 · Vence 04/07/2028",
-            "peso": 2.265349
+            "peso": 2.265349,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9047 · Vence 10/02/2027",
-            "peso": 2.22773
+            "peso": 2.22773,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9641 · Vence 14/07/2027",
-            "peso": 2.210105
+            "peso": 2.210105,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7877 · Vence 19/02/2031",
-            "peso": 1.980616
+            "peso": 1.980616,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B34J0 · Vence 21/08/2030",
-            "peso": 1.877992
+            "peso": 1.877992,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B30J8 · Vence 25/10/2028",
-            "peso": 1.836772
+            "peso": 1.836772,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B68J8 · Vence 28/07/2032",
-            "peso": 1.818879
+            "peso": 1.818879,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B52J2 · Vence 27/08/2031",
-            "peso": 1.807488
+            "peso": 1.807488,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B96I1 · Vence 23/08/2028",
-            "peso": 1.804862
+            "peso": 1.804862,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B57J1 · Vence 19/10/2033",
-            "peso": 1.796392
+            "peso": 1.796392,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7448 · Vence 20/10/2027",
-            "peso": 1.796359
+            "peso": 1.796359,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7455 · Vence 19/04/2028",
-            "peso": 1.787791
+            "peso": 1.787791,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B9121 · Vence 19/07/2028",
-            "peso": 1.783222
+            "peso": 1.783222,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B9147 · Vence 24/01/2029",
-            "peso": 1.777292
+            "peso": 1.777292,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B13H8 · Vence 26/04/2034",
-            "peso": 1.68251
+            "peso": 1.68251,
+            "simbolo": "G"
           }
         ]
       }
@@ -9382,147 +10769,168 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 8.23268
+            "peso": 8.23268,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0 · Vence 24/05/2028",
-            "peso": 7.213821
+            "peso": 7.213821,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B07J6 · Vence 24/11/2027",
-            "peso": 7.145215
+            "peso": 7.145215,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5 · Vence 21/11/2029",
-            "peso": 6.262016
+            "peso": 6.262016,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE EM · CRBSJ00B2556 · Vence 14/12/2029",
-            "peso": 6.220775
+            "peso": 6.220775,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 6.188058
+            "peso": 6.188058,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BNCR$9D · CRBNCR0B2016 · Vence 05/05/2028",
-            "peso": 6.128387
+            "peso": 6.128387,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B58J9 · Vence 17/07/2030",
-            "peso": 6.051306
+            "peso": 6.051306,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4 · Vence 23/05/2029",
-            "peso": 6.01327
+            "peso": 6.01327,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8 · Vence 21/05/2031",
-            "peso": 6.002841
+            "peso": 6.002841,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53I2 · Vence 24/07/2030",
-            "peso": 4.747728
+            "peso": 4.747728,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 4.620717
+            "peso": 4.620717,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO ESTABILIZACION TASA VARIABLE · CRBCCR0B5194 · Vence 26/05/2027",
-            "peso": 3.986875
+            "peso": 3.986875,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE EN · CRBSJ00B2598 · Vence 27/02/2030",
-            "peso": 3.09045
+            "peso": 3.09045,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MUCAP SERIE S1 · CRMUCAPB1680 · Vence 08/12/2026",
-            "peso": 3.068666
+            "peso": 3.068666,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "Santander Holdings USA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Santander Holdings USA 2027 · US80282KAP12 · Vence 13/07/2027",
-            "peso": 3.054062
+            "peso": 3.054062,
+            "simbolo": "SC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WD51 · Vence 04/03/2027",
-            "peso": 3.033508
+            "peso": 3.033508,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US168863CF36 · Vence 06/02/2028",
-            "peso": 3.004199
+            "peso": 3.004199,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DAVIVIENDA COSTA RICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS BANCO DAVIVIENDA SERIE J7 · CRBDAVIB0625 · Vence 18/12/2029",
-            "peso": 1.550432
+            "peso": 1.550432,
+            "simbolo": "BDAVI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B32J4 · Vence 22/05/2030",
-            "peso": 1.542408
+            "peso": 1.542408,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DAVIVIENDA COSTA RICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS BANCO DAVIVIENDA SERIE J3 · CRBDAVIB0583 · Vence 16/05/2029",
-            "peso": 1.529751
+            "peso": 1.529751,
+            "simbolo": "BDAVI"
           },
           {
             "clase": "Efectivo",
@@ -9554,7 +10962,8 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Operación de corto plazo en el mercado de liquidez.",
             "detalle": "",
-            "peso": 21.90064
+            "peso": 21.90064,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Efectivo",
@@ -9568,224 +10977,256 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9500 · Vence 30/12/2026",
-            "peso": 3.755463
+            "peso": 3.755463,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9856 · Vence 24/02/2027",
-            "peso": 3.74587
+            "peso": 3.74587,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9823 · Vence 16/03/2027",
-            "peso": 3.742564
+            "peso": 3.742564,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C02A3 · Vence 28/04/2027",
-            "peso": 3.73577
+            "peso": 3.73577,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C13A0 · Vence 04/05/2027",
-            "peso": 3.734676
+            "peso": 3.734676,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C14A8 · Vence 11/05/2027",
-            "peso": 3.733553
+            "peso": 3.733553,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9690 · Vence 03/02/2027",
-            "peso": 2.811942
+            "peso": 2.811942,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C01A5 · Vence 21/04/2027",
-            "peso": 2.802666
+            "peso": 2.802666,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9419 · Vence 02/12/2026",
-            "peso": 1.879743
+            "peso": 1.879743,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9476 · Vence 09/12/2026",
-            "peso": 1.87924
+            "peso": 1.87924,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9484 · Vence 16/12/2026",
-            "peso": 1.878737
+            "peso": 1.878737,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9492 · Vence 23/12/2026",
-            "peso": 1.878234
+            "peso": 1.878234,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9591 · Vence 06/01/2027",
-            "peso": 1.87723
+            "peso": 1.87723,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9609 · Vence 13/01/2027",
-            "peso": 1.876728
+            "peso": 1.876728,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9617 · Vence 20/01/2027",
-            "peso": 1.876227
+            "peso": 1.876227,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9708 · Vence 10/02/2027",
-            "peso": 1.874063
+            "peso": 1.874063,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9831 · Vence 17/02/2027",
-            "peso": 1.873499
+            "peso": 1.873499,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9807 · Vence 02/03/2027",
-            "peso": 1.872413
+            "peso": 1.872413,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9815 · Vence 09/03/2027",
-            "peso": 1.871847
+            "peso": 1.871847,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9989 · Vence 07/04/2027",
-            "peso": 1.869564
+            "peso": 1.869564,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9997 · Vence 14/04/2027",
-            "peso": 1.869004
+            "peso": 1.869004,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C15A5 · Vence 18/05/2027",
-            "peso": 1.866216
+            "peso": 1.866216,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C16A3 · Vence 25/05/2027",
-            "peso": 1.865655
+            "peso": 1.865655,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9534 · Vence 23/06/2027",
-            "peso": 1.863004
+            "peso": 1.863004,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9922 · Vence 25/08/2027",
-            "peso": 1.856103
+            "peso": 1.856103,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9872 · Vence 01/09/2027",
-            "peso": 1.855492
+            "peso": 1.855492,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9880 · Vence 08/09/2027",
-            "peso": 1.854882
+            "peso": 1.854882,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9088 · Vence 24/02/2027",
-            "peso": 0.936377
+            "peso": 0.936377,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9054 · Vence 10/03/2027",
-            "peso": 0.9358
+            "peso": 0.9358,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9070 · Vence 17/03/2027",
-            "peso": 0.935511
+            "peso": 0.935511,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9849 · Vence 23/03/2027",
-            "peso": 0.935358
+            "peso": 0.935358,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · M. HACIENDA TPRAS · CRG0000B84H9 · Vence 24/03/2027",
-            "peso": 0.470002
+            "peso": 0.470002,
+            "simbolo": "G"
           }
         ]
       }
@@ -9817,154 +11258,176 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WB95 · Vence 11/02/2027",
-            "peso": 6.264551
+            "peso": 6.264551,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797TV96 · Vence 18/02/2027",
-            "peso": 6.259952
+            "peso": 6.259952,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WC78 · Vence 25/02/2027",
-            "peso": 6.253992
+            "peso": 6.253992,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WD51 · Vence 04/03/2027",
-            "peso": 6.246654
+            "peso": 6.246654,
+            "simbolo": "USTES"
           },
           {
             "clase": "Liquidez",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Operación de corto plazo en el mercado de liquidez.",
             "detalle": "Bono de Estabilización Monetaria",
-            "peso": 4.740808
+            "peso": 4.740808,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VA22 · Vence 03/12/2026",
-            "peso": 4.733031
+            "peso": 4.733031,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VG91 · Vence 10/12/2026",
-            "peso": 4.729539
+            "peso": 4.729539,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797WF00 · Vence 15/12/2026",
-            "peso": 4.727088
+            "peso": 4.727088,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VH74 · Vence 17/12/2026",
-            "peso": 4.725993
+            "peso": 4.725993,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VT13 · Vence 14/01/2027",
-            "peso": 4.711901
+            "peso": 4.711901,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797TM97 · Vence 21/01/2027",
-            "peso": 4.707708
+            "peso": 4.707708,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VV68 · Vence 04/02/2027",
-            "peso": 4.70179
+            "peso": 4.70179,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VS30 · Vence 07/01/2027",
-            "peso": 3.929888
+            "peso": 3.929888,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VU85 · Vence 28/01/2027",
-            "peso": 3.920739
+            "peso": 3.920739,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797TC16 · Vence 24/12/2026",
-            "peso": 3.148285
+            "peso": 3.148285,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WX16 · Vence 06/05/2027",
-            "peso": 3.099733
+            "peso": 3.099733,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 2.819933
+            "peso": 2.819933,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WW33 · Vence 29/04/2027",
-            "peso": 1.551253
+            "peso": 1.551253,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797XD43 · Vence 20/05/2027",
-            "peso": 1.545949
+            "peso": 1.545949,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797XE26 · Vence 27/05/2027",
-            "peso": 1.544635
+            "peso": 1.544635,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 0.772303
+            "peso": 0.772303,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B07J6 · Vence 24/11/2027",
-            "peso": 0.27641
+            "peso": 0.27641,
+            "simbolo": "G"
           }
         ]
       }
@@ -9989,14 +11452,16 @@ window.carterasCR = {
             "nombre": "GLDM",
             "descripcion": "Vehículo respaldado por oro que sigue su precio.",
             "detalle": "SPDR Gold MiniShares Trust · ETF · US98149E3036",
-            "peso": 49.525034
+            "peso": 49.525034,
+            "simbolo": "GLDM"
           },
           {
             "clase": "Oro",
             "nombre": "GLD",
             "descripcion": "Vehículo respaldado por oro que sigue su precio.",
             "detalle": "SPDR Gold Shares · ETF · US78463V1070",
-            "peso": 47.159578
+            "peso": 47.159578,
+            "simbolo": "GLD"
           },
           {
             "clase": "Efectivo",
@@ -10027,21 +11492,24 @@ window.carterasCR = {
             "nombre": "SPDR",
             "descripcion": "ETF de State Street que sigue las grandes empresas de EE. UU. del S&P 500.",
             "detalle": "SPDR S&P 500 ETF Trust · ETF · US78462F1030",
-            "peso": 51.424461
+            "peso": 51.424461,
+            "simbolo": "SPDR"
           },
           {
             "clase": "S&P 500",
             "nombre": "VOO",
             "descripcion": "ETF de Vanguard que replica el S&P 500.",
             "detalle": "Vanguard S&P 500 ETF · ETF · US9229083632",
-            "peso": 30.216297
+            "peso": 30.216297,
+            "simbolo": "VOO"
           },
           {
             "clase": "S&P 500",
             "nombre": "SPY5",
-            "descripcion": "ETF europeo que sigue el S&P 500 y distribuye dividendos.",
+            "descripcion": "ETF UCITS que sigue el S&P 500 y distribuye dividendos.",
             "detalle": "SPDR S&P 500 UCITS ETF DIST · ETF · IE00B6YX5C33",
-            "peso": 13.677182
+            "peso": 13.677182,
+            "simbolo": "SPY5"
           },
           {
             "clase": "Efectivo",
@@ -10072,14 +11540,16 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Operación de corto plazo en el mercado de liquidez.",
             "detalle": "",
-            "peso": 23.899013
+            "peso": 23.899013,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9831 · Vence 17/02/2027",
-            "peso": 14.625365
+            "peso": 14.625365,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Efectivo",
@@ -10093,133 +11563,152 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9906 · Vence 18/08/2027",
-            "peso": 10.050305
+            "peso": 10.050305,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9856 · Vence 24/02/2027",
-            "peso": 2.897209
+            "peso": 2.897209,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9807 · Vence 02/03/2027",
-            "peso": 2.896456
+            "peso": 2.896456,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9815 · Vence 09/03/2027",
-            "peso": 2.894742
+            "peso": 2.894742,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9864 · Vence 30/03/2027",
-            "peso": 2.892084
+            "peso": 2.892084,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9989 · Vence 07/04/2027",
-            "peso": 2.891161
+            "peso": 2.891161,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9997 · Vence 14/04/2027",
-            "peso": 2.890282
+            "peso": 2.890282,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C01A5 · Vence 21/04/2027",
-            "peso": 2.889404
+            "peso": 2.889404,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C02A3 · Vence 28/04/2027",
-            "peso": 2.888526
+            "peso": 2.888526,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C13A0 · Vence 04/05/2027",
-            "peso": 2.887668
+            "peso": 2.887668,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C14A8 · Vence 11/05/2027",
-            "peso": 2.886788
+            "peso": 2.886788,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C15A5 · Vence 18/05/2027",
-            "peso": 2.885908
+            "peso": 2.885908,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9823 · Vence 16/03/2027",
-            "peso": 2.170392
+            "peso": 2.170392,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9047 · Vence 10/02/2027",
-            "peso": 1.449736
+            "peso": 1.449736,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9849 · Vence 23/03/2027",
-            "peso": 1.446485
+            "peso": 1.446485,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C16A3 · Vence 25/05/2027",
-            "peso": 1.442514
+            "peso": 1.442514,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9922 · Vence 25/08/2027",
-            "peso": 1.436357
+            "peso": 1.436357,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9492 · Vence 23/12/2026",
-            "peso": 0.581044
+            "peso": 0.581044,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9609 · Vence 13/01/2027",
-            "peso": 0.580625
+            "peso": 0.580625,
+            "simbolo": "BCCR"
           }
         ]
       }
@@ -10244,7 +11733,8 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Operación de corto plazo en el mercado de liquidez.",
             "detalle": "Bono de Estabilización Monetaria",
-            "peso": 18.572715
+            "peso": 18.572715,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Efectivo",
@@ -10258,112 +11748,128 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VA22 · Vence 03/12/2026",
-            "peso": 9.015904
+            "peso": 9.015904,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VS30 · Vence 07/01/2027",
-            "peso": 8.983173
+            "peso": 8.983173,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VV68 · Vence 04/02/2027",
-            "peso": 8.95635
+            "peso": 8.95635,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 3.945762
+            "peso": 3.945762,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797WF00 · Vence 15/12/2026",
-            "peso": 3.601821
+            "peso": 3.601821,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797TM97 · Vence 21/01/2027",
-            "peso": 3.586589
+            "peso": 3.586589,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797TV96 · Vence 18/02/2027",
-            "peso": 3.577344
+            "peso": 3.577344,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WC78 · Vence 25/02/2027",
-            "peso": 3.573938
+            "peso": 3.573938,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WD51 · Vence 04/03/2027",
-            "peso": 3.571063
+            "peso": 3.571063,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WK94 · Vence 11/03/2027",
-            "peso": 3.565264
+            "peso": 3.565264,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797UD79 · Vence 18/03/2027",
-            "peso": 3.562773
+            "peso": 3.562773,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WM50 · Vence 01/04/2027",
-            "peso": 3.556987
+            "peso": 3.556987,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WX16 · Vence 06/05/2027",
-            "peso": 3.542779
+            "peso": 3.542779,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797XE26 · Vence 27/05/2027",
-            "peso": 3.530821
+            "peso": 3.530821,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WU76 · Vence 08/04/2027",
-            "peso": 1.776743
+            "peso": 1.776743,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 0.819442
+            "peso": 0.819442,
+            "simbolo": "G"
           }
         ]
       }
@@ -10388,63 +11894,72 @@ window.carterasCR = {
             "nombre": "IUCM",
             "descripcion": "Solo empresas de comunicaciones del S&P 500.",
             "detalle": "iShares S&P 500 Communication · ETF · IE00BDDRF478",
-            "peso": 13.531407
+            "peso": 13.531407,
+            "simbolo": "IUCM"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IUCD",
             "descripcion": "Solo empresas de consumo discrecional del S&P 500.",
             "detalle": "iShares S&P 500 Consumer Discretionary · ETF · IE00B4MCHD36",
-            "peso": 13.471291
+            "peso": 13.471291,
+            "simbolo": "IUCD"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IUIT",
             "descripcion": "Solo el sector tecnológico del S&P 500.",
             "detalle": "iShares S&P 500 Information Technology · ETF · IE00B3WJKG14",
-            "peso": 13.027167
+            "peso": 13.027167,
+            "simbolo": "IUIT"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "ISDDF",
             "descripcion": "iShares: bonos de empresas a corto plazo con mayor riesgo de impago.",
             "detalle": "iShares USD Short Duration High Yield Corp Bond · ETF · IE00BZ17CN18",
-            "peso": 12.530389
+            "peso": 12.530389,
+            "simbolo": "ISDDF"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "IHYA",
             "descripcion": "Bonos corporativos de mayor riesgo en dólares.",
             "detalle": "ISHARES USD HY CORP USD ACC · ETF · IE00BYXYYL56",
-            "peso": 12.509158
+            "peso": 12.509158,
+            "simbolo": "IHYA"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "ISZXF",
             "descripcion": "Bonos del Tesoro de EE. UU. con plazos de 3 a 7 años.",
             "detalle": "iShares USD Treasury Bond 3-7yr UCITS ETF · ETF · IE00B3VWN393",
-            "peso": 12.110862
+            "peso": 12.110862,
+            "simbolo": "ISZXF"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "SDIA",
             "descripcion": "iShares: bonos de empresas en dólares a corto plazo.",
             "detalle": "ISHARES USD SHORT DURATION · ETF · IE00BYXYYP94",
-            "peso": 10.043149
+            "peso": 10.043149,
+            "simbolo": "SDIA"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "IVSRF",
             "descripcion": "Bonos en dólares con intereses variables.",
             "detalle": "iShares USD Floating Rate Bond UCITS ETF · ETF · IE00BDFGJ627",
-            "peso": 5.070492
+            "peso": 5.070492,
+            "simbolo": "IVSRF"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "IB01",
             "descripcion": "Deuda del Tesoro de EE. UU. a un año o menos.",
             "detalle": "iShares USD Treasury Bond 0-1yr UCITS ETF · ETF · IE00BGSF1X88",
-            "peso": 5.067049
+            "peso": 5.067049,
+            "simbolo": "IB01"
           },
           {
             "clase": "Efectivo",
@@ -10483,189 +11998,216 @@ window.carterasCR = {
             "nombre": "Santander Holdings USA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Santander Holdings USA 2027 · US80282KAP12 · Vence 13/07/2027",
-            "peso": 6.388988
+            "peso": 6.388988,
+            "simbolo": "SC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797UE52 · Vence 15/04/2027",
-            "peso": 6.305822
+            "peso": 6.305822,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WV59 · Vence 22/04/2027",
-            "peso": 4.726289
+            "peso": 4.726289,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Citigroup Inc.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Citibank 2027 · US17325FBN78 · Vence 29/05/2027",
-            "peso": 3.205192
+            "peso": 3.205192,
+            "simbolo": "C"
           },
           {
             "clase": "Deuda",
             "nombre": "Bank of Montreal",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Global Bank of Montreal · US06368LC537 · Vence 11/12/2026",
-            "peso": 3.203722
+            "peso": 3.203722,
+            "simbolo": "BMO"
           },
           {
             "clase": "Deuda",
             "nombre": "Bank of Nova Scotia",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Bank of Nova Scotia · US06418JAA97 · Vence 07/12/2026",
-            "peso": 3.203403
+            "peso": 3.203403,
+            "simbolo": "BNS"
           },
           {
             "clase": "Deuda",
             "nombre": "Toronto Dominion Bank",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Corporativo Toronto Dominion Bank · US89115A3A89 · Vence 17/12/2026",
-            "peso": 3.203383
+            "peso": 3.203383,
+            "simbolo": "TD"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VA22 · Vence 03/12/2026",
-            "peso": 3.20192
+            "peso": 3.20192,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Morgan Stanley",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Morgan Stanley 2027 · US61746BEF94 · Vence 20/01/2027",
-            "peso": 3.200724
+            "peso": 3.200724,
+            "simbolo": "MS"
           },
           {
             "clase": "Deuda",
             "nombre": "Goldman Sachs Group Inc.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Corporativo Goldman Sachs · US38141GWB66 · Vence 26/01/2027",
-            "peso": 3.20051
+            "peso": 3.20051,
+            "simbolo": "GSFI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797WE35 · Vence 08/12/2026",
-            "peso": 3.200198
+            "peso": 3.200198,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VG91 · Vence 10/12/2026",
-            "peso": 3.199661
+            "peso": 3.199661,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VH74 · Vence 17/12/2026",
-            "peso": 3.197227
+            "peso": 3.197227,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797TC16 · Vence 24/12/2026",
-            "peso": 3.19477
+            "peso": 3.19477,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Royal Bank of Canada",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Royal Bank of Canada 2027 · US78016FZS63 · Vence 03/08/2027",
-            "peso": 3.19466
+            "peso": 3.19466,
+            "simbolo": "RY"
           },
           {
             "clase": "Deuda",
             "nombre": "Canadian Imperial Bank of Commerce",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Canadian Imperial Bank · US13607HR618 · Vence 07/04/2027",
-            "peso": 3.192294
+            "peso": 3.192294,
+            "simbolo": "CM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VS30 · Vence 07/01/2027",
-            "peso": 3.189209
+            "peso": 3.189209,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VT13 · Vence 14/01/2027",
-            "peso": 3.18763
+            "peso": 3.18763,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797TM97 · Vence 21/01/2027",
-            "peso": 3.185018
+            "peso": 3.185018,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VU85 · Vence 28/01/2027",
-            "peso": 3.182904
+            "peso": 3.182904,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WB95 · Vence 11/02/2027",
-            "peso": 3.178524
+            "peso": 3.178524,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WC78 · Vence 25/02/2027",
-            "peso": 3.1734
+            "peso": 3.1734,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WD51 · Vence 04/03/2027",
-            "peso": 3.170614
+            "peso": 3.170614,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WK94 · Vence 11/03/2027",
-            "peso": 3.165465
+            "peso": 3.165465,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WM50 · Vence 01/04/2027",
-            "peso": 3.158117
+            "peso": 3.158117,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WX16 · Vence 06/05/2027",
-            "peso": 3.144117
+            "peso": 3.144117,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VV68 · Vence 04/02/2027",
-            "peso": 1.590406
+            "peso": 1.590406,
+            "simbolo": "USTES"
           }
         ]
       }
@@ -10690,63 +12232,72 @@ window.carterasCR = {
             "nombre": "ISZXF",
             "descripcion": "Bonos del Tesoro de EE. UU. con plazos de 3 a 7 años.",
             "detalle": "iShares USD Treasury Bond 3-7yr UCITS ETF · ETF · IE00B3VWN393",
-            "peso": 23.760983
+            "peso": 23.760983,
+            "simbolo": "ISZXF"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "SDIA",
             "descripcion": "iShares: bonos de empresas en dólares a corto plazo.",
             "detalle": "ISHARES USD SHORT DURATION · ETF · IE00BYXYYP94",
-            "peso": 22.144314
+            "peso": 22.144314,
+            "simbolo": "SDIA"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "ISDDF",
             "descripcion": "iShares: bonos de empresas a corto plazo con mayor riesgo de impago.",
             "detalle": "iShares USD Short Duration High Yield Corp Bond · ETF · IE00BZ17CN18",
-            "peso": 8.786328
+            "peso": 8.786328,
+            "simbolo": "ISDDF"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "IHYA",
             "descripcion": "Bonos corporativos de mayor riesgo en dólares.",
             "detalle": "ISHARES USD HY CORP USD ACC · ETF · IE00BYXYYL56",
-            "peso": 8.771498
+            "peso": 8.771498,
+            "simbolo": "IHYA"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "IB01",
             "descripcion": "Deuda del Tesoro de EE. UU. a un año o menos.",
             "detalle": "iShares USD Treasury Bond 0-1yr UCITS ETF · ETF · IE00BGSF1X88",
-            "peso": 7.10586
+            "peso": 7.10586,
+            "simbolo": "IB01"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IUCM",
             "descripcion": "Solo empresas de comunicaciones del S&P 500.",
             "detalle": "iShares S&P 500 Communication · ETF · IE00BDDRF478",
-            "peso": 6.950414
+            "peso": 6.950414,
+            "simbolo": "IUCM"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IUCD",
             "descripcion": "Solo empresas de consumo discrecional del S&P 500.",
             "detalle": "iShares S&P 500 Consumer Discretionary · ETF · IE00B4MCHD36",
-            "peso": 6.919376
+            "peso": 6.919376,
+            "simbolo": "IUCD"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IUIT",
             "descripcion": "Solo el sector tecnológico del S&P 500.",
             "detalle": "iShares S&P 500 Information Technology · ETF · IE00B3WJKG14",
-            "peso": 6.690781
+            "peso": 6.690781,
+            "simbolo": "IUIT"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "IVSRF",
             "descripcion": "Bonos en dólares con intereses variables.",
             "detalle": "iShares USD Floating Rate Bond UCITS ETF · ETF · IE00BDFGJ627",
-            "peso": 5.079219
+            "peso": 5.079219,
+            "simbolo": "IVSRF"
           },
           {
             "clase": "Efectivo",
@@ -10778,35 +12329,40 @@ window.carterasCR = {
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US105756BB58 · Vence 20/01/2034",
-            "peso": 11.062021
+            "peso": 11.062021,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Bono del Tesoro EE.UU. 2028 · US91282CQH78 · Vence 31/03/2028",
-            "peso": 9.980524
+            "peso": 9.980524,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Canadá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US135087Q560 · Vence 26/04/2028",
-            "peso": 9.953782
+            "peso": 9.953782,
+            "simbolo": "CANAD"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US195325DP79 · Vence 15/03/2029",
-            "peso": 9.690926
+            "peso": 9.690926,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Estados Unidos Mexicanos · US91087BBJ89 · Vence 22/03/2031",
-            "peso": 9.600234
+            "peso": 9.600234,
+            "simbolo": "MEX"
           },
           {
             "clase": "Efectivo",
@@ -10820,49 +12376,56 @@ window.carterasCR = {
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Estados Unidos Mexicanos · US91087BAR15 · Vence 12/02/2034",
-            "peso": 8.313136
+            "peso": 8.313136,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Bono del Tesoro EE.UU. 2030 · US91282CGQ87 · Vence 28/02/2030",
-            "peso": 7.400268
+            "peso": 7.400268,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US698299AK07 · Vence 01/04/2029",
-            "peso": 5.461268
+            "peso": 5.461268,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US698299AW45 · Vence 26/01/2036",
-            "peso": 5.202935
+            "peso": 5.202935,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "USP3579EBV85 · Vence 25/01/2027",
-            "peso": 5.052026
+            "peso": 5.052026,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "USP3579ECP09 · Vence 22/02/2029",
-            "peso": 4.979127
+            "peso": 4.979127,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Bono Tesoro EE.UU. · US91282CLF67 · Vence 15/08/2034",
-            "peso": 4.728187
+            "peso": 4.728187,
+            "simbolo": "USTES"
           }
         ]
       }
@@ -10886,140 +12449,160 @@ window.carterasCR = {
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE DT · CRBSJ00B2374 · Vence 20/05/2027",
-            "peso": 8.473751
+            "peso": 8.473751,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7448 · Vence 20/10/2027",
-            "peso": 7.725298
+            "peso": 7.725298,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BNCR SERIE BNCR7A · CRBNCR0B1950 · Vence 27/03/2028",
-            "peso": 7.710708
+            "peso": 7.710708,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B51J4 · Vence 22/03/2028",
-            "peso": 5.767322
+            "peso": 5.767322,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B30J8 · Vence 25/10/2028",
-            "peso": 5.079118
+            "peso": 5.079118,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5301 · Vence 20/09/2028",
-            "peso": 3.996294
+            "peso": 3.996294,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MUCAP SERIE T3 · CRMUCAPB1714 · Vence 28/10/2027",
-            "peso": 3.874309
+            "peso": 3.874309,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B59J7 · Vence 24/04/2030",
-            "peso": 3.855464
+            "peso": 3.855464,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MADAP SERIE X8 · CRMADAPB2871 · Vence 26/02/2027",
-            "peso": 3.84902
+            "peso": 3.84902,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP013 · CRBPDC0B7887 · Vence 25/01/2027",
-            "peso": 3.847038
+            "peso": 3.847038,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7455 · Vence 19/04/2028",
-            "peso": 3.844226
+            "peso": 3.844226,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B05J0 · Vence 25/08/2027",
-            "peso": 3.838604
+            "peso": 3.838604,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B55J5 · Vence 18/04/2029",
-            "peso": 3.835375
+            "peso": 3.835375,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B9147 · Vence 24/01/2029",
-            "peso": 3.821649
+            "peso": 3.821649,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9393 · Vence 26/05/2027",
-            "peso": 3.811901
+            "peso": 3.811901,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B79I7 · Vence 26/01/2028",
-            "peso": 3.790379
+            "peso": 3.790379,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B13H8 · Vence 26/04/2034",
-            "peso": 3.256059
+            "peso": 3.256059,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897 · Vence 21/04/2027",
-            "peso": 3.130812
+            "peso": 3.130812,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MADAP-C7 · CRMADAPB3234 · Vence 04/07/2028",
-            "peso": 2.922661
+            "peso": 2.922661,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MUCAP SERIE T4 · CRMUCAPB1730 · Vence 19/03/2029",
-            "peso": 2.897719
+            "peso": 2.897719,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Efectivo",
@@ -11033,42 +12616,48 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B96I1 · Vence 23/08/2028",
-            "peso": 1.940412
+            "peso": 1.940412,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B9121 · Vence 19/07/2028",
-            "peso": 1.917201
+            "peso": 1.917201,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9096 · Vence 24/03/2027",
-            "peso": 1.530343
+            "peso": 1.530343,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9542 · Vence 30/06/2027",
-            "peso": 1.52149
+            "peso": 1.52149,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9641 · Vence 14/07/2027",
-            "peso": 0.950463
+            "peso": 0.950463,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · M. HACIENDA TPRAS · CRG0000B12I8 · Vence 09/02/2028",
-            "peso": 0.769491
+            "peso": 0.769491,
+            "simbolo": "G"
           }
         ]
       }
@@ -11093,98 +12682,112 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 11.425382
+            "peso": 11.425382,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 10.663873
+            "peso": 10.663873,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0 · Vence 24/05/2028",
-            "peso": 9.200065
+            "peso": 9.200065,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 8.917709
+            "peso": 8.917709,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MUCAP SERIE S1 · CRMUCAPB1680 · Vence 08/12/2026",
-            "peso": 7.943695
+            "peso": 7.943695,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B07J6 · Vence 24/11/2027",
-            "peso": 6.182534
+            "peso": 6.182534,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE EM · CRBSJ00B2556 · Vence 14/12/2029",
-            "peso": 6.038773
+            "peso": 6.038773,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BNCR$9D · CRBNCR0B2016 · Vence 05/05/2028",
-            "peso": 5.949087
+            "peso": 5.949087,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8 · Vence 21/05/2031",
-            "peso": 4.856013
+            "peso": 4.856013,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4 · Vence 23/05/2029",
-            "peso": 4.636793
+            "peso": 4.636793,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B58J9 · Vence 17/07/2030",
-            "peso": 4.298001
+            "peso": 4.298001,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO ESTABILIZACION TASA VARIABLE · CRBCCR0B5194 · Vence 26/05/2027",
-            "peso": 3.969467
+            "peso": 3.969467,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DAVIVIENDA COSTA RICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS BANCO DAVIVIENDA SERIE J3 · CRBDAVIB0583 · Vence 16/05/2029",
-            "peso": 3.959985
+            "peso": 3.959985,
+            "simbolo": "BDAVI"
           },
           {
             "clase": "Deuda",
             "nombre": "Toronto Dominion Bank",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Corporativo Toronto Dominion Bank · US89114TZT23 · Vence 10/03/2027",
-            "peso": 2.96314
+            "peso": 2.96314,
+            "simbolo": "TD"
           },
           {
             "clase": "Efectivo",
@@ -11198,21 +12801,24 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5 · Vence 21/11/2029",
-            "peso": 2.194449
+            "peso": 2.194449,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Santander Holdings USA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Santander Holdings USA 2027 · US80282KAP12 · Vence 13/07/2027",
-            "peso": 1.976473
+            "peso": 1.976473,
+            "simbolo": "SC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US168863CF36 · Vence 06/02/2028",
-            "peso": 1.944203
+            "peso": 1.944203,
+            "simbolo": "RCHIL"
           }
         ]
       }
@@ -11237,7 +12843,8 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Operación de corto plazo en el mercado de liquidez.",
             "detalle": "",
-            "peso": 14.460416
+            "peso": 14.460416,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Efectivo",
@@ -11251,308 +12858,352 @@ window.carterasCR = {
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP014 · CRBPDC0B7895 · Vence 11/02/2027",
-            "peso": 5.719442
+            "peso": 5.719442,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9690 · Vence 03/02/2027",
-            "peso": 3.46116
+            "peso": 3.46116,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9708 · Vence 10/02/2027",
-            "peso": 3.069807
+            "peso": 3.069807,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9807 · Vence 02/03/2027",
-            "peso": 3.067104
+            "peso": 3.067104,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C13A0 · Vence 04/05/2027",
-            "peso": 2.752912
+            "peso": 2.752912,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9500 · Vence 30/12/2026",
-            "peso": 2.460653
+            "peso": 2.460653,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9856 · Vence 24/02/2027",
-            "peso": 2.454367
+            "peso": 2.454367,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9815 · Vence 09/03/2027",
-            "peso": 2.452942
+            "peso": 2.452942,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9823 · Vence 16/03/2027",
-            "peso": 2.452201
+            "peso": 2.452201,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9849 · Vence 23/03/2027",
-            "peso": 2.45146
+            "peso": 2.45146,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9864 · Vence 30/03/2027",
-            "peso": 2.450721
+            "peso": 2.450721,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9989 · Vence 07/04/2027",
-            "peso": 2.44995
+            "peso": 2.44995,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9997 · Vence 14/04/2027",
-            "peso": 2.449216
+            "peso": 2.449216,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C14A8 · Vence 11/05/2027",
-            "peso": 2.446297
+            "peso": 2.446297,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C16A3 · Vence 25/05/2027",
-            "peso": 1.988042
+            "peso": 1.988042,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS MADAP-B9 · CRMADAPB3101 · Vence 12/02/2027",
-            "peso": 1.854389
+            "peso": 1.854389,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9419 · Vence 02/12/2026",
-            "peso": 1.847467
+            "peso": 1.847467,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9476 · Vence 09/12/2026",
-            "peso": 1.846972
+            "peso": 1.846972,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9484 · Vence 16/12/2026",
-            "peso": 1.846477
+            "peso": 1.846477,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9492 · Vence 23/12/2026",
-            "peso": 1.845983
+            "peso": 1.845983,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9591 · Vence 06/01/2027",
-            "peso": 1.844996
+            "peso": 1.844996,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9617 · Vence 20/01/2027",
-            "peso": 1.844011
+            "peso": 1.844011,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9831 · Vence 17/02/2027",
-            "peso": 1.84133
+            "peso": 1.84133,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C15A5 · Vence 18/05/2027",
-            "peso": 1.834171
+            "peso": 1.834171,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE3475 · Vence 16/07/2027",
-            "peso": 1.54027
+            "peso": 1.54027,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE2920 · Vence 09/07/2027",
-            "peso": 1.54025
+            "peso": 1.54025,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE2821 · Vence 09/06/2027",
-            "peso": 1.540165
+            "peso": 1.540165,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE3343 · Vence 23/03/2027",
-            "peso": 1.53994
+            "peso": 1.53994,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE42N7 · Vence 12/03/2027",
-            "peso": 1.231927
+            "peso": 1.231927,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO BCT",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCT00E0293 · Vence 13/01/2027",
-            "peso": 1.231792
+            "peso": 1.231792,
+            "simbolo": "BCT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9088 · Vence 24/02/2027",
-            "peso": 1.227065
+            "peso": 1.227065,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C01A5 · Vence 21/04/2027",
-            "peso": 1.224241
+            "peso": 1.224241,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C02A3 · Vence 28/04/2027",
-            "peso": 1.223875
+            "peso": 1.223875,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9047 · Vence 10/02/2027",
-            "peso": 0.629259
+            "peso": 0.629259,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE4231 · Vence 26/11/2027",
-            "peso": 0.616258
+            "peso": 0.616258,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE51T5 · Vence 22/10/2027",
-            "peso": 0.616219
+            "peso": 0.616219,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE3068 · Vence 02/09/2027",
-            "peso": 0.616162
+            "peso": 0.616162,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE50G4 · Vence 12/08/2027",
-            "peso": 0.616139
+            "peso": 0.616139,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9609 · Vence 13/01/2027",
-            "peso": 0.614834
+            "peso": 0.614834,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9062 · Vence 17/02/2027",
-            "peso": 0.613722
+            "peso": 0.613722,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9039 · Vence 03/03/2027",
-            "peso": 0.613343
+            "peso": 0.613343,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MADAPE3491 · Vence 26/10/2027",
-            "peso": 0.308112
+            "peso": 0.308112,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 0.296822
+            "peso": 0.296822,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP013 · CRBPDC0B7887 · Vence 25/01/2027",
-            "peso": 0.123549
+            "peso": 0.123549,
+            "simbolo": "BPDC"
           }
         ]
       }
@@ -11586,378 +13237,432 @@ window.carterasCR = {
             "nombre": "Bank of Montreal",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Global Bank of Montreal · US06368LC537 · Vence 11/12/2026",
-            "peso": 3.441777
+            "peso": 3.441777,
+            "simbolo": "BMO"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 3.291262
+            "peso": 3.291262,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VA22 · Vence 03/12/2026",
-            "peso": 3.142492
+            "peso": 3.142492,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Toronto Dominion Bank",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Corporativo Toronto Dominion Bank · US89115A3A89 · Vence 17/12/2026",
-            "peso": 2.694765
+            "peso": 2.694765,
+            "simbolo": "TD"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior S.A. of New York",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Papel Comercial Bladex NY 2026 · US05972VMN19 · Vence 22/12/2026",
-            "peso": 2.687531
+            "peso": 2.687531,
+            "simbolo": "BLXYC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VT13 · Vence 14/01/2027",
-            "peso": 2.681495
+            "peso": 2.681495,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior S.A. of New York",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Papel Comercial Bladex NY 2027 · US05972VNM27 · Vence 21/01/2027",
-            "peso": 2.677631
+            "peso": 2.677631,
+            "simbolo": "BLXYC"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior S.A. of New York",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Papel Comercial Bladex NY 2027 · US05972VPP30 · Vence 23/02/2027",
-            "peso": 2.667269
+            "peso": 2.667269,
+            "simbolo": "BLXYC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WD51 · Vence 04/03/2027",
-            "peso": 2.667165
+            "peso": 2.667165,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior S.A. of New York",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Papel Comercial Bladex NY 2027 · US05972VQJ60 · Vence 18/03/2027",
-            "peso": 2.657313
+            "peso": 2.657313,
+            "simbolo": "BLXYC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797UE52 · Vence 15/04/2027",
-            "peso": 2.652375
+            "peso": 2.652375,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WV59 · Vence 22/04/2027",
-            "peso": 2.650581
+            "peso": 2.650581,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WX16 · Vence 06/05/2027",
-            "peso": 2.645492
+            "peso": 2.645492,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior S.A. of New York",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Papel Comercial Bladex NY 2027 · US05972VRN63 · Vence 22/04/2027",
-            "peso": 2.644896
+            "peso": 2.644896,
+            "simbolo": "BLXYC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797UX34 · Vence 13/05/2027",
-            "peso": 2.642234
+            "peso": 2.642234,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco Latinoamericano de Comercio Exterior S.A. of New York",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Papel Comercial Bladex NY 2027 · US05972VSR68 · Vence 25/05/2027",
-            "peso": 2.631589
+            "peso": 2.631589,
+            "simbolo": "BLXYC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797WE35 · Vence 08/12/2026",
-            "peso": 2.243405
+            "peso": 2.243405,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VH74 · Vence 17/12/2026",
-            "peso": 2.241175
+            "peso": 2.241175,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797TM97 · Vence 21/01/2027",
-            "peso": 2.232504
+            "peso": 2.232504,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VU85 · Vence 28/01/2027",
-            "peso": 2.231281
+            "peso": 2.231281,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VV68 · Vence 04/02/2027",
-            "peso": 2.229816
+            "peso": 2.229816,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797TV96 · Vence 18/02/2027",
-            "peso": 2.226575
+            "peso": 2.226575,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WK94 · Vence 11/03/2027",
-            "peso": 2.219907
+            "peso": 2.219907,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797UD79 · Vence 18/03/2027",
-            "peso": 2.217506
+            "peso": 2.217506,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WM50 · Vence 01/04/2027",
-            "peso": 2.213905
+            "peso": 2.213905,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WU76 · Vence 08/04/2027",
-            "peso": 2.211785
+            "peso": 2.211785,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WW33 · Vence 29/04/2027",
-            "peso": 2.207033
+            "peso": 2.207033,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797XE26 · Vence 27/05/2027",
-            "peso": 2.197619
+            "peso": 2.197619,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Goldman Sachs Group Inc.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Corporativo Goldman Sachs · US38141GWB66 · Vence 26/01/2027",
-            "peso": 1.795481
+            "peso": 1.795481,
+            "simbolo": "GSFI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797VG91 · Vence 10/12/2026",
-            "peso": 1.794423
+            "peso": 1.794423,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797WF00 · Vence 15/12/2026",
-            "peso": 1.793448
+            "peso": 1.793448,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2026 · US912797TC16 · Vence 24/12/2026",
-            "peso": 1.79168
+            "peso": 1.79168,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797VS30 · Vence 07/01/2027",
-            "peso": 1.789007
+            "peso": 1.789007,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WB95 · Vence 11/02/2027",
-            "peso": 1.782569
+            "peso": 1.782569,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797WC78 · Vence 25/02/2027",
-            "peso": 1.779564
+            "peso": 1.779564,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "Morgan Stanley",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Morgan Stanley 2027 · US61746BEF94 · Vence 20/01/2027",
-            "peso": 1.346264
+            "peso": 1.346264,
+            "simbolo": "MS"
           },
           {
             "clase": "Deuda",
             "nombre": "Santander Holdings USA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Santander Holdings USA 2027 · US80282KAP12 · Vence 13/07/2027",
-            "peso": 1.343644
+            "peso": 1.343644,
+            "simbolo": "SC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Tesoro EE.UU. · Letra del Tesoro de Estados Unidos 2027 · US912797XD43 · Vence 20/05/2027",
-            "peso": 1.319693
+            "peso": 1.319693,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BNCR$9C · CRBNCR0B2008 · Vence 06/05/2027",
-            "peso": 1.127067
+            "peso": 1.127067,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 1.068196
+            "peso": 1.068196,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA DÓLARES (ART 10) · 00MADAPE3459 · Vence 25/06/2027",
-            "peso": 0.898386
+            "peso": 0.898386,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 0.563302
+            "peso": 0.563302,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B52I4",
-            "peso": 0.499155
+            "peso": 0.499155,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Bank of Nova Scotia",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bono Bank of Nova Scotia · US06418JAA97 · Vence 07/12/2026",
-            "peso": 0.449117
+            "peso": 0.449117,
+            "simbolo": "BNS"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.336675
+            "peso": 0.336675,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 0.178059
+            "peso": 0.178059,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 0.148597
+            "peso": 0.148597,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 0.11942
+            "peso": 0.11942,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 0.076086
+            "peso": 0.076086,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 0.043591
+            "peso": 0.043591,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3",
-            "peso": 0.042047
+            "peso": 0.042047,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0",
-            "peso": 0.041696
+            "peso": 0.041696,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 0.022618
+            "peso": 0.022618,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 0.020655
+            "peso": 0.020655,
+            "simbolo": "G"
           }
         ]
       }
@@ -12000,14 +13705,16 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 36.44398
+            "peso": 36.44398,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B58J9 · Vence 17/07/2030",
-            "peso": 18.551905
+            "peso": 18.551905,
+            "simbolo": "G"
           }
         ]
       }
@@ -12034,14 +13741,16 @@ window.carterasCR = {
             "nombre": "IBIT",
             "descripcion": "Vehículo que sigue el precio de bitcoin sin comprarlo directamente.",
             "detalle": "iShares Bitcoin Trust ETF · ETF · US46438F1012",
-            "peso": 62.538788
+            "peso": 62.538788,
+            "simbolo": "IBIT"
           },
           {
             "clase": "Bitcoin",
             "nombre": "EZBC",
             "descripcion": "Vehículo que sigue el precio de bitcoin sin comprarlo directamente.",
             "detalle": "Franklin Bitcoin ETF · ETF · US3549211080",
-            "peso": 32.648439
+            "peso": 32.648439,
+            "simbolo": "EZBC"
           },
           {
             "clase": "Efectivo",
@@ -12079,42 +13788,48 @@ window.carterasCR = {
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E50N3 · Vence 26/02/2027",
-            "peso": 18.786703
+            "peso": 18.786703,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9864 · Vence 30/03/2027",
-            "peso": 18.708483
+            "peso": 18.708483,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C13A0 · Vence 04/05/2027",
-            "peso": 11.202281
+            "peso": 11.202281,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6",
-            "peso": 7.346992
+            "peso": 7.346992,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B57J1",
-            "peso": 6.109603
+            "peso": 6.109603,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B73J8",
-            "peso": 5.319261
+            "peso": 5.319261,
+            "simbolo": "G"
           }
         ]
       }
@@ -12147,70 +13862,80 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 12.73656
+            "peso": 12.73656,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 11.57943
+            "peso": 11.57943,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 3.824468
+            "peso": 3.824468,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 2.008121
+            "peso": 2.008121,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 1.423682
+            "peso": 1.423682,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 1.185776
+            "peso": 1.185776,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B52I4",
-            "peso": 0.988414
+            "peso": 0.988414,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.72989
+            "peso": 0.72989,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 0.55189
+            "peso": 0.55189,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 0.404206
+            "peso": 0.404206,
+            "simbolo": "G"
           }
         ]
       }
@@ -12235,35 +13960,40 @@ window.carterasCR = {
             "nombre": "PWB",
             "descripcion": "Empresas grandes de EE. UU. seleccionadas por su potencial de crecimiento.",
             "detalle": "Invesco Large Cap Growth ETF · FON · US46137V7468",
-            "peso": 18.556417
+            "peso": 18.556417,
+            "simbolo": "PWB"
           },
           {
             "clase": "S&P 500",
             "nombre": "SPDR",
             "descripcion": "ETF de State Street que sigue las grandes empresas de EE. UU. del S&P 500.",
             "detalle": "SPDR TRUST SERIES 1 · FON · US78462F1030",
-            "peso": 18.151287
+            "peso": 18.151287,
+            "simbolo": "SPDR"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IWY",
             "descripcion": "Empresas de crecimiento del índice Russell Top 200 de EE. UU.",
             "detalle": "IShares Russell Top 200 Growth ETF · FON · US4642894384",
-            "peso": 17.3336
+            "peso": 17.3336,
+            "simbolo": "IWY"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "GARP",
             "descripcion": "Empresas de EE. UU. con crecimiento a un precio considerado razonable.",
             "detalle": "iShares MSCI USA Quality GARP ETF · FON · US46436E4035",
-            "peso": 15.419392
+            "peso": 15.419392,
+            "simbolo": "GARP"
           },
           {
             "clase": "Acciones",
             "nombre": "TYLER TECHNOLOGIES INC",
             "descripcion": "Acciones de una empresa de software para el sector público.",
             "detalle": "ACC · US9022521051",
-            "peso": 3.065449
+            "peso": 3.065449,
+            "simbolo": "TYL"
           },
           {
             "clase": "Efectivo",
@@ -12277,70 +14007,80 @@ window.carterasCR = {
             "nombre": "Synopsys Inc",
             "descripcion": "Acciones de una empresa de software de diseño de chips.",
             "detalle": "ACC · US8716071076",
-            "peso": 2.816564
+            "peso": 2.816564,
+            "simbolo": "SNPS"
           },
           {
             "clase": "Acciones",
             "nombre": "TEXAS INSTRUMENTS INCORPORATED",
             "descripcion": "Acciones de una empresa de semiconductores.",
             "detalle": "ACC · US8825081040",
-            "peso": 2.771276
+            "peso": 2.771276,
+            "simbolo": "TXN"
           },
           {
             "clase": "Acciones",
             "nombre": "MONDELEZ INTERNATIONAL INC A",
             "descripcion": "Acciones de una empresa de alimentos.",
             "detalle": "ACC · US6092071058",
-            "peso": 2.768473
+            "peso": 2.768473,
+            "simbolo": "MDLZ"
           },
           {
             "clase": "Acciones",
             "nombre": "AMPHENOL CORPORATION",
             "descripcion": "Acciones de una empresa de conectores electrónicos.",
             "detalle": "ACC · US0320951017",
-            "peso": 2.536756
+            "peso": 2.536756,
+            "simbolo": "APH"
           },
           {
             "clase": "Acciones",
             "nombre": "BROWN FORMAN CORP CLASS B",
             "descripcion": "Acciones de una empresa de bebidas.",
             "detalle": "ACC · US1156372096",
-            "peso": 2.494756
+            "peso": 2.494756,
+            "simbolo": "BF"
           },
           {
             "clase": "Acciones",
             "nombre": "ARISTA NETWORKS INC",
             "descripcion": "Acciones de una empresa de redes de datos.",
             "detalle": "ACC · US0404132054",
-            "peso": 2.37493
+            "peso": 2.37493,
+            "simbolo": "ARI"
           },
           {
             "clase": "Acciones",
             "nombre": "Broadcom Inc",
             "descripcion": "Acciones de una empresa de chips y software.",
             "detalle": "ACC · US11135F1012",
-            "peso": 2.345433
+            "peso": 2.345433,
+            "simbolo": "AVGO"
           },
           {
             "clase": "Acciones",
             "nombre": "META PLATFORMS INC",
             "descripcion": "Acciones de una empresa de redes sociales.",
             "detalle": "ACC · US30303M1027",
-            "peso": 2.32774
+            "peso": 2.32774,
+            "simbolo": "FB"
           },
           {
             "clase": "Acciones",
             "nombre": "LPL FINANCIAL HOLDINGS INC",
             "descripcion": "Acciones de una empresa de servicios financieros.",
             "detalle": "ACC · US50212V1008",
-            "peso": 2.132859
+            "peso": 2.132859,
+            "simbolo": "LPLA"
           },
           {
             "clase": "Acciones",
             "nombre": "GOOGLE INC - CL A",
             "descripcion": "Acciones de una empresa de servicios de internet y publicidad.",
             "detalle": "ACC · US02079K3059",
-            "peso": 1.859032
+            "peso": 1.859032,
+            "simbolo": "GOOGL"
           }
         ]
       }
@@ -12366,28 +14106,32 @@ window.carterasCR = {
             "nombre": "DBEF",
             "descripcion": "Acciones internacionales con cobertura cambiaria al dólar.",
             "detalle": "XTrackers MSCI EAFE Hedged Equity · FON · US2330512003",
-            "peso": 18.158192
+            "peso": 18.158192,
+            "simbolo": "DBEF"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "ACWI",
             "descripcion": "Acciones de empresas de mercados desarrollados y emergentes.",
             "detalle": "ISHARES MSCI ACWI ETF · FON · US4642882579",
-            "peso": 17.98925
+            "peso": 17.98925,
+            "simbolo": "ACWI"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "SCOTIA GLOBAL EQUITY FUND",
             "descripcion": "Fondo de acciones de empresas de todo el mundo.",
             "detalle": "FON · KYG7T97H1295",
-            "peso": 17.812176
+            "peso": 17.812176,
+            "simbolo": "Scotiabank"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "BBIN",
             "descripcion": "Acciones de mercados desarrollados fuera de Norteamérica.",
             "detalle": "JPMorgan Beta Builders International Equity · FON · US46641Q3737",
-            "peso": 17.370382
+            "peso": 17.370382,
+            "simbolo": "BBIN"
           },
           {
             "clase": "Efectivo",
@@ -12401,77 +14145,88 @@ window.carterasCR = {
             "nombre": "TYLER TECHNOLOGIES INC",
             "descripcion": "Acciones de una empresa de software para el sector público.",
             "detalle": "ACC · US9022521051",
-            "peso": 2.881034
+            "peso": 2.881034,
+            "simbolo": "TYL"
           },
           {
             "clase": "Acciones",
             "nombre": "Synopsys Inc",
             "descripcion": "Acciones de una empresa de software de diseño de chips.",
             "detalle": "ACC · US8716071076",
-            "peso": 2.652603
+            "peso": 2.652603,
+            "simbolo": "SNPS"
           },
           {
             "clase": "Acciones",
             "nombre": "MONDELEZ INTERNATIONAL INC A",
             "descripcion": "Acciones de una empresa de alimentos.",
             "detalle": "ACC · US6092071058",
-            "peso": 2.604477
+            "peso": 2.604477,
+            "simbolo": "MDLZ"
           },
           {
             "clase": "Acciones",
             "nombre": "TEXAS INSTRUMENTS INCORPORATED",
             "descripcion": "Acciones de una empresa de semiconductores.",
             "detalle": "ACC · US8825081040",
-            "peso": 2.602396
+            "peso": 2.602396,
+            "simbolo": "TXN"
           },
           {
             "clase": "Acciones",
             "nombre": "AMPHENOL CORPORATION",
             "descripcion": "Acciones de una empresa de conectores electrónicos.",
             "detalle": "ACC · US0320951017",
-            "peso": 2.386371
+            "peso": 2.386371,
+            "simbolo": "APH"
           },
           {
             "clase": "Acciones",
             "nombre": "BROWN FORMAN CORP CLASS B",
             "descripcion": "Acciones de una empresa de bebidas.",
             "detalle": "ACC · US1156372096",
-            "peso": 2.229987
+            "peso": 2.229987,
+            "simbolo": "BF"
           },
           {
             "clase": "Acciones",
             "nombre": "ARISTA NETWORKS INC",
             "descripcion": "Acciones de una empresa de redes de datos.",
             "detalle": "ACC · US0404132054",
-            "peso": 2.222191
+            "peso": 2.222191,
+            "simbolo": "ARI"
           },
           {
             "clase": "Acciones",
             "nombre": "Broadcom Inc",
             "descripcion": "Acciones de una empresa de chips y software.",
             "detalle": "ACC · US11135F1012",
-            "peso": 2.204292
+            "peso": 2.204292,
+            "simbolo": "AVGO"
           },
           {
             "clase": "Acciones",
             "nombre": "META PLATFORMS INC",
             "descripcion": "Acciones de una empresa de redes sociales.",
             "detalle": "ACC · US30303M1027",
-            "peso": 2.194695
+            "peso": 2.194695,
+            "simbolo": "FB"
           },
           {
             "clase": "Acciones",
             "nombre": "LPL FINANCIAL HOLDINGS INC",
             "descripcion": "Acciones de una empresa de servicios financieros.",
             "detalle": "ACC · US50212V1008",
-            "peso": 2.003325
+            "peso": 2.003325,
+            "simbolo": "LPLA"
           },
           {
             "clase": "Acciones",
             "nombre": "GOOGLE INC - CL A",
             "descripcion": "Acciones de una empresa de servicios de internet y publicidad.",
             "detalle": "ACC · US02079K3059",
-            "peso": 1.660443
+            "peso": 1.660443,
+            "simbolo": "GOOGL"
           }
         ]
       }
@@ -12496,35 +14251,40 @@ window.carterasCR = {
             "nombre": "SCOTIABANK US DOLLAR BOND FUND",
             "descripcion": "Fondo de bonos denominados en dólares.",
             "detalle": "FON · KYG787301277",
-            "peso": 24.007247
+            "peso": 24.007247,
+            "simbolo": "Scotiabank"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "BSV",
             "descripcion": "Bonos de corto plazo.",
             "detalle": "Vanguard Short Term Bond ETF · FON · US9219378273",
-            "peso": 23.797731
+            "peso": 23.797731,
+            "simbolo": "BSV"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "FBND",
             "descripcion": "Fidelity: cartera diversificada de bonos.",
             "detalle": "Fidelity Total Bond ETF · FON · US3161883091",
-            "peso": 23.704215
+            "peso": 23.704215,
+            "simbolo": "FBND"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8 · Vence 21/05/2031",
-            "peso": 16.601244
+            "peso": 16.601244,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B07J6 · Vence 24/11/2027",
-            "peso": 8.093418
+            "peso": 8.093418,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -12556,49 +14316,56 @@ window.carterasCR = {
             "nombre": "TMEMZ",
             "descripcion": "Templeton: bonos de gobiernos y empresas de mercados emergentes.",
             "detalle": "atmem · LU0563143428",
-            "peso": 16.511074
+            "peso": 16.511074,
+            "simbolo": "TMEMZ"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 13.931466
+            "peso": 13.931466,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "FTHYW",
             "descripcion": "Bonos de alto rendimiento y mayor riesgo de impago.",
             "detalle": "FRANKLIN HIGH YIELD FD-W USD MDIS · ACCIONES  FRANKLIN HIGH YIELD FD-W USD M · LU1586275155",
-            "peso": 9.426575
+            "peso": 9.426575,
+            "simbolo": "FTHYW"
           },
           {
             "clase": "Deuda",
             "nombre": "HCA INC",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS HCA INC. 2033 · US404119CQ00 · Vence 01/06/2033",
-            "peso": 7.8083
+            "peso": 7.8083,
+            "simbolo": "HCA"
           },
           {
             "clase": "Deuda",
             "nombre": "Ford Motor Company",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "FORD MOTOR CREDIT COMPANY LLC · BONOS FORD MOTOR COMPANY 2032 · US345370DB39 · Vence 19/08/2032",
-            "peso": 7.78694
+            "peso": 7.78694,
+            "simbolo": "F"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED MEXICAN STATES · bmx37 · US91087BBC37 · Vence 13/05/2037",
-            "peso": 7.724843
+            "peso": 7.724843,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda",
             "nombre": "ECOPETROL SA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bec36 · US279158AV11 · Vence 19/01/2036",
-            "peso": 7.559444
+            "peso": 7.559444,
+            "simbolo": "ECOPE"
           },
           {
             "clase": "Efectivo",
@@ -12612,42 +14379,48 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus34 · US91282CLW90 · Vence 15/11/2034",
-            "peso": 4.382473
+            "peso": 4.382473,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOMINICAN REPUBLIC · bdo36 · USP3579ECU93 · Vence 01/06/2036",
-            "peso": 4.350907
+            "peso": 4.350907,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE COLOMBIA · BONOS REPUBLICA DE COLOMBIA 2035 · US195325EL56 · Vence 14/11/2035",
-            "peso": 4.258346
+            "peso": 4.258346,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE CHILE · brc37 · US168863EE43 · Vence 13/01/2037",
-            "peso": 3.968364
+            "peso": 3.968364,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2043 · USP3699PGF82 · Vence 30/04/2043",
-            "peso": 3.588495
+            "peso": 3.588495,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "JPMORGAN CHASE",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bjp40 · US46625HHV50 · Vence 15/10/2040",
-            "peso": 2.351571
+            "peso": 2.351571,
+            "simbolo": "JPM"
           }
         ]
       }
@@ -12681,77 +14454,88 @@ window.carterasCR = {
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E39J4 · Vence 29/01/2027",
-            "peso": 15.081552
+            "peso": 15.081552,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BANCO DE BCR221127 · CRBCR00B3735 · Vence 22/11/2027",
-            "peso": 11.621695
+            "peso": 11.621695,
+            "simbolo": "BCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7448 · Vence 20/10/2027",
-            "peso": 10.602145
+            "peso": 10.602145,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28I4",
-            "peso": 9.809036
+            "peso": 9.809036,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCR00E3646 · Vence 12/11/2027",
-            "peso": 9.053743
+            "peso": 9.053743,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E46T8 · Vence 28/05/2027",
-            "peso": 9.050948
+            "peso": 9.050948,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6",
-            "peso": 7.578553
+            "peso": 7.578553,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B35H1",
-            "peso": 3.432682
+            "peso": 3.432682,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B99G9 · Vence 28/06/2028",
-            "peso": 3.171787
+            "peso": 3.171787,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B9121 · Vence 19/07/2028",
-            "peso": 3.009674
+            "peso": 3.009674,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 2.139043
+            "peso": 2.139043,
+            "simbolo": "G"
           }
         ]
       }
@@ -12785,196 +14569,224 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B07J6 · Vence 24/11/2027",
-            "peso": 16.257306
+            "peso": 16.257306,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 7.612006
+            "peso": 7.612006,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 5.270424
+            "peso": 5.270424,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00BSJ00E51K0 · Vence 07/10/2027",
-            "peso": 4.606097
+            "peso": 4.606097,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCR00E3596 · Vence 27/08/2027",
-            "peso": 4.605751
+            "peso": 4.605751,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00SCOTIE3118 · Vence 24/08/2027",
-            "peso": 4.605725
+            "peso": 4.605725,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCR00E3539 · Vence 06/07/2027",
-            "peso": 4.605308
+            "peso": 4.605308,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E46Q4 · Vence 28/05/2027",
-            "peso": 4.604976
+            "peso": 4.604976,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00SCOTIE48C2 · Vence 30/06/2027",
-            "peso": 4.603893
+            "peso": 4.603893,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus55 · US912810UM89",
-            "peso": 4.48993
+            "peso": 4.48993,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus55 · US912810UK24",
-            "peso": 4.193636
+            "peso": 4.193636,
+            "simbolo": "USTES"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E50L7 · Vence 26/08/2027",
-            "peso": 2.302871
+            "peso": 2.302871,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCR00E38D9 · Vence 15/01/2027",
-            "peso": 2.301768
+            "peso": 2.301768,
+            "simbolo": "BCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 1.97689
+            "peso": 1.97689,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 1.565537
+            "peso": 1.565537,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0 · Vence 24/05/2028",
-            "peso": 1.474007
+            "peso": 1.474007,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · US TREASURY BOND VENC. 2028 · US91282CCV19",
-            "peso": 1.387149
+            "peso": 1.387149,
+            "simbolo": "USTES"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCR00E38N8 · Vence 21/01/2027",
-            "peso": 1.15097
+            "peso": 1.15097,
+            "simbolo": "BCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 1.036295
+            "peso": 1.036295,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · BONOS UNITED STATES OF AMERICA 2032 · US91282CDY49",
-            "peso": 0.783961
+            "peso": 0.783961,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 0.65876
+            "peso": 0.65876,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2043 · USP3699PGF82",
-            "peso": 0.497522
+            "peso": 0.497522,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · BONOS TREASURY VENC 2030 · US91282CAV37",
-            "peso": 0.474256
+            "peso": 0.474256,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · BONOS TREASURY VENC 2031 · US91282CCB54",
-            "peso": 0.466971
+            "peso": 0.466971,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.376458
+            "peso": 0.376458,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 0.295585
+            "peso": 0.295585,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus54 · US912810UC08",
-            "peso": 0.211811
+            "peso": 0.211811,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 0.070358
+            "peso": 0.070358,
+            "simbolo": "G"
           }
         ]
       }
@@ -13001,91 +14813,104 @@ window.carterasCR = {
             "nombre": "SPDR",
             "descripcion": "ETF de State Street que sigue las grandes empresas de EE. UU. del S&P 500.",
             "detalle": "SPDR TRUST SERIES · INDICE · US78462F1030",
-            "peso": 17.570495
+            "peso": 17.570495,
+            "simbolo": "SPDR"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "FRHYW",
             "descripcion": "Bonos de alto rendimiento y mayor riesgo de impago.",
             "detalle": "FRANKLIN HIGH YIELD FD-W ACC USD · ACCIONES FRANKLIN HIGH YIELD FD-W ACC US · LU2166124771",
-            "peso": 15.654059
+            "peso": 15.654059,
+            "simbolo": "FRHYW"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus34 · US91282CLW90 · Vence 15/11/2034",
-            "peso": 7.912951
+            "peso": 7.912951,
+            "simbolo": "USTES"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "LEGIO",
             "descripcion": "Brandywine: bonos de gobiernos y empresas para generar ingresos.",
             "detalle": "LEGG M.GL.FD-BRAN.GL.IN.OP-X USD ACC · ACCICIONES LEGG M.GL.FD-BRAN.GL.IN.OP-X · IE00BZ1CSP00",
-            "peso": 7.54376
+            "peso": 7.54376,
+            "simbolo": "LEGIO"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "QQQ",
             "descripcion": "Empresas grandes no financieras del índice Nasdaq-100.",
             "detalle": "INVESCO QQQ ETF · ACCIONES INVESCO QQQ ETF · US46090E1038",
-            "peso": 5.824165
+            "peso": 5.824165,
+            "simbolo": "QQQ"
           },
           {
             "clase": "Oro",
             "nombre": "GLD",
             "descripcion": "Vehículo respaldado por oro que sigue su precio.",
             "detalle": "SPDR GOLD TRUST · ACCIONES GOLD TRUST · US78463V1070",
-            "peso": 5.039833
+            "peso": 5.039833,
+            "simbolo": "GLD"
           },
           {
             "clase": "Deuda",
             "nombre": "Ford Motor Company",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "FORD MOTOR CREDIT COMPANY LLC · BONOS FORD MOTOR COMPANY 2032 · US345370DB39 · Vence 19/08/2032",
-            "peso": 4.920422
+            "peso": 4.920422,
+            "simbolo": "F"
           },
           {
             "clase": "Deuda",
             "nombre": "HCA INC",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS HCA INC. 2033 · US404119CQ00 · Vence 01/06/2033",
-            "peso": 4.896184
+            "peso": 4.896184,
+            "simbolo": "HCA"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "PWV",
             "descripcion": "Empresas grandes de EE. UU. que se consideran infravaloradas.",
             "detalle": "apwv · US46137V7385",
-            "peso": 4.682111
+            "peso": 4.682111,
+            "simbolo": "PWV"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IDEV",
             "descripcion": "Acciones de países desarrollados fuera de EE. UU.",
             "detalle": "aidev · US46435G3267",
-            "peso": 3.86633
+            "peso": 3.86633,
+            "simbolo": "IDEV"
           },
           {
             "clase": "Materias primas",
             "nombre": "HGER",
             "descripcion": "Fondo vinculado a los precios de distintas materias primas.",
             "detalle": "ahger · US41151J5056",
-            "peso": 3.591741
+            "peso": 3.591741,
+            "simbolo": "HGER"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "MSCIE",
             "descripcion": "Acciones de empresas de mercados emergentes.",
             "detalle": "ISHARES MSCI EMERGING MKTS INDEX · ACIONES MSCI EMERGING MKTS INDEX · US4642872349",
-            "peso": 3.430031
+            "peso": 3.430031,
+            "simbolo": "MSCIE"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "FEZ",
             "descripcion": "Acciones de 50 empresas grandes de la zona euro.",
             "detalle": "DJ EURO STOXX 50 · ACCIONES DJ EURO STOXX · US78463X2027",
-            "peso": 2.828519
+            "peso": 2.828519,
+            "simbolo": "FEZ"
           },
           {
             "clase": "Efectivo",
@@ -13099,42 +14924,48 @@ window.carterasCR = {
             "nombre": "FLQM",
             "descripcion": "Acciones de empresas medianas de EE. UU. seleccionadas por varios criterios.",
             "detalle": "aflqm · US35473P8840",
-            "peso": 2.134286
+            "peso": 2.134286,
+            "simbolo": "FLQM"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "MAGS",
             "descripcion": "Fondo concentrado en siete grandes empresas tecnológicas de EE. UU.",
             "detalle": "amags · US53656G4982",
-            "peso": 1.947424
+            "peso": 1.947424,
+            "simbolo": "MAGS"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "SYPLA",
             "descripcion": "Acciones de empresas grandes de América Latina.",
             "detalle": "SYP LATIN AMERICA 40 · ACCIONES SYP LATIN AMERICA 40 · US4642873909",
-            "peso": 1.841967
+            "peso": 1.841967,
+            "simbolo": "SYPLA"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VNQ",
             "descripcion": "Empresas que poseen o gestionan bienes raíces en EE. UU.",
             "detalle": "VANGUARD REIT ETF · ACCIONES VANGUARD REIT ETF · US9229085538",
-            "peso": 1.504385
+            "peso": 1.504385,
+            "simbolo": "VNQ"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · US TREASURY BOND VENC. 2028 · US91282CJN20 · Vence 30/11/2028",
-            "peso": 1.423828
+            "peso": 1.423828,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "ORACLE CORP",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bor40 · US68389XAM74 · Vence 15/07/2040",
-            "peso": 1.208254
+            "peso": 1.208254,
+            "simbolo": "ORCLE"
           }
         ]
       }
@@ -13423,7 +15254,8 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 3.646529
+            "peso": 3.646529,
+            "simbolo": "G"
           }
         ]
       },
@@ -13437,7 +15269,8 @@ window.carterasCR = {
             "nombre": "GRUPO IMPROSA",
             "descripcion": "Acciones de una empresa de servicios financieros.",
             "detalle": "ACCIONES COMUNES MACROTITULO · CRGIMP0A0013",
-            "peso": 100.0
+            "peso": 100.0,
+            "simbolo": "GIMP"
           }
         ]
       }
@@ -13689,14 +15522,16 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 13.387094
+            "peso": 13.387094,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 4.18053
+            "peso": 4.18053,
+            "simbolo": "G"
           }
         ]
       }
@@ -13804,7 +15639,8 @@ window.carterasCR = {
             "nombre": "F.I. NO DIVERSIFICADO INS LIQUIDEZ DOLARES",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "PARTICIPACIONES FONDOS ABIERTOS",
-            "peso": 72.442143
+            "peso": 72.442143,
+            "simbolo": "BACLAD$FI"
           },
           {
             "clase": "Efectivo",
@@ -13927,112 +15763,128 @@ window.carterasCR = {
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCR00E41L6 · Vence 25/02/2027",
-            "peso": 7.880412
+            "peso": 7.880412,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E42F6 · Vence 04/12/2026",
-            "peso": 7.87813
+            "peso": 7.87813,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C13A0 · Vence 04/05/2027",
-            "peso": 7.828841
+            "peso": 7.828841,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN COLONES (ARTÍCULO 10) · 00BPROME48T0 · Vence 09/07/2027",
-            "peso": 5.513622
+            "peso": 5.513622,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E38I8 · Vence 22/01/2027",
-            "peso": 4.727688
+            "peso": 4.727688,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTIE3217 · Vence 03/09/2027",
-            "peso": 3.942777
+            "peso": 3.942777,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E52B4 · Vence 17/08/2027",
-            "peso": 3.942653
+            "peso": 3.942653,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN COLONES (ARTÍCULO 10) · 00BPROME42C9 · Vence 04/12/2026",
-            "peso": 3.939065
+            "peso": 3.939065,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E36D3 · Vence 03/12/2026",
-            "peso": 3.93905
+            "peso": 3.93905,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9708 · Vence 10/02/2027",
-            "peso": 3.927681
+            "peso": 3.927681,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9831 · Vence 17/02/2027",
-            "peso": 3.926568
+            "peso": 3.926568,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7448 · Vence 20/10/2027",
-            "peso": 3.659986
+            "peso": 3.659986,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B72J0",
-            "peso": 3.115321
+            "peso": 3.115321,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1",
-            "peso": 1.69293
+            "peso": 1.69293,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897 · Vence 21/04/2027",
-            "peso": 1.586217
+            "peso": 1.586217,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B65H8",
-            "peso": 1.087196
+            "peso": 1.087196,
+            "simbolo": "G"
           }
         ]
       }
@@ -14066,140 +15918,160 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 10.757888
+            "peso": 10.757888,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43O6 · Vence 14/04/2027",
-            "peso": 6.056795
+            "peso": 6.056795,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 4.71228
+            "peso": 4.71228,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO IMPROSA, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BIMPR SERIE24B3D · CRBIMPRB1274 · Vence 19/04/2027",
-            "peso": 3.041358
+            "peso": 3.041358,
+            "simbolo": "BIMPR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E46E0 · Vence 27/05/2027",
-            "peso": 3.036793
+            "peso": 3.036793,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E50K9 · Vence 20/05/2027",
-            "peso": 3.031388
+            "peso": 3.031388,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00BPROME50L3 · Vence 20/08/2027",
-            "peso": 3.029734
+            "peso": 3.029734,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43Y5 · Vence 20/04/2027",
-            "peso": 3.02847
+            "peso": 3.02847,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43K4 · Vence 08/04/2027",
-            "peso": 3.028341
+            "peso": 3.028341,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43G2 · Vence 24/03/2027",
-            "peso": 3.028187
+            "peso": 3.028187,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 2.510874
+            "peso": 2.510874,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 1.518994
+            "peso": 1.518994,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00SCOTIE3134 · Vence 03/09/2027",
-            "peso": 1.514952
+            "peso": 1.514952,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 1.465359
+            "peso": 1.465359,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43P3 · Vence 14/04/2027",
-            "peso": 0.908531
+            "peso": 0.908531,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3",
-            "peso": 0.70885
+            "peso": 0.70885,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 0.675951
+            "peso": 0.675951,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 0.516535
+            "peso": 0.516535,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 0.516459
+            "peso": 0.516459,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.435816
+            "peso": 0.435816,
+            "simbolo": "G"
           }
         ]
       }
@@ -14233,294 +16105,336 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897 · Vence 21/04/2027",
-            "peso": 5.093772
+            "peso": 5.093772,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C01A5 · Vence 21/04/2027",
-            "peso": 4.232778
+            "peso": 4.232778,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E51L5 · Vence 20/10/2027",
-            "peso": 3.409377
+            "peso": 3.409377,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E42C3 · Vence 04/12/2026",
-            "peso": 3.40565
+            "peso": 3.40565,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9419 · Vence 02/12/2026",
-            "peso": 3.405515
+            "peso": 3.405515,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9088 · Vence 24/02/2027",
-            "peso": 3.393922
+            "peso": 3.393922,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C15A5 · Vence 18/05/2027",
-            "peso": 3.382417
+            "peso": 3.382417,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E46V4 · Vence 03/03/2027",
-            "peso": 2.555529
+            "peso": 2.555529,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B05J0 · Vence 25/08/2027",
-            "peso": 1.855316
+            "peso": 1.855316,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E42L4 · Vence 18/03/2027",
-            "peso": 1.707056
+            "peso": 1.707056,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E38L2 · Vence 22/01/2027",
-            "peso": 1.70562
+            "peso": 1.70562,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E51K7 · Vence 08/10/2027",
-            "peso": 1.704624
+            "peso": 1.704624,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E42M2 · Vence 18/03/2027",
-            "peso": 1.70344
+            "peso": 1.70344,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCR00E41L6 · Vence 25/02/2027",
-            "peso": 1.703318
+            "peso": 1.703318,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E45D4 · Vence 05/02/2027",
-            "peso": 1.703205
+            "peso": 1.703205,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E37M2 · Vence 08/01/2027",
-            "peso": 1.703033
+            "peso": 1.703033,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E36E1 · Vence 03/12/2026",
-            "peso": 1.702818
+            "peso": 1.702818,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9823 · Vence 16/03/2027",
-            "peso": 1.695532
+            "peso": 1.695532,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C13A0 · Vence 04/05/2027",
-            "peso": 1.692171
+            "peso": 1.692171,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9385 · Vence 19/05/2027",
-            "peso": 1.690983
+            "peso": 1.690983,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9724 · Vence 11/08/2027",
-            "peso": 1.684385
+            "peso": 1.684385,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9872 · Vence 01/09/2027",
-            "peso": 1.682105
+            "peso": 1.682105,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9898 · Vence 14/09/2027",
-            "peso": 1.681211
+            "peso": 1.681211,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 1.55262
+            "peso": 1.55262,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B73J8",
-            "peso": 1.547969
+            "peso": 1.547969,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B74J6",
-            "peso": 1.326984
+            "peso": 1.326984,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B70J4",
-            "peso": 1.204594
+            "peso": 1.204594,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B21J7",
-            "peso": 0.974956
+            "peso": 0.974956,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44S5 · Vence 29/04/2027",
-            "peso": 0.854344
+            "peso": 0.854344,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCR00E3265 · Vence 19/02/2027",
-            "peso": 0.853016
+            "peso": 0.853016,
+            "simbolo": "BCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9609 · Vence 13/01/2027",
-            "peso": 0.8501
+            "peso": 0.8501,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9617 · Vence 20/01/2027",
-            "peso": 0.849888
+            "peso": 0.849888,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9708 · Vence 10/02/2027",
-            "peso": 0.848952
+            "peso": 0.848952,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9831 · Vence 17/02/2027",
-            "peso": 0.848711
+            "peso": 0.848711,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B67J0",
-            "peso": 0.817824
+            "peso": 0.817824,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E45R4 · Vence 19/05/2027",
-            "peso": 0.683821
+            "peso": 0.683821,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E43I8 · Vence 30/03/2027",
-            "peso": 0.681406
+            "peso": 0.681406,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B57J1",
-            "peso": 0.476504
+            "peso": 0.476504,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B55J5",
-            "peso": 0.396469
+            "peso": 0.396469,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1",
-            "peso": 0.298794
+            "peso": 0.298794,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E38P3 · Vence 28/01/2027",
-            "peso": 0.17051
+            "peso": 0.17051,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B40J7",
-            "peso": 0.16875
+            "peso": 0.16875,
+            "simbolo": "G"
           }
         ]
       }
@@ -14553,112 +16467,128 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 21.364202
+            "peso": 21.364202,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 8.563743
+            "peso": 8.563743,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 5.384994
+            "peso": 5.384994,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43Y5 · Vence 20/04/2027",
-            "peso": 5.367724
+            "peso": 5.367724,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43P3 · Vence 14/04/2027",
-            "peso": 5.367612
+            "peso": 5.367612,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E50F9 · Vence 11/02/2027",
-            "peso": 5.36656
+            "peso": 5.36656,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E48T4 · Vence 14/01/2027",
-            "peso": 5.365996
+            "peso": 5.365996,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 3.596158
+            "peso": 3.596158,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 2.855093
+            "peso": 2.855093,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 2.710591
+            "peso": 2.710591,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E43L2 · Vence 09/04/2027",
-            "peso": 2.683768
+            "peso": 2.683768,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 2.176969
+            "peso": 2.176969,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5",
-            "peso": 1.452713
+            "peso": 1.452713,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2034 · USP3699PGM34",
-            "peso": 0.85776
+            "peso": 0.85776,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.686059
+            "peso": 0.686059,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B52I4",
-            "peso": 0.662154
+            "peso": 0.662154,
+            "simbolo": "G"
           }
         ]
       }
@@ -14684,14 +16614,16 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5905 · Vence 21/02/2029",
-            "peso": 13.958755
+            "peso": 13.958755,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9823 · Vence 16/03/2027",
-            "peso": 12.364762
+            "peso": 12.364762,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Efectivo",
@@ -14705,91 +16637,104 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B51J4 · Vence 22/03/2028",
-            "peso": 7.461388
+            "peso": 7.461388,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B79I7 · Vence 26/01/2028",
-            "peso": 7.164474
+            "peso": 7.164474,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5301 · Vence 20/09/2028",
-            "peso": 6.462684
+            "peso": 6.462684,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897 · Vence 21/04/2027",
-            "peso": 6.250682
+            "peso": 6.250682,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B9121 · Vence 19/07/2028",
-            "peso": 6.200876
+            "peso": 6.200876,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B05J0 · Vence 25/08/2027",
-            "peso": 4.966137
+            "peso": 4.966137,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B55J5 · Vence 18/04/2029",
-            "peso": 4.961961
+            "peso": 4.961961,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B96I1 · Vence 23/08/2028",
-            "peso": 4.501381
+            "peso": 4.501381,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B99G9 · Vence 28/06/2028",
-            "peso": 4.362292
+            "peso": 4.362292,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6 · Vence 26/09/2029",
-            "peso": 4.263735
+            "peso": 4.263735,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BAC SAN JOSE, S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BAC SAN JOSE SERIE EG · CRBSJ00B2499 · Vence 16/08/2027",
-            "peso": 2.583673
+            "peso": 2.583673,
+            "simbolo": "BSJ"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B03H9 · Vence 18/04/2029",
-            "peso": 1.730857
+            "peso": 1.730857,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "COMP.NACIONAL DE FUERZA Y LUZ S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS COMPAÑIA FUERZA Y LUZ SERIE B3 · CRCFLUZB0223 · Vence 25/01/2027",
-            "peso": 0.497107
+            "peso": 0.497107,
+            "simbolo": "CFLUZ"
           }
         ]
       }
@@ -14814,21 +16759,24 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 21.20836
+            "peso": 21.20836,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0 · Vence 24/05/2028",
-            "peso": 17.846286
+            "peso": 17.846286,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5 · Vence 21/11/2029",
-            "peso": 11.969839
+            "peso": 11.969839,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -14842,42 +16790,48 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 9.859461
+            "peso": 9.859461,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US TREASURY · Treasury bond 2026 · US91282CJP77 · Vence 15/12/2026",
-            "peso": 9.774838
+            "peso": 9.774838,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7 · Vence 26/05/2032",
-            "peso": 9.746002
+            "peso": 9.746002,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 4.115571
+            "peso": 4.115571,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8 · Vence 21/05/2031",
-            "peso": 3.557075
+            "peso": 3.557075,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 0.117828
+            "peso": 0.117828,
+            "simbolo": "G"
           }
         ]
       }
@@ -14902,77 +16856,88 @@ window.carterasCR = {
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Deuda Ext · US91086QAV05 · Vence 11/01/2040",
-            "peso": 9.57016
+            "peso": 9.57016,
+            "simbolo": "RMEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BRAZIL 01/07/41 · US105756BR01 · Vence 07/01/2041",
-            "peso": 6.557753
+            "peso": 6.557753,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Uruguay",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Uruguay · Deuda Ext · US760942AS16 · Vence 21/03/2036",
-            "peso": 5.883778
+            "peso": 5.883778,
+            "simbolo": "RURUG"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "glb54 · US105756CJ75 · Vence 13/05/2054",
-            "peso": 4.99344
+            "peso": 4.99344,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BONOS REP.DOMINICANA · bdo44 · USP3579EAY34 · Vence 30/04/2044",
-            "peso": 4.612892
+            "peso": 4.612892,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE CHILE · brc42 · US168863BP27 · Vence 30/10/2042",
-            "peso": 4.57261
+            "peso": 4.57261,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Colombia · Deuda Externa · US195325BK01 · Vence 18/09/2037",
-            "peso": 4.541212
+            "peso": 4.541212,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu30 · USP5015VAH98 · Vence 01/06/2030",
-            "peso": 4.510081
+            "peso": 4.510081,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde31 · USP3699PGK77 · Vence 19/02/2031",
-            "peso": 4.444883
+            "peso": 4.444883,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Paraguay",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "PARGUY · bpa55 · USP75744AT29 · Vence 04/03/2055",
-            "peso": 3.601091
+            "peso": 3.601091,
+            "simbolo": "PARGU"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu32 · USP5015VAK28 · Vence 24/04/2032",
-            "peso": 3.561727
+            "peso": 3.561727,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Efectivo",
@@ -14986,182 +16951,208 @@ window.carterasCR = {
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE CHILE · brc41 · US168863DS48 · Vence 07/05/2041",
-            "peso": 3.312567
+            "peso": 3.312567,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "MEX · Bonos Ordinarios · US91087BBR06 · Vence 09/02/2038",
-            "peso": 2.89501
+            "peso": 2.89501,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde45 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 2.592591
+            "peso": 2.592591,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · bdo33 · USP3579ECN50 · Vence 22/02/2033",
-            "peso": 2.262886
+            "peso": 2.262886,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu28 · USP5015VAE67 · Vence 13/02/2028",
-            "peso": 2.241279
+            "peso": 2.241279,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · bdo28 · USP3579ECB13 · Vence 19/07/2028",
-            "peso": 2.233483
+            "peso": 2.233483,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · Bonos Ordinarios · US912810UC08 · Vence 15/08/2054",
-            "peso": 1.957826
+            "peso": 1.957826,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Deuda Externa · US698299AT16 · Vence 28/04/2034",
-            "peso": 1.936074
+            "peso": 1.936074,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BONOS REP.DOMINICANA · bdo45 · USP3579EBE60 · Vence 27/01/2045",
-            "peso": 1.880065
+            "peso": 1.880065,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Bonos Ordinarios · US105756CQ19 · Vence 22/05/2036",
-            "peso": 1.673897
+            "peso": 1.673897,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Deuda Ext · US698299AD63 · Vence 30/09/2027",
-            "peso": 1.528535
+            "peso": 1.528535,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "MEX · Bonos Ordinarios · US91087BBA70 · Vence 07/05/2054",
-            "peso": 1.342478
+            "peso": 1.342478,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE CHILE · brc34 · US168863DV76 · Vence 31/01/2034",
-            "peso": 1.3243
+            "peso": 1.3243,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "bpn33 · PAL63444B5A9 · Vence 25/07/2033",
-            "peso": 1.321991
+            "peso": 1.321991,
+            "simbolo": "PANOT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · bd039 · USP3579EDE43 · Vence 28/03/2039",
-            "peso": 1.288074
+            "peso": 1.288074,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Colombia · rco29 · US195325DP79 · Vence 15/03/2029",
-            "peso": 1.144958
+            "peso": 1.144958,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu50 · USP5015VAJ54 · Vence 01/06/2050",
-            "peso": 1.12286
+            "peso": 1.12286,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE CHILE · brc42 · US168863DY16 · Vence 07/03/2042",
-            "peso": 1.119093
+            "peso": 1.119093,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Trinidad y Tobago",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RTRIT · btt30 · USP93960AH80 · Vence 26/06/2030",
-            "peso": 1.116379
+            "peso": 1.116379,
+            "simbolo": "RTRIT"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · bdo29 · USP3579ECP09 · Vence 22/02/2029",
-            "peso": 1.112314
+            "peso": 1.112314,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Colombia · rco30 · US195325DR36 · Vence 30/01/2030",
-            "peso": 1.02194
+            "peso": 1.02194,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Colombia · rco35 · US195325EL56 · Vence 14/11/2035",
-            "peso": 0.919064
+            "peso": 0.919064,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Colombia · rco53 · US195325EM30 · Vence 14/11/2053",
-            "peso": 0.701041
+            "peso": 0.701041,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "bbr37 · US105756BK57 · Vence 20/01/2037",
-            "peso": 0.684562
+            "peso": 0.684562,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BRAZI · Bonos Ordinarios · US105756CN87 · Vence 12/01/2056",
-            "peso": 0.618312
+            "peso": 0.618312,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Trinidad y Tobago",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "RTRIT · TRITOB27 · USP93960AD76 · Vence 17/05/2027",
-            "peso": 0.448762
+            "peso": 0.448762,
+            "simbolo": "RTRIT"
           }
         ]
       }
@@ -15205,14 +17196,16 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · TITULO UNIDADES DE DESARROLLO · CRG0000B18J3 · Vence 22/07/2043",
-            "peso": 71.883606
+            "peso": 71.883606,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · TITULO UNIDADES DE DESARROLLO · CRG0000B62I3 · Vence 25/01/2040",
-            "peso": 28.116394
+            "peso": 28.116394,
+            "simbolo": "G"
           }
         ]
       },
@@ -15226,168 +17219,192 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B89I6 · Vence 25/06/2036",
-            "peso": 12.182187
+            "peso": 12.182187,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B99I5 · Vence 25/08/2032",
-            "peso": 10.43236
+            "peso": 10.43236,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9 · Vence 20/06/2046",
-            "peso": 8.707546
+            "peso": 8.707546,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B21J7 · Vence 22/08/2035",
-            "peso": 6.41853
+            "peso": 6.41853,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B58I1 · Vence 20/02/2036",
-            "peso": 5.142864
+            "peso": 5.142864,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6 · Vence 26/09/2029",
-            "peso": 4.608374
+            "peso": 4.608374,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B39J9 · Vence 20/06/2035",
-            "peso": 4.141529
+            "peso": 4.141529,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B37J3 · Vence 27/10/2038",
-            "peso": 4.056459
+            "peso": 4.056459,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B35H1 · Vence 21/03/2035",
-            "peso": 3.968891
+            "peso": 3.968891,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B65J4 · Vence 23/07/2042",
-            "peso": 3.645382
+            "peso": 3.645382,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 3.559406
+            "peso": 3.559406,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28I4 · Vence 19/06/2030",
-            "peso": 3.229306
+            "peso": 3.229306,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B57I3 · Vence 27/02/2030",
-            "peso": 3.126007
+            "peso": 3.126007,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B46J4 · Vence 27/03/2041",
-            "peso": 3.125181
+            "peso": 3.125181,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B83I9 · Vence 25/06/2031",
-            "peso": 2.93357
+            "peso": 2.93357,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B79I7 · Vence 26/01/2028",
-            "peso": 2.79622
+            "peso": 2.79622,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BANCO DE BCR221127 · CRBCR00B3735 · Vence 22/11/2027",
-            "peso": 2.664968
+            "peso": 2.664968,
+            "simbolo": "BCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B99G9 · Vence 28/06/2028",
-            "peso": 2.632633
+            "peso": 2.632633,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B48J0 · Vence 25/03/2037",
-            "peso": 1.62385
+            "peso": 1.62385,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B58H3 · Vence 24/09/2031",
-            "peso": 1.026083
+            "peso": 1.026083,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B01J9 · Vence 20/06/2029",
-            "peso": 1.015836
+            "peso": 1.015836,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B03H9 · Vence 18/04/2029",
-            "peso": 0.937034
+            "peso": 0.937034,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO SOCIAL SERIE H3 ICE · CRICE00S0284 · Vence 26/03/2036",
-            "peso": 0.888779
+            "peso": 0.888779,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B43J1 · Vence 25/09/2030",
-            "peso": 0.881499
+            "peso": 0.881499,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -15401,77 +17418,88 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B31J6 · Vence 22/02/2034",
-            "peso": 0.73164
+            "peso": 0.73164,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B25J8 · Vence 22/06/2033",
-            "peso": 0.694219
+            "peso": 0.694219,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B96I1 · Vence 23/08/2028",
-            "peso": 0.666151
+            "peso": 0.666151,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B23H7 · Vence 20/04/2044",
-            "peso": 0.646338
+            "peso": 0.646338,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B67J0 · Vence 26/07/2034",
-            "peso": 0.528655
+            "peso": 0.528655,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B74J6 · Vence 22/04/2037",
-            "peso": 0.446757
+            "peso": 0.446757,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B13H8 · Vence 26/04/2034",
-            "peso": 0.376259
+            "peso": 0.376259,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B24H5 · Vence 20/04/2039",
-            "peso": 0.369374
+            "peso": 0.369374,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B73J8 · Vence 25/10/2034",
-            "peso": 0.363718
+            "peso": 0.363718,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1 · Vence 23/04/2036",
-            "peso": 0.349513
+            "peso": 0.349513,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B4577 · Vence 12/03/2031",
-            "peso": 0.269969
+            "peso": 0.269969,
+            "simbolo": "BCCR"
           }
         ]
       }
@@ -15492,91 +17520,104 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3 · Vence 21/11/2046",
-            "peso": 14.493671
+            "peso": 14.493671,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1 · Vence 22/11/2030",
-            "peso": 11.257496
+            "peso": 11.257496,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde45 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 9.466359
+            "peso": 9.466359,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 8.111134
+            "peso": 8.111134,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Instituto Costarricense Electricidad",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "ice43 · USP56226AQ94 · Vence 15/05/2043",
-            "peso": 7.540524
+            "peso": 7.540524,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3 · Vence 25/05/2033",
-            "peso": 6.59313
+            "peso": 6.59313,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 6.346005
+            "peso": 6.346005,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53I2 · Vence 24/07/2030",
-            "peso": 4.718382
+            "peso": 4.718382,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0 · Vence 24/05/2028",
-            "peso": 4.203669
+            "peso": 4.203669,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde54 · USP3699PGN17 · Vence 13/11/2054",
-            "peso": 3.554247
+            "peso": 3.554247,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "REFINADORA COSTARRICENSE DE PETROLEO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO RECOPE SERIE A2 · CRRECOPB0020 · Vence 03/04/2028",
-            "peso": 3.270084
+            "peso": 3.270084,
+            "simbolo": "RECOP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5 · Vence 21/11/2029",
-            "peso": 2.870483
+            "peso": 2.870483,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde44 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 2.86048
+            "peso": 2.86048,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -15590,84 +17631,96 @@ window.carterasCR = {
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 2.11191
+            "peso": 2.11191,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9 · Vence 24/05/2034",
-            "peso": 2.053464
+            "peso": 2.053464,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Instituto Costarricense Electricidad",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "COSICE 10/07/31 · USP56226AV89 · Vence 07/10/2031",
-            "peso": 1.937954
+            "peso": 1.937954,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B52I4 · Vence 23/07/2036",
-            "peso": 1.821445
+            "peso": 1.821445,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde31 · USP3699PGK77 · Vence 19/02/2031",
-            "peso": 0.69003
+            "peso": 0.69003,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 0.683443
+            "peso": 0.683443,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5 · Vence 19/11/2036",
-            "peso": 0.637315
+            "peso": 0.637315,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 0.604762
+            "peso": 0.604762,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7 · Vence 26/05/2032",
-            "peso": 0.511638
+            "peso": 0.511638,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS INST. COST. ELECTRICIDAD 2043 · USP56226AQ94 · Vence 15/05/2043",
-            "peso": 0.481042
+            "peso": 0.481042,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2034 · USP3699PGM34 · Vence 03/04/2034",
-            "peso": 0.443622
+            "peso": 0.443622,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2 · Vence 23/11/2033",
-            "peso": 0.163064
+            "peso": 0.163064,
+            "simbolo": "G"
           }
         ]
       }
@@ -15692,35 +17745,40 @@ window.carterasCR = {
             "nombre": "SPYX",
             "descripcion": "Acciones del S&P 500 con exclusiones por combustibles fósiles.",
             "detalle": "Acciones Ordinarias O Comunes · US78468R7961",
-            "peso": 8.580064
+            "peso": 8.580064,
+            "simbolo": "SPYX"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "CBSLP",
             "descripcion": "ClearBridge: empresas estadounidenses con prácticas sostenibles.",
             "detalle": "acbsp · IE00BDB7J701",
-            "peso": 6.186016
+            "peso": 6.186016,
+            "simbolo": "CBSLP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · bdo36 · USP3579ECU93 · Vence 01/06/2036",
-            "peso": 6.175881
+            "peso": 6.175881,
+            "simbolo": "DOM"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "ESGU",
             "descripcion": "Acciones de EE. UU. con criterios ambientales y sociales.",
             "detalle": "aesgu · US46435G4257",
-            "peso": 5.972612
+            "peso": 5.972612,
+            "simbolo": "ESGU"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "JPCT",
             "descripcion": "J.P. Morgan: acciones globales con foco en reducir emisiones de carbono.",
             "detalle": "ajpct · IE00BMDWYZ92",
-            "peso": 5.918008
+            "peso": 5.918008,
+            "simbolo": "JPCT"
           },
           {
             "clase": "Efectivo",
@@ -15734,182 +17792,208 @@ window.carterasCR = {
             "nombre": "LMRIP",
             "descripcion": "ClearBridge: empresas de infraestructura de distintos países.",
             "detalle": "almri · IE00BD4GV785",
-            "peso": 4.5547
+            "peso": 4.5547,
+            "simbolo": "LMRIP"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "BGRN",
             "descripcion": "Bonos que financian proyectos ambientales.",
             "detalle": "abgrn · US46435U4408",
-            "peso": 4.464362
+            "peso": 4.464362,
+            "simbolo": "BGRN"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "PIIGC",
             "descripcion": "PIMCO: bonos con grado de inversión y criterios de sostenibilidad.",
             "detalle": "apiig · IE00BFZ89957",
-            "peso": 4.171802
+            "peso": 4.171802,
+            "simbolo": "PIIGC"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "ESGE",
             "descripcion": "Acciones de mercados emergentes con criterios ambientales y sociales.",
             "detalle": "ESGE US EQUITY · US46434G8630",
-            "peso": 4.065165
+            "peso": 4.065165,
+            "simbolo": "ESGE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BRAZI · bbz32 · US105756CK49 · Vence 22/01/2032",
-            "peso": 3.734409
+            "peso": 3.734409,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda",
             "nombre": "NBM US Holdings (Marfrig)",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "MRFGZ · Bonos Ordinarios · USU63768AB83 · Vence 06/08/2029",
-            "peso": 3.60555
+            "peso": 3.60555,
+            "simbolo": "MRFGZ"
           },
           {
             "clase": "Deuda",
             "nombre": "BCIE",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CABEI · bcb28 · US15238RAK86 · Vence 24/01/2028",
-            "peso": 3.346465
+            "peso": 3.346465,
+            "simbolo": "CABEI"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "USC",
             "descripcion": "iShares: bonos de empresas en dólares con criterios ambientales y sociales.",
             "detalle": "Acciones Ordinarias O Comunes · US46435G1931",
-            "peso": 3.276964
+            "peso": 3.276964,
+            "simbolo": "USC"
           },
           {
             "clase": "Deuda",
             "nombre": "Mercado Libre",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "MELI · bml31 · US58733RAF91 · Vence 14/01/2031",
-            "peso": 2.653101
+            "peso": 2.653101,
+            "simbolo": "MELI"
           },
           {
             "clase": "Deuda",
             "nombre": "Ford Motor Credit",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "F · Bonos Ordinarios · US345397G560 · Vence 07/02/2035",
-            "peso": 2.551866
+            "peso": 2.551866,
+            "simbolo": "F"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu32 · USP5015VAK28 · Vence 24/04/2032",
-            "peso": 2.529207
+            "peso": 2.529207,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda",
             "nombre": "Comisión Federal de Electricidad de México",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CFELE · bcf35 · USP30179CR77 · Vence 24/01/2035",
-            "peso": 2.488879
+            "peso": 2.488879,
+            "simbolo": "CFELE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "MEX · bme33 · US91087BAT70 · Vence 19/05/2033",
-            "peso": 2.384051
+            "peso": 2.384051,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Chile",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE CHILE · brc36 · US168863DZ80 · Vence 05/01/2036",
-            "peso": 2.108883
+            "peso": 2.108883,
+            "simbolo": "RCHIL"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "JHGSA",
             "descripcion": "Janus Henderson: acciones globales con criterios de sostenibilidad.",
             "detalle": "Acciones Ordinarias O Comunes · LU1983259703",
-            "peso": 1.990862
+            "peso": 1.990862,
+            "simbolo": "JHGSA"
           },
           {
             "clase": "Deuda",
             "nombre": "Ford Motor Company",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "F · Bonos Ordinarios · US345370DB39 · Vence 19/08/2032",
-            "peso": 1.826954
+            "peso": 1.826954,
+            "simbolo": "F"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BRAZI · Bonos Ordinarios · US105756CP36 · Vence 04/02/2033",
-            "peso": 1.771291
+            "peso": 1.771291,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Guatemala",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE GUATEMALA · bgu37 · USP5015VAS53 · Vence 06/02/2037",
-            "peso": 1.494516
+            "peso": 1.494516,
+            "simbolo": "RGUAT"
           },
           {
             "clase": "Deuda",
             "nombre": "Banco do Brasil",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BDBR · Bonos Ordinarios · USP3772WAK82 · Vence 11/01/2029",
-            "peso": 1.444969
+            "peso": 1.444969,
+            "simbolo": "BDBR"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "TEGC",
             "descripcion": "Templeton: empresas vinculadas a la respuesta al cambio climático.",
             "detalle": "Acciones Ordinarias O Comunes · LU2845152003",
-            "peso": 1.380301
+            "peso": 1.380301,
+            "simbolo": "TEGC"
           },
           {
             "clase": "Deuda",
             "nombre": "Comisión Federal de Electricidad de México",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CFELE · Bonos Ordinarios · USP30179BR86 · Vence 15/02/2052",
-            "peso": 1.220804
+            "peso": 1.220804,
+            "simbolo": "CFELE"
           },
           {
             "clase": "Deuda",
             "nombre": "FMG Resources",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "FMGAU · bfm32 · USQ3919KAQ42 · Vence 15/04/2032",
-            "peso": 1.092407
+            "peso": 1.092407,
+            "simbolo": "FMGAU"
           },
           {
             "clase": "Deuda",
             "nombre": "Suzano",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "SUZAN · bsu31 · US86964WAJ18 · Vence 15/01/2031",
-            "peso": 1.038638
+            "peso": 1.038638,
+            "simbolo": "SUZAN"
           },
           {
             "clase": "Deuda",
             "nombre": "Klabin",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "KLAB · bkl49 · USA35155AB50 · Vence 03/04/2049",
-            "peso": 0.997983
+            "peso": 0.997983,
+            "simbolo": "KLAB"
           },
           {
             "clase": "Deuda",
             "nombre": "HEWLETT-PACKARD CO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bhp31 · US40434LAJ44 · Vence 17/06/2031",
-            "peso": 0.978012
+            "peso": 0.978012,
+            "simbolo": "HPQ"
           },
           {
             "clase": "Deuda",
             "nombre": "AES CORP",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "Bonos Ordinarios · US00130HCG83 · Vence 15/01/2031",
-            "peso": 0.976271
+            "peso": 0.976271,
+            "simbolo": "AES"
           }
         ]
       }
@@ -15942,21 +18026,24 @@ window.carterasCR = {
             "nombre": "JPUVA",
             "descripcion": "J.P. Morgan: acciones estadounidenses que se consideran infravaloradas.",
             "detalle": "ajpuv · LU0210536511",
-            "peso": 6.026937
+            "peso": 6.026937,
+            "simbolo": "JPUVA"
           },
           {
             "clase": "S&P 500",
             "nombre": "CSPX",
             "descripcion": "ETF de iShares que sigue el S&P 500 y reinvierte los dividendos.",
             "detalle": "CSTNL · Acciones Ordinarias O Comunes · IE00B5BMR087",
-            "peso": 5.964754
+            "peso": 5.964754,
+            "simbolo": "CSTNL"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "ABELV",
             "descripcion": "AllianceBernstein: acciones seleccionadas para reducir las fluctuaciones.",
             "detalle": "aabel · LU0861579265",
-            "peso": 5.945508
+            "peso": 5.945508,
+            "simbolo": "ABELV"
           },
           {
             "clase": "Efectivo",
@@ -15970,308 +18057,352 @@ window.carterasCR = {
             "nombre": "URTH",
             "descripcion": "Acciones de empresas de mercados desarrollados.",
             "detalle": "aurth · US4642863926",
-            "peso": 4.966219
+            "peso": 4.966219,
+            "simbolo": "URTH"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IDJTE",
             "descripcion": "iShares: empresas tecnológicas de EE. UU.",
             "detalle": "aidjt · US4642877215",
-            "peso": 4.961638
+            "peso": 4.961638,
+            "simbolo": "IDJTE"
           },
           {
             "clase": "S&P 500",
             "nombre": "VOO",
             "descripcion": "ETF de Vanguard que replica el S&P 500.",
             "detalle": "avoo · US9229083632",
-            "peso": 4.628764
+            "peso": 4.628764,
+            "simbolo": "VOO"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "BGFIA",
             "descripcion": "BlackRock: bonos de distintos países.",
             "detalle": "abgfi · LU0278466700",
-            "peso": 4.267052
+            "peso": 4.267052,
+            "simbolo": "BGFIA"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "XLV",
             "descripcion": "Empresas estadounidenses del sector salud.",
             "detalle": "axlv · US81369Y2090",
-            "peso": 3.439361
+            "peso": 3.439361,
+            "simbolo": "XLV"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "IVVVF",
             "descripcion": "iShares: bonos de empresas a corto plazo con mayor riesgo de impago.",
             "detalle": "Acciones Ordinarias O Comunes · IE00BCRY6003",
-            "peso": 3.413902
+            "peso": 3.413902,
+            "simbolo": "IVVVF"
           },
           {
             "clase": "Fondos mixtos",
             "nombre": "JANBA",
             "descripcion": "Janus Henderson: combina acciones y bonos.",
             "detalle": "ajan · IE0004445015",
-            "peso": 3.251722
+            "peso": 3.251722,
+            "simbolo": "JANBA"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "GAGLF",
             "descripcion": "Janus Henderson: selección de acciones de distintos países.",
             "detalle": "agagl · LU0200076999",
-            "peso": 3.213623
+            "peso": 3.213623,
+            "simbolo": "GAGLF"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "ISHFF",
             "descripcion": "iShares: bonos de empresas en dólares a corto plazo.",
             "detalle": "ISHFF iShares · ISHFF US EQUITY · IE00BCRY5Y77",
-            "peso": 2.913932
+            "peso": 2.913932,
+            "simbolo": "ISHFF"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "JPINC",
             "descripcion": "J.P. Morgan: bonos para generar ingresos periódicos.",
             "detalle": "ajpin · LU1128926489",
-            "peso": 2.616253
+            "peso": 2.616253,
+            "simbolo": "JPINC"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "ISRPF",
             "descripcion": "iShares: bonos de empresas en dólares con grado de inversión.",
             "detalle": "aisrp · IE0032895942",
-            "peso": 2.586373
+            "peso": 2.586373,
+            "simbolo": "ISRPF"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "EWSK",
             "descripcion": "iShares: empresas del S&P 500 con igual peso, no el índice tradicional.",
             "detalle": "Acciones Ordinarias O Comunes · IE000MLMNYS0",
-            "peso": 2.156745
+            "peso": 2.156745,
+            "simbolo": "EWSK"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Deuda Ext · US91086QAV05 · Vence 11/01/2040",
-            "peso": 2.109171
+            "peso": 2.109171,
+            "simbolo": "RMEX"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IWM",
             "descripcion": "Empresas pequeñas del índice Russell 2000.",
             "detalle": "Black Rock Fund Advisors · Russell 2000 ETF-IWM · US4642876555",
-            "peso": 1.954468
+            "peso": 1.954468,
+            "simbolo": "IWM"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "CBUX",
             "descripcion": "iShares: empresas de infraestructura de todo el mundo.",
             "detalle": "acbu · IE000CK5G8J7",
-            "peso": 1.863879
+            "peso": 1.863879,
+            "simbolo": "CBUX"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "JEPQ",
             "descripcion": "Acciones y opciones para generar ingresos vinculados al Nasdaq.",
             "detalle": "ajepq · US46654Q2030",
-            "peso": 1.861837
+            "peso": 1.861837,
+            "simbolo": "JEPQ"
           },
           {
             "clase": "Deuda",
             "nombre": "JEFFERIES GRP LLC / CAP",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bje36 · US472319AC60 · Vence 15/01/2036",
-            "peso": 1.852472
+            "peso": 1.852472,
+            "simbolo": "JEF"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VGK",
             "descripcion": "Acciones de empresas europeas.",
             "detalle": "avgk · US9220428745",
-            "peso": 1.84283
+            "peso": 1.84283,
+            "simbolo": "VGK"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "SUSA",
             "descripcion": "iShares: acciones de EE. UU. con criterios ambientales y sociales.",
             "detalle": "asusa · US4642888022",
-            "peso": 1.741278
+            "peso": 1.741278,
+            "simbolo": "SUSA"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "ESGE",
             "descripcion": "Acciones de mercados emergentes con criterios ambientales y sociales.",
             "detalle": "ESGE US EQUITY · US46434G8630",
-            "peso": 1.71159
+            "peso": 1.71159,
+            "simbolo": "ESGE"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IDGT",
             "descripcion": "iShares: infraestructura digital y bienes raíces de EE. UU.",
             "detalle": "Acciones Ordinarias O Comunes · US4642875318",
-            "peso": 1.676853
+            "peso": 1.676853,
+            "simbolo": "IDGT"
           },
           {
             "clase": "Deuda",
             "nombre": "Ford Motor Credit",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "F · Bonos Ordinarios · US345397G560 · Vence 07/02/2035",
-            "peso": 1.62724
+            "peso": 1.62724,
+            "simbolo": "F"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "ALAMI",
             "descripcion": "AllianceBernstein: deuda en dólares para generar ingresos.",
             "detalle": "aalam · LU0044957727",
-            "peso": 1.552218
+            "peso": 1.552218,
+            "simbolo": "ALAMI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 1.41726
+            "peso": 1.41726,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BONOS REP.DOMINICANA · Bonos Ordinarios · USP3579ECR64 · Vence 03/02/2031",
-            "peso": 1.129393
+            "peso": 1.129393,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Deuda",
             "nombre": "Ford Motor Company",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "F · Bonos Ordinarios · US345370DB39 · Vence 19/08/2032",
-            "peso": 1.114505
+            "peso": 1.114505,
+            "simbolo": "F"
           },
           {
             "clase": "Deuda",
             "nombre": "Coca-Cola Consolidated",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "COKE · bck29 · US191098AM46 · Vence 01/06/2029",
-            "peso": 1.106174
+            "peso": 1.106174,
+            "simbolo": "COKE"
           },
           {
             "clase": "Deuda",
             "nombre": "NBM US Holdings (Marfrig)",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "MRFGZ · Bonos Ordinarios · USU63768AB83 · Vence 06/08/2029",
-            "peso": 1.072932
+            "peso": 1.072932,
+            "simbolo": "MRFGZ"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOM · bdo33 · USP3579ECN50 · Vence 22/02/2033",
-            "peso": 1.065545
+            "peso": 1.065545,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "glb34 · US105756BB58 · Vence 20/01/2034",
-            "peso": 1.062985
+            "peso": 1.062985,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Valores preferentes",
             "nombre": "PGIPS",
             "descripcion": "Principal: títulos con prioridad de cobro frente a las acciones comunes.",
             "detalle": "Principal Global Investors Funds · Acciones · IE0032591004",
-            "peso": 1.010083
+            "peso": 1.010083,
+            "simbolo": "PGIPS"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "XME",
             "descripcion": "Empresas de minería y metales.",
             "detalle": "ACCIONES SPDR METALS AND MINING · US78464A7550",
-            "peso": 0.984776
+            "peso": 0.984776,
+            "simbolo": "XME"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "bbr37 · US105756BK57 · Vence 20/01/2037",
-            "peso": 0.874536
+            "peso": 0.874536,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda",
             "nombre": "Coca-Cola Consolidated",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "COCA-COLA BOTTLING CO · bck29 · US191098AM46 · Vence 01/06/2029",
-            "peso": 0.829631
+            "peso": 0.829631,
+            "simbolo": "COKE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BRAZI · bbz32 · US105756CK49 · Vence 22/01/2032",
-            "peso": 0.811232
+            "peso": 0.811232,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VV68 · Vence 04/02/2027",
-            "peso": 0.604788
+            "peso": 0.604788,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 0.561117
+            "peso": 0.561117,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus26 · US912797WF00 · Vence 15/12/2026",
-            "peso": 0.553112
+            "peso": 0.553112,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77 · Vence 19/02/2031",
-            "peso": 0.267507
+            "peso": 0.267507,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "FESTD",
             "descripcion": "Federated Hermes: inversiones de corto plazo en dólares.",
             "detalle": "afesd · KYG3402F1155",
-            "peso": 0.192822
+            "peso": 0.192822,
+            "simbolo": "FESTD"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 0.05952
+            "peso": 0.05952,
+            "simbolo": "G"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "MORAM",
             "descripcion": "Morgan Stanley: acciones de empresas estadounidenses.",
             "detalle": "amora · LU0225737302",
-            "peso": 9e-06
+            "peso": 9e-06,
+            "simbolo": "MORAM"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "MORUE",
             "descripcion": "Morgan Stanley: empresas estadounidenses con potencial de crecimiento.",
             "detalle": "amoru · LU0073232471",
-            "peso": 4e-06
+            "peso": 4e-06,
+            "simbolo": "MORUE"
           },
           {
             "clase": "Fondos de deuda",
             "nombre": "PTRBD",
             "descripcion": "PIMCO: cartera diversificada de bonos.",
             "detalle": "PIMCO Funds Global · Total Return Bond · IE00B11XZ988",
-            "peso": 2e-06
+            "peso": 2e-06,
+            "simbolo": "PTRBD"
           }
         ]
       }
@@ -16427,42 +18558,48 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde45 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 56.641389
+            "peso": 56.641389,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde44 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 10.681603
+            "peso": 10.681603,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9 · Vence 24/05/2034",
-            "peso": 9.041663
+            "peso": 9.041663,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Instituto Costarricense Electricidad",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "ice43 · USP56226AQ94 · Vence 15/05/2043",
-            "peso": 7.731584
+            "peso": 7.731584,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · Deuda Ext · USP3699PGF82 · Vence 30/04/2043",
-            "peso": 7.552724
+            "peso": 7.552724,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 4.191721
+            "peso": 4.191721,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -16476,7 +18613,8 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 0.747607
+            "peso": 0.747607,
+            "simbolo": "G"
           }
         ]
       }
@@ -16497,119 +18635,136 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde45 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 12.911468
+            "peso": 12.911468,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde44 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 11.312406
+            "peso": 11.312406,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3 · Vence 25/05/2033",
-            "peso": 9.000316
+            "peso": 9.000316,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1 · Vence 22/11/2030",
-            "peso": 8.944337
+            "peso": 8.944337,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3 · Vence 21/11/2046",
-            "peso": 6.983071
+            "peso": 6.983071,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde31 · USP3699PGK77 · Vence 19/02/2031",
-            "peso": 6.201394
+            "peso": 6.201394,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Instituto Costarricense Electricidad",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "ice43 · USP56226AQ94 · Vence 15/05/2043",
-            "peso": 5.792984
+            "peso": 5.792984,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde54 · USP3699PGN17 · Vence 13/11/2054",
-            "peso": 4.479009
+            "peso": 4.479009,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0 · Vence 24/05/2028",
-            "peso": 4.139044
+            "peso": 4.139044,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5 · Vence 21/11/2029",
-            "peso": 4.134973
+            "peso": 4.134973,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · Deuda Ext · USP3699PGF82 · Vence 30/04/2043",
-            "peso": 2.810526
+            "peso": 2.810526,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 2.69544
+            "peso": 2.69544,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2 · Vence 23/11/2033",
-            "peso": 2.541087
+            "peso": 2.541087,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 2.51576
+            "peso": 2.51576,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 2.215462
+            "peso": 2.215462,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda",
             "nombre": "REFINADORA COSTARRICENSE DE PETROLEO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO RECOPE SERIE A2 · CRRECOPB0020 · Vence 03/04/2028",
-            "peso": 2.057547
+            "peso": 2.057547,
+            "simbolo": "RECOP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9 · Vence 24/05/2034",
-            "peso": 1.692676
+            "peso": 1.692676,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -16623,70 +18778,80 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B52I4 · Vence 23/07/2036",
-            "peso": 1.448403
+            "peso": 1.448403,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 1.243893
+            "peso": 1.243893,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "Gobierno Costa Rica · bde34 · USP3699PGM34 · Vence 03/04/2034",
-            "peso": 1.028649
+            "peso": 1.028649,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53I2 · Vence 24/07/2030",
-            "peso": 1.024635
+            "peso": 1.024635,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS INST. COST. ELECTRICIDAD 2043 · USP56226AQ94 · Vence 15/05/2043",
-            "peso": 1.01334
+            "peso": 1.01334,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7 · Vence 26/05/2032",
-            "peso": 0.699959
+            "peso": 0.699959,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Instituto Costarricense Electricidad",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "COSICE 10/07/31 · USP56226AV89 · Vence 07/10/2031",
-            "peso": 0.524428
+            "peso": 0.524428,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5 · Vence 19/11/2036",
-            "peso": 0.401057
+            "peso": 0.401057,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2034 · USP3699PGM34 · Vence 03/04/2034",
-            "peso": 0.264474
+            "peso": 0.264474,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4 · Vence 23/05/2029",
-            "peso": 0.245546
+            "peso": 0.245546,
+            "simbolo": "G"
           }
         ]
       }
@@ -16718,364 +18883,416 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 12.25927
+            "peso": 12.25927,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 3.466881
+            "peso": 3.466881,
+            "simbolo": "ICE"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 3.353606
+            "peso": 3.353606,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · bus27 · US91282CKA89 · Vence 15/02/2027",
-            "peso": 3.116614
+            "peso": 3.116614,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · bus27 · US91282CJT99 · Vence 15/01/2027",
-            "peso": 3.115639
+            "peso": 3.115639,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 1.986211
+            "peso": 1.986211,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VR56 · Vence 05/08/2027",
-            "peso": 1.931783
+            "peso": 1.931783,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3",
-            "peso": 1.497784
+            "peso": 1.497784,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797UD79 · Vence 18/03/2027",
-            "peso": 1.192618
+            "peso": 1.192618,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797UE52 · Vence 15/04/2027",
-            "peso": 1.188794
+            "peso": 1.188794,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VQ73 · Vence 08/07/2027",
-            "peso": 1.177423
+            "peso": 1.177423,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus26 · US912797WF00 · Vence 15/12/2026",
-            "peso": 1.01078
+            "peso": 1.01078,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VS30 · Vence 07/01/2027",
-            "peso": 1.008287
+            "peso": 1.008287,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VT13 · Vence 14/01/2027",
-            "peso": 1.007563
+            "peso": 1.007563,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VV68 · Vence 04/02/2027",
-            "peso": 1.005201
+            "peso": 1.005201,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797TV96 · Vence 18/02/2027",
-            "peso": 1.003616
+            "peso": 1.003616,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797UX34 · Vence 13/05/2027",
-            "peso": 0.993854
+            "peso": 0.993854,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 0.978305
+            "peso": 0.978305,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 0.95903
+            "peso": 0.95903,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B07J6 · Vence 24/11/2027",
-            "peso": 0.958183
+            "peso": 0.958183,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VU85 · Vence 28/01/2027",
-            "peso": 0.812384
+            "peso": 0.812384,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus27 · US912797VF19 · Vence 10/06/2027",
-            "peso": 0.80048
+            "peso": 0.80048,
+            "simbolo": "USTES"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E36F8 · Vence 04/12/2026",
-            "peso": 0.778682
+            "peso": 0.778682,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 0.645294
+            "peso": 0.645294,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus26 · US912797VA22 · Vence 03/12/2026",
-            "peso": 0.622807
+            "peso": 0.622807,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 0.581304
+            "peso": 0.581304,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2034 · USP3699PGM34",
-            "peso": 0.574742
+            "peso": 0.574742,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B58J9",
-            "peso": 0.535906
+            "peso": 0.535906,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "US GOVT · pus26 · US912797VH74 · Vence 17/12/2026",
-            "peso": 0.427524
+            "peso": 0.427524,
+            "simbolo": "USTES"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E44C9 · Vence 23/04/2027",
-            "peso": 0.389513
+            "peso": 0.389513,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E42E9 · Vence 05/03/2027",
-            "peso": 0.389454
+            "peso": 0.389454,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E42A7 · Vence 26/02/2027",
-            "peso": 0.389443
+            "peso": 0.389443,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E41F8 · Vence 18/02/2027",
-            "peso": 0.389433
+            "peso": 0.389433,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E40V7 · Vence 09/02/2027",
-            "peso": 0.389422
+            "peso": 0.389422,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E40E3 · Vence 03/02/2027",
-            "peso": 0.389414
+            "peso": 0.389414,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCR00E38Q1 · Vence 21/01/2027",
-            "peso": 0.3894
+            "peso": 0.3894,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E37F6 · Vence 06/01/2027",
-            "peso": 0.389381
+            "peso": 0.389381,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E36Z6 · Vence 24/12/2026",
-            "peso": 0.389366
+            "peso": 0.389366,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E36W3 · Vence 23/12/2026",
-            "peso": 0.389365
+            "peso": 0.389365,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E36U7 · Vence 11/12/2026",
-            "peso": 0.38935
+            "peso": 0.38935,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E42D1 · Vence 04/12/2026",
-            "peso": 0.389341
+            "peso": 0.389341,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B57J1",
-            "peso": 0.350197
+            "peso": 0.350197,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 0.345423
+            "peso": 0.345423,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 0.312913
+            "peso": 0.312913,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6",
-            "peso": 0.195101
+            "peso": 0.195101,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP24-02 · CRBPDC0B8190 · Vence 25/02/2028",
-            "peso": 0.157071
+            "peso": 0.157071,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 0.141246
+            "peso": 0.141246,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B61J3",
-            "peso": 0.06085
+            "peso": 0.06085,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5",
-            "peso": 0.056664
+            "peso": 0.056664,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B52I4",
-            "peso": 0.050054
+            "peso": 0.050054,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 0.039354
+            "peso": 0.039354,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.032974
+            "peso": 0.032974,
+            "simbolo": "G"
           }
         ]
       }
@@ -17109,168 +19326,192 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897 · Vence 21/04/2027",
-            "peso": 10.742601
+            "peso": 10.742601,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 5.535021
+            "peso": 5.535021,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B05J0 · Vence 25/08/2027",
-            "peso": 4.257527
+            "peso": 4.257527,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP23-9 · CRBPDC0B8133 · Vence 06/09/2027",
-            "peso": 2.532244
+            "peso": 2.532244,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7448 · Vence 20/10/2027",
-            "peso": 2.093908
+            "peso": 2.093908,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP013 · CRBPDC0B7887 · Vence 25/01/2027",
-            "peso": 1.259495
+            "peso": 1.259495,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP014 · CRBPDC0B7895 · Vence 11/02/2027",
-            "peso": 1.25846
+            "peso": 1.25846,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44G0 · Vence 23/04/2027",
-            "peso": 1.256081
+            "peso": 1.256081,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E40G8 · Vence 04/02/2027",
-            "peso": 1.255767
+            "peso": 1.255767,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E44F2 · Vence 22/01/2027",
-            "peso": 1.255718
+            "peso": 1.255718,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E37H2 · Vence 08/01/2027",
-            "peso": 1.255663
+            "peso": 1.255663,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9476 · Vence 09/12/2026",
-            "peso": 1.255149
+            "peso": 1.255149,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E42X9 · Vence 23/12/2026",
-            "peso": 1.004482
+            "peso": 1.004482,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C8866 · Vence 03/02/2027",
-            "peso": 1.001889
+            "peso": 1.001889,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C8684 · Vence 06/01/2027",
-            "peso": 0.752353
+            "peso": 0.752353,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9187 · Vence 02/04/2027",
-            "peso": 0.749574
+            "peso": 0.749574,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6",
-            "peso": 0.661936
+            "peso": 0.661936,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BANCO DE BCR221127 · CRBCR00B3735 · Vence 22/11/2027",
-            "peso": 0.528797
+            "peso": 0.528797,
+            "simbolo": "BCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9",
-            "peso": 0.486295
+            "peso": 0.486295,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B65H8 · Vence 23/06/2027",
-            "peso": 0.462399
+            "peso": 0.462399,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4",
-            "peso": 0.41829
+            "peso": 0.41829,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 0.349607
+            "peso": 0.349607,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1",
-            "peso": 0.252272
+            "peso": 0.252272,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B34J0",
-            "peso": 0.092808
+            "peso": 0.092808,
+            "simbolo": "G"
           }
         ]
       }
@@ -17304,7 +19545,8 @@ window.carterasCR = {
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BPDC0CNG45 · Vence 07/12/2026",
-            "peso": 21.484597
+            "peso": 21.484597,
+            "simbolo": "BPDC"
           }
         ]
       }
@@ -17335,7 +19577,8 @@ window.carterasCR = {
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BPDC0CNG52 · Vence 21/12/2026",
-            "peso": 31.576441
+            "peso": 31.576441,
+            "simbolo": "BPDC"
           }
         ]
       }
@@ -17359,14 +19602,16 @@ window.carterasCR = {
             "nombre": "BANCO CENTROMERICANO DE INT. ECONOMICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BONOBCIEXII · CRBCIE0S0365 · Vence 22/07/2035",
-            "peso": 37.590135
+            "peso": 37.590135,
+            "simbolo": "BCIE"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DAVIVIENDA COSTA RICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS SERIE J10 · CRBDAVIB0658 · Vence 24/01/2028",
-            "peso": 37.279499
+            "peso": 37.279499,
+            "simbolo": "BDAVI"
           },
           {
             "clase": "Efectivo",
@@ -17397,7 +19642,8 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO · TITULO DE PROPIEDAD EN DOLARES",
-            "peso": 58.531634
+            "peso": 58.531634,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -17632,70 +19878,80 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO · TITULO DE PROPIEDAD MACROTITULO",
-            "peso": 14.46195
+            "peso": 14.46195,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49G9 · Vence 22/04/2027",
-            "peso": 11.192681
+            "peso": 11.192681,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTIE3936 · Vence 21/12/2026",
-            "peso": 11.190483
+            "peso": 11.190483,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E50R4 · Vence 01/06/2027",
-            "peso": 8.394083
+            "peso": 8.394083,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DAVIVIENDA COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BDAVIE3514 · Vence 26/04/2027",
-            "peso": 8.393796
+            "peso": 8.393796,
+            "simbolo": "BDAVI"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTIE51A0 · Vence 07/12/2026",
-            "peso": 8.392716
+            "peso": 8.392716,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DAVIVIENDA COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BDAVIE3696 · Vence 18/05/2027",
-            "peso": 5.595983
+            "peso": 5.595983,
+            "simbolo": "BDAVI"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49O3 · Vence 04/02/2027",
-            "peso": 5.595664
+            "peso": 5.595664,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C01A5 · Vence 21/04/2027",
-            "peso": 5.562006
+            "peso": 5.562006,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B65H8 · Vence 23/06/2027",
-            "peso": 1.146079
+            "peso": 1.146079,
+            "simbolo": "G"
           }
         ]
       }
@@ -17721,7 +19977,8 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO · TITULO DE PROPIEDAD EN DOLARES",
-            "peso": 42.548211
+            "peso": 42.548211,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -17735,7 +19992,8 @@ window.carterasCR = {
             "nombre": "JPMORGAN CHASE",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DE JPMORGAN CHASE · US46625HJZ47 · Vence 15/12/2026",
-            "peso": 17.785
+            "peso": 17.785,
+            "simbolo": "JPM"
           }
         ]
       }
@@ -17767,154 +20025,176 @@ window.carterasCR = {
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C08A0 · Vence 03/02/2027",
-            "peso": 12.226998
+            "peso": 12.226998,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897 · Vence 21/04/2027",
-            "peso": 9.592838
+            "peso": 9.592838,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO · TITULO DE PROPIEDAD MACROTITULO",
-            "peso": 8.756073
+            "peso": 8.756073,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C14A8 · Vence 11/05/2027",
-            "peso": 5.406345
+            "peso": 5.406345,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48Z1 · Vence 14/04/2027",
-            "peso": 3.403916
+            "peso": 3.403916,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BCR00E3562 · Vence 07/07/2027",
-            "peso": 3.403434
+            "peso": 3.403434,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48V0 · Vence 14/01/2027",
-            "peso": 3.40331
+            "peso": 3.40331,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49M7 · Vence 03/02/2027",
-            "peso": 3.40238
+            "peso": 3.40238,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49U0 · Vence 05/02/2027",
-            "peso": 2.721912
+            "peso": 2.721912,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48C0 · Vence 01/07/2027",
-            "peso": 2.041902
+            "peso": 2.041902,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E51A8 · Vence 16/06/2027",
-            "peso": 2.041853
+            "peso": 2.041853,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48X6 · Vence 09/04/2027",
-            "peso": 2.041637
+            "peso": 2.041637,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E38G2 · Vence 20/01/2027",
-            "peso": 1.362872
+            "peso": 1.362872,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49B0 · Vence 13/04/2027",
-            "peso": 1.361563
+            "peso": 1.361563,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48K3 · Vence 08/07/2027",
-            "peso": 1.361283
+            "peso": 1.361283,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E38W9 · Vence 26/01/2027",
-            "peso": 1.022251
+            "peso": 1.022251,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E48N7 · Vence 13/01/2027",
-            "peso": 1.000567
+            "peso": 1.000567,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49E4 · Vence 13/04/2027",
-            "peso": 0.680782
+            "peso": 0.680782,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00BNCR0E49D6 · Vence 13/01/2027",
-            "peso": 0.680658
+            "peso": 0.680658,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B05J0 · Vence 25/08/2027",
-            "peso": 0.66351
+            "peso": 0.66351,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 0.496389
+            "peso": 0.496389,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0C9088 · Vence 24/02/2027",
-            "peso": 0.339444
+            "peso": 0.339444,
+            "simbolo": "BCCR"
           }
         ]
       }
@@ -17940,7 +20220,8 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO · TITULO DE PROPIEDAD EN DOLARES",
-            "peso": 33.473571
+            "peso": 33.473571,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -17954,77 +20235,88 @@ window.carterasCR = {
             "nombre": "JPLIQ",
             "descripcion": "Instrumentos líquidos del Tesoro de EE. UU.",
             "detalle": "JPMorgan USD Treasury CNAV Fund · USD Treasury CNAV Fund · LU0176038411",
-            "peso": 10.613687
+            "peso": 10.613687,
+            "simbolo": "JPLIQ"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCR00E44K2 · Vence 23/04/2027",
-            "peso": 8.847118
+            "peso": 8.847118,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BCR00E3422 · Vence 15/04/2027",
-            "peso": 8.846985
+            "peso": 8.846985,
+            "simbolo": "BCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E49Q8 · Vence 05/08/2027",
-            "peso": 3.539257
+            "peso": 3.539257,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E47M1 · Vence 18/06/2027",
-            "peso": 3.538995
+            "peso": 3.538995,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Depósitos",
             "nombre": "BANCO NACIONAL DE COSTA RICA",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00BNCR0E46D2 · Vence 26/05/2027",
-            "peso": 3.538844
+            "peso": 3.538844,
+            "simbolo": "BNCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "U.S. Tesoro de los E.U.A. · Letra del Tesoro EE.UU. · US912797WG82 · Vence 22/12/2026",
-            "peso": 3.529906
+            "peso": 3.529906,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "U.S. Tesoro de los E.U.A. · Letra del Tesoro EE.UU · US912797WR48 · Vence 26/01/2027",
-            "peso": 2.636958
+            "peso": 2.636958,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "U.S. Tesoro de los E.U.A. · Letra del Tesoro EE.UU · US912797VU85 · Vence 28/01/2027",
-            "peso": 2.636273
+            "peso": 2.636273,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "U.S. Tesoro de los E.U.A. · Letra del Tesoro EE.UU. · US912797TC16 · Vence 24/12/2026",
-            "peso": 1.764544
+            "peso": 1.764544,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "U.S. Tesoro de los E.U.A. · Letra del Tesoro EE.UU · US912797TM97 · Vence 21/01/2027",
-            "peso": 1.758996
+            "peso": 1.758996,
+            "simbolo": "USTES"
           }
         ]
       }
@@ -18177,28 +20469,32 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 27.454506
+            "peso": 27.454506,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 13.693568
+            "peso": 13.693568,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2054 · USP3699PGN17 · Vence 13/11/2054",
-            "peso": 12.594477
+            "peso": 12.594477,
+            "simbolo": "G"
           },
           {
             "clase": "Mercado de dinero",
             "nombre": "PRIVAL FONDO DE INVERSIÓN PUBLICO DOLARES",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "",
-            "peso": 3.101303
+            "peso": 3.101303,
+            "simbolo": "FI-000000326"
           }
         ]
       }
@@ -18226,147 +20522,168 @@ window.carterasCR = {
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE BRASIL · glb54 · US105756CJ75 · Vence 13/05/2054",
-            "peso": 9.578442
+            "peso": 9.578442,
+            "simbolo": "RBRA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 7.824524
+            "peso": 7.824524,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED MEXICAN STATES · bmx54 · US91087BBA70 · Vence 07/05/2054",
-            "peso": 7.761611
+            "peso": 7.761611,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 6.552875
+            "peso": 6.552875,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE COLOMBIA · rco54 · US195325EQ44 · Vence 07/11/2054",
-            "peso": 6.174234
+            "peso": 6.174234,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · bde54 · USP3699PGN17 · Vence 13/11/2054",
-            "peso": 4.729394
+            "peso": 4.729394,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE PANAMA · brp54 · US698299BV52 · Vence 28/03/2054",
-            "peso": 4.262868
+            "peso": 4.262868,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "FED REPUBLIC OF BRAZIL · bbz56 · US105756CN87 · Vence 12/01/2056",
-            "peso": 4.221619
+            "peso": 4.221619,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED MEXICAN STATES · bmx56 · US91087BBS88 · Vence 09/02/2056",
-            "peso": 3.546646
+            "peso": 3.546646,
+            "simbolo": "MEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Ecuador",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE ECUADOR · bec39 · XS3283442112 · Vence 29/01/2039",
-            "peso": 2.623478
+            "peso": 2.623478,
+            "simbolo": "RECUA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Bahamas",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "THE COMMONWEALTH OF BAHAMA · bba32 · USP06518AH06 · Vence 15/10/2032",
-            "peso": 2.585503
+            "peso": 2.585503,
+            "simbolo": "BAH"
           },
           {
             "clase": "Deuda",
             "nombre": "Petrobras",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "PETBR · bpt51 · US71647NBJ72 · Vence 10/06/2051",
-            "peso": 2.268459
+            "peso": 2.268459,
+            "simbolo": "PETBR"
           },
           {
             "clase": "Deuda",
             "nombre": "ECOPETROL SA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bec45 · US279158AJ82 · Vence 28/05/2045",
-            "peso": 1.985721
+            "peso": 1.985721,
+            "simbolo": "ECOPE"
           },
           {
             "clase": "Deuda",
             "nombre": "PETROLEOS MEXICANOS PEMEX",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bpm47 · US71654QCC42 · Vence 21/09/2047",
-            "peso": 1.881616
+            "peso": 1.881616,
+            "simbolo": "PEMEX"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus56 · US912810UU06 · Vence 15/05/2056",
-            "peso": 1.877685
+            "peso": 1.877685,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Sudáfrica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "SOAF · bsf55 · XS3250317867 · Vence 11/12/2055",
-            "peso": 1.808194
+            "peso": 1.808194,
+            "simbolo": "SOAF"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPROM SERIE N 6 · CRBPROMB2613 · Vence 02/07/2035",
-            "peso": 1.744597
+            "peso": 1.744597,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Deuda",
             "nombre": "PETROLEOS MEXICANOS",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS PETROLEOS MEXICANOS (PERPETUAL) · US71654QDD16 · Vence 23/01/2050",
-            "peso": 1.646662
+            "peso": 1.646662,
+            "simbolo": "PMEX"
           },
           {
             "clase": "Deuda",
             "nombre": "ECOPETROL SA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bec33 · US279158AS81 · Vence 13/01/2033",
-            "peso": 1.527415
+            "peso": 1.527415,
+            "simbolo": "ECOPE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOMINICAN REPUBLIC · bdo32 · USP3579ECH82 · Vence 23/09/2032",
-            "peso": 1.349907
+            "peso": 1.349907,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17 · Vence 13/11/2054",
-            "peso": 1.289371
+            "peso": 1.289371,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -18380,189 +20697,216 @@ window.carterasCR = {
             "nombre": "ECOPETROL SA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bec36 · US279158AV11 · Vence 19/01/2036",
-            "peso": 0.87467
+            "peso": 0.87467,
+            "simbolo": "ECOPE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3 · Vence 25/05/2033",
-            "peso": 0.838144
+            "peso": 0.838144,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "DOMINICAN REPUBLIC · bdo60 · USP3579ECG00 · Vence 30/01/2060",
-            "peso": 0.803592
+            "peso": 0.803592,
+            "simbolo": "DOM"
           },
           {
             "clase": "Deuda",
             "nombre": "Braskem Netherlands Finance",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BRASM · bbr33 · USN15516AG70 · Vence 13/02/2033",
-            "peso": 0.764536
+            "peso": 0.764536,
+            "simbolo": "BRASM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 0.739327
+            "peso": 0.739327,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE COLOMBIA · BONOS REPUBLICA DE COLOMBIA 2045 · US195325CU73 · Vence 15/06/2045",
-            "peso": 0.702334
+            "peso": 0.702334,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE PANAMA · BONOS PANAMA, REPUBLIC OF 2054 · US698299BV52 · Vence 28/03/2054",
-            "peso": 0.556497
+            "peso": 0.556497,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO PROMERICA S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO SERIE N 13 BPROM · CRBPROMB2753 · Vence 28/01/2036",
-            "peso": 0.488635
+            "peso": 0.488635,
+            "simbolo": "BPROM"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DOMINICANA · brd55 · USP3579ECX33 · Vence 24/02/2055",
-            "peso": 0.4789
+            "peso": 0.4789,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Deuda",
             "nombre": "LIBERTY COSTA RICA SR SECD FIN",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "blb31 · USG53901AA58 · Vence 15/01/2031",
-            "peso": 0.453885
+            "peso": 0.453885,
+            "simbolo": "LBTCO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5 · Vence 19/11/2036",
-            "peso": 0.448318
+            "peso": 0.448318,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Colombia",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE COLOMBIA · BONOS REPUBLICA DE COLOMBIA 2041 · US195325BM66 · Vence 18/01/2041",
-            "peso": 0.421879
+            "peso": 0.421879,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Deuda",
             "nombre": "Empresa de Transmisión Eléctrica",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "EMTES · bem49 · USP37146AA81 · Vence 02/05/2049",
-            "peso": 0.374881
+            "peso": 0.374881,
+            "simbolo": "EMTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus54 · US912810UC08",
-            "peso": 0.352905
+            "peso": 0.352905,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "AUTOPISTAS DEL SOL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bau30 · USP05875AB84 · Vence 30/12/2030",
-            "peso": 0.325411
+            "peso": 0.325411,
+            "simbolo": "AUSOL"
           },
           {
             "clase": "Deuda",
             "nombre": "EMPRESA NACIONAL DE AUTOPISTAS",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "bno23 · USP3716XAA74 · Vence 25/04/2028",
-            "peso": 0.320454
+            "peso": 0.320454,
+            "simbolo": "ENANO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE PANAMA · brp60 · US698299BL70 · Vence 23/07/2060",
-            "peso": 0.313913
+            "peso": 0.313913,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B52I4 · Vence 23/07/2036",
-            "peso": 0.152955
+            "peso": 0.152955,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 0.122763
+            "peso": 0.122763,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "CREDITO REAL. S.A.B. DE C.V.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "brs28 · USP32506AE09 · Vence 21/01/2028",
-            "peso": 0.104947
+            "peso": 0.104947,
+            "simbolo": "CREAL"
           },
           {
             "clase": "Deuda",
             "nombre": "LIBERTY COSTA RICA SR SECD FIN",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS LIBERTY COSTA RICA SR SECD2031 · USG53901AA58 · Vence 15/01/2031",
-            "peso": 0.103889
+            "peso": 0.103889,
+            "simbolo": "LBTCO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Brasil",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "FED REPUBLIC OF BRAZIL · bbz35 · US105756CL22 · Vence 15/03/2035",
-            "peso": 0.073195
+            "peso": 0.073195,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "México",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED MEXICAN STATES · BONOS UNITED MEXICAN STATES 2045 · US91086QBE70 · Vence 21/01/2045",
-            "peso": 0.051703
+            "peso": 0.051703,
+            "simbolo": "MEX"
           },
           {
             "clase": "Reportos",
             "nombre": "Bahamas",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "THE COMMONWEALTH OF BAHAMA · BONOS COMMONWEALTH OF THE BAHAMA 2032 · USP06518AH06",
-            "peso": 0.049356
+            "peso": 0.049356,
+            "simbolo": "BAH"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8 · Vence 21/05/2031",
-            "peso": 0.038531
+            "peso": 0.038531,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1 · Vence 22/11/2030",
-            "peso": 0.030529
+            "peso": 0.030529,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0 · Vence 18/05/2033",
-            "peso": 0.006616
+            "peso": 0.006616,
+            "simbolo": "G"
           }
         ]
       }
@@ -18589,14 +20933,16 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B70J4 · Vence 24/04/2047",
-            "peso": 73.928722
+            "peso": 73.928722,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9 · Vence 20/06/2046",
-            "peso": 25.16114
+            "peso": 25.16114,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -18610,7 +20956,8 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B56J3 · Vence 22/10/2031",
-            "peso": 0.155007
+            "peso": 0.155007,
+            "simbolo": "G"
           }
         ]
       },
@@ -18624,21 +20971,24 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · TITULO UNIDADES DE DESARROLLO · CRG0000B49J8 · Vence 21/07/2049",
-            "peso": 72.560226
+            "peso": 72.560226,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · TITULO UNIDADES DE DESARROLLO · CRG0000B38J1 · Vence 18/07/2046",
-            "peso": 27.215172
+            "peso": 27.215172,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · TITULO UNIDADES DE DESARROLLO · CRG0000B18J3 · Vence 22/07/2043",
-            "peso": 0.224603
+            "peso": 0.224603,
+            "simbolo": "G"
           }
         ]
       }
@@ -18659,7 +21009,8 @@ window.carterasCR = {
             "nombre": "ALZTH",
             "descripcion": "Fondo que invierte en varias tendencias económicas de largo plazo.",
             "detalle": "AGIF - ALLIANZ THEMATICA WT (USD) · FOND  AGIF - ALLIANZ THEMATICA WT · LU2573323222",
-            "peso": 89.521332
+            "peso": 89.521332,
+            "simbolo": "ALZTH"
           },
           {
             "clase": "Efectivo",
@@ -18673,35 +21024,40 @@ window.carterasCR = {
             "nombre": "República Dominicana",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "DOMINICAN REPUBLIC · BONOS DOMINICAN, REPUBLIC 2032 · USP3579ECH82",
-            "peso": 2.314435
+            "peso": 2.314435,
+            "simbolo": "DOM"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 1.746107
+            "peso": 1.746107,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 0.737156
+            "peso": 0.737156,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 0.64977
+            "peso": 0.64977,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 0.336911
+            "peso": 0.336911,
+            "simbolo": "G"
           }
         ]
       }
@@ -18726,7 +21082,8 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · pus27 · US912797VR56 · Vence 05/08/2027",
-            "peso": 33.069168
+            "peso": 33.069168,
+            "simbolo": "USTES"
           },
           {
             "clase": "Efectivo",
@@ -18740,105 +21097,120 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 11.417088
+            "peso": 11.417088,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 10.14997
+            "peso": 10.14997,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 5.809943
+            "peso": 5.809943,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 4.430839
+            "peso": 4.430839,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 1.022454
+            "peso": 1.022454,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 0.640314
+            "peso": 0.640314,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 0.582246
+            "peso": 0.582246,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 0.56137
+            "peso": 0.56137,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 0.365861
+            "peso": 0.365861,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3",
-            "peso": 0.245526
+            "peso": 0.245526,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · bus54 · US912810UE63",
-            "peso": 0.227171
+            "peso": 0.227171,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6",
-            "peso": 0.207382
+            "peso": 0.207382,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4",
-            "peso": 0.189414
+            "peso": 0.189414,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B07J6 · Vence 24/11/2027",
-            "peso": 0.109802
+            "peso": 0.109802,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5",
-            "peso": 0.103063
+            "peso": 0.103063,
+            "simbolo": "G"
           }
         ]
       }
@@ -18870,77 +21242,88 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. TASA BASICA · CRG0000B13H8",
-            "peso": 12.668069
+            "peso": 12.668069,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B74J6",
-            "peso": 5.635605
+            "peso": 5.635605,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7 · Vence 24/02/2027",
-            "peso": 5.192538
+            "peso": 5.192538,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · TITULO UNIDADES DE DESARROLLO · CRG0000B38J1",
-            "peso": 4.773958
+            "peso": 4.773958,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B67J0",
-            "peso": 3.480306
+            "peso": 3.480306,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B35H1",
-            "peso": 3.071889
+            "peso": 3.071889,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B70J4",
-            "peso": 0.964945
+            "peso": 0.964945,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · M. HACIENDA TPRAS · CRG0000B08J4",
-            "peso": 0.851452
+            "peso": 0.851452,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9",
-            "peso": 0.694266
+            "peso": 0.694266,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1",
-            "peso": 0.218107
+            "peso": 0.218107,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B21J7",
-            "peso": 0.158351
+            "peso": 0.158351,
+            "simbolo": "G"
           }
         ]
       }
@@ -18972,105 +21355,120 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B73J8",
-            "peso": 11.020091
+            "peso": 11.020091,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B05J0 · Vence 25/08/2027",
-            "peso": 10.605138
+            "peso": 10.605138,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9",
-            "peso": 8.055297
+            "peso": 8.055297,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "MUTUAL CARTAGO AHORRO Y PRESTAMO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.PART.HIPOTECARIA COLONES (ART 10) · 00MUCAPE2557 · Vence 12/02/2027",
-            "peso": 7.957081
+            "peso": 7.957081,
+            "simbolo": "MUCAP"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B60I7",
-            "peso": 7.233512
+            "peso": 7.233512,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1",
-            "peso": 5.823194
+            "peso": 5.823194,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5897",
-            "peso": 5.37808
+            "peso": 5.37808,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B74J6",
-            "peso": 5.333856
+            "peso": 5.333856,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO COLONES (ARTÍCULO 10) · 00SCOTIE50D6 · Vence 11/02/2027",
-            "peso": 5.300617
+            "peso": 5.300617,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP23-9 · CRBPDC0B8133 · Vence 06/09/2027",
-            "peso": 2.67476
+            "peso": 2.67476,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B39J9",
-            "peso": 2.663437
+            "peso": 2.663437,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B58H3",
-            "peso": 2.514238
+            "peso": 2.514238,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6",
-            "peso": 2.480939
+            "peso": 2.480939,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B70J4",
-            "peso": 1.414962
+            "peso": 1.414962,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B37J3",
-            "peso": 0.39997
+            "peso": 0.39997,
+            "simbolo": "G"
           }
         ]
       }
@@ -19104,182 +21502,208 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 13.272913
+            "peso": 13.272913,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 10.053072
+            "peso": 10.053072,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 9.787217
+            "peso": 9.787217,
+            "simbolo": "ICE"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 7.654469
+            "peso": 7.654469,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 7.188206
+            "peso": 7.188206,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 5.370574
+            "peso": 5.370574,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 3.669248
+            "peso": 3.669248,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 3.478431
+            "peso": 3.478431,
+            "simbolo": "G"
           },
           {
             "clase": "Depósitos",
             "nombre": "DAVIBANK COSTA RICA S.A.",
             "descripcion": "Dinero colocado a plazo a cambio de intereses.",
             "detalle": "CERT.DEPÓSITO DOLARES (ARTÍCULO 10) · 00SCOTIE50N5 · Vence 19/08/2027",
-            "peso": 3.255518
+            "peso": 3.255518,
+            "simbolo": "SCOTI"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 2.001368
+            "peso": 2.001368,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2043 · USP3699PGF82",
-            "peso": 1.992199
+            "peso": 1.992199,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 1.476528
+            "peso": 1.476528,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0",
-            "peso": 1.384765
+            "peso": 1.384765,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B64H1",
-            "peso": 1.274826
+            "peso": 1.274826,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3",
-            "peso": 1.053473
+            "peso": 1.053473,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B95H5",
-            "peso": 1.003274
+            "peso": 1.003274,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2034 · USP3699PGM34",
-            "peso": 0.887299
+            "peso": 0.887299,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 0.821248
+            "peso": 0.821248,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6",
-            "peso": 0.801626
+            "peso": 0.801626,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53I2",
-            "peso": 0.680414
+            "peso": 0.680414,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200",
-            "peso": 0.537744
+            "peso": 0.537744,
+            "simbolo": "ICE"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 0.48775
+            "peso": 0.48775,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 0.272041
+            "peso": 0.272041,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B02J7",
-            "peso": 0.206664
+            "peso": 0.206664,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 0.070445
+            "peso": 0.070445,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4",
-            "peso": 0.054517
+            "peso": 0.054517,
+            "simbolo": "G"
           }
         ]
       }
@@ -19312,21 +21736,24 @@ window.carterasCR = {
             "nombre": "VUAA",
             "descripcion": "ETF de Vanguard que sigue el S&P 500 y reinvierte los dividendos.",
             "detalle": "Vanguard S&P 500 UCITS ETF · IE00BFMXXD54",
-            "peso": 64.996535
+            "peso": 64.996535,
+            "simbolo": "VUAA"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "IUMO",
             "descripcion": "Acciones de EE. UU. con tendencia reciente al alza.",
             "detalle": "iShares Edge MSCI USA Momentum Factor UC · ACCIONES iShares Edge MSCI USA Momentum Factor UC · IE00BD1F4N50",
-            "peso": 15.224907
+            "peso": 15.224907,
+            "simbolo": "IUMO"
           },
           {
             "clase": "Fondos de acciones",
             "nombre": "VIG",
             "descripcion": "Empresas estadounidenses que han aumentado sus dividendos.",
             "detalle": "VANGUARD DIVIDEND APPREC ETF · ACCIONES VANGUARD DIVIDEND APPREC ETF · US9219088443",
-            "peso": 6.866946
+            "peso": 6.866946,
+            "simbolo": "VIG"
           },
           {
             "clase": "Efectivo",
@@ -19340,7 +21767,8 @@ window.carterasCR = {
             "nombre": "IUQA",
             "descripcion": "Empresas de EE. UU. seleccionadas por su solidez financiera.",
             "detalle": "iShares Edge MSCI USA Quality Factor · iShares Edge MSCI USA Quality Factor UCITS ETF | I · IE00BD1F4L37",
-            "peso": 6.397338
+            "peso": 6.397338,
+            "simbolo": "IUQA"
           }
         ]
       }
@@ -19365,112 +21793,128 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B99I5 · Vence 25/08/2032",
-            "peso": 12.641782
+            "peso": 12.641782,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B67J0 · Vence 26/07/2034",
-            "peso": 11.902594
+            "peso": 11.902594,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B48J0 · Vence 25/03/2037",
-            "peso": 10.491187
+            "peso": 10.491187,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B40J7 · Vence 17/03/2032",
-            "peso": 7.637008
+            "peso": 7.637008,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B37J3 · Vence 27/10/2038",
-            "peso": 6.79513
+            "peso": 6.79513,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B39J9 · Vence 20/06/2035",
-            "peso": 5.365872
+            "peso": 5.365872,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B57J1 · Vence 19/10/2033",
-            "peso": 5.129068
+            "peso": 5.129068,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO MUTUAL ALAJUELA VIVIENDA AH.PREST.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO MADAP-C3 · CRMADAPB3192 · Vence 25/05/2028",
-            "peso": 4.768921
+            "peso": 4.768921,
+            "simbolo": "MADAP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B68J8 · Vence 28/07/2032",
-            "peso": 3.800962
+            "peso": 3.800962,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B50J6 · Vence 27/07/2033",
-            "peso": 3.743972
+            "peso": 3.743972,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1 · Vence 23/04/2036",
-            "peso": 3.524681
+            "peso": 3.524681,
+            "simbolo": "G"
           },
           {
             "clase": "Acciones",
             "nombre": "FLORIDA ICE AND FARM S.A.",
             "descripcion": "Acciones de una empresa de alimentos y bebidas.",
             "detalle": "ACCIONES COMUNES MACROTITULO · CRFIFCOA0015",
-            "peso": 3.356673
+            "peso": 3.356673,
+            "simbolo": "FIFCO"
           },
           {
             "clase": "Deuda",
             "nombre": "COMP.NACIONAL DE FUERZA Y LUZ S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS COMPAÑIA FUERZA Y LUZ SERIE B4 · CRCFLUZB0231 · Vence 16/05/2033",
-            "peso": 3.133101
+            "peso": 3.133101,
+            "simbolo": "CFLUZ"
           },
           {
             "clase": "Reportos",
             "nombre": "FLORIDA ICE AND FARM S.A.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "ACCIONES COMUNES MACROTITULO · CRFIFCOA0015",
-            "peso": 3.077842
+            "peso": 3.077842,
+            "simbolo": "FIFCO"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B25J8 · Vence 22/06/2033",
-            "peso": 2.663029
+            "peso": 2.663029,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B52J2 · Vence 27/08/2031",
-            "peso": 2.381592
+            "peso": 2.381592,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -19484,49 +21928,56 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B28H6 · Vence 26/09/2029",
-            "peso": 1.894694
+            "peso": 1.894694,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B73J8 · Vence 25/10/2034",
-            "peso": 1.454282
+            "peso": 1.454282,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B5301 · Vence 20/09/2028",
-            "peso": 1.224835
+            "peso": 1.224835,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B79I7 · Vence 26/01/2028",
-            "peso": 1.221943
+            "peso": 1.221943,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO DE COSTA RICA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BANCO DE BCR221127 · CRBCR00B3735 · Vence 22/11/2027",
-            "peso": 0.994072
+            "peso": 0.994072,
+            "simbolo": "BCR"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B43J1 · Vence 25/09/2030",
-            "peso": 0.72403
+            "peso": 0.72403,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B35H1 · Vence 21/03/2035",
-            "peso": 0.122542
+            "peso": 0.122542,
+            "simbolo": "G"
           }
         ]
       }
@@ -19553,126 +22004,144 @@ window.carterasCR = {
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0 · Vence 18/05/2033",
-            "peso": 14.31163
+            "peso": 14.31163,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3 · Vence 25/05/2033",
-            "peso": 9.177103
+            "peso": 9.177103,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5 · Vence 19/11/2036",
-            "peso": 6.830416
+            "peso": 6.830416,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05 · Vence 12/03/2045",
-            "peso": 6.30619
+            "peso": 6.30619,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "República Dominicana",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DOMINICANA · BONOS DOMINICAN, REPUBLIC OF 2031 · USP3579ECR64 · Vence 03/02/2031",
-            "peso": 6.269905
+            "peso": 6.269905,
+            "simbolo": "RDOMI"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77 · Vence 19/02/2031",
-            "peso": 5.758374
+            "peso": 5.758374,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "GRUPO AVAL LTD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS GRUPO AVAL LTD 2030 · USG42045AC15 · Vence 04/02/2030",
-            "peso": 5.728092
+            "peso": 5.728092,
+            "simbolo": "AVALC"
           },
           {
             "clase": "Deuda",
             "nombre": "REFINADORA COSTARRICENSE DE PETROLEO",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO RECOPE SERIE A4 · CRRECOPB0046 · Vence 02/07/2029",
-            "peso": 5.495584
+            "peso": 5.495584,
+            "simbolo": "RECOP"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Panamá",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "REPUBLICA DE PANAMA · BONOS REPUBLICA DE PANAMA 2036 · US698299AW45 · Vence 26/01/2036",
-            "peso": 4.746247
+            "peso": 4.746247,
+            "simbolo": "RPANA"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B13J4 · Vence 23/05/2029",
-            "peso": 4.58144
+            "peso": 4.58144,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B61J3 · Vence 20/10/2032",
-            "peso": 4.009846
+            "peso": 4.009846,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "ECOPETROL SA",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS ECOPETROL SA 2033 · US279158AS81 · Vence 13/01/2033",
-            "peso": 3.811758
+            "peso": 3.811758,
+            "simbolo": "ECOPE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9 · Vence 24/05/2034",
-            "peso": 3.658992
+            "peso": 3.658992,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8 · Vence 21/02/2029",
-            "peso": 3.369845
+            "peso": 3.369845,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "Petrobras",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "PETROBRAS GLOBAL FINANCE · BONOS PETROBRAS GLOBAL FINANCE BV 2033 · US71647NBK46 · Vence 03/07/2033",
-            "peso": 3.070378
+            "peso": 3.070378,
+            "simbolo": "PETBR"
           },
           {
             "clase": "Deuda",
             "nombre": "Meta Platforms",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "MEPL · bmp35 · US30303MAD48 · Vence 15/11/2035",
-            "peso": 2.816384
+            "peso": 2.816384,
+            "simbolo": "MEPL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49 · Vence 04/04/2044",
-            "peso": 2.243439
+            "peso": 2.243439,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8 · Vence 21/05/2031",
-            "peso": 2.106215
+            "peso": 2.106215,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -19686,28 +22155,32 @@ window.carterasCR = {
             "nombre": "BOIL",
             "descripcion": "Fondo que amplifica las subidas y bajadas diarias de futuros de gas natural.",
             "detalle": "PROHARES ULTRA BLOOMBERG NATURAL GAS · ACCIONES PROHARES ULTRA BLOOMBERG NATURA · US74347Y6648",
-            "peso": 1.641734
+            "peso": 1.641734,
+            "simbolo": "BOIL"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2 · Vence 23/11/2033",
-            "peso": 1.473191
+            "peso": 1.473191,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS INST. COST. ELECTRICIDAD 2043 · USP56226AQ94 · Vence 15/05/2043",
-            "peso": 0.338261
+            "peso": 0.338261,
+            "simbolo": "ICE"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53I2 · Vence 24/07/2030",
-            "peso": 0.256233
+            "peso": 0.256233,
+            "simbolo": "G"
           }
         ]
       }
@@ -20283,7 +22756,8 @@ window.carterasCR = {
             "nombre": "FONDO DE LIQUIDEZ DOLARES",
             "descripcion": "Fondo de inversiones de corto plazo para disponer del dinero con facilidad.",
             "detalle": "VISTA SOCIEDAD DE FONDOS DE INVERSION",
-            "peso": 84.949159
+            "peso": 84.949159,
+            "simbolo": "VISLI$FI"
           },
           {
             "clase": "Efectivo",
@@ -20318,84 +22792,96 @@ window.carterasCR = {
             "nombre": "COMP.NACIONAL DE FUERZA Y LUZ S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONOS COMPAÑIA FUERZA Y LUZ SERIE B3 · CRCFLUZB0223 · Vence 25/01/2027",
-            "peso": 13.406025
+            "peso": 13.406025,
+            "simbolo": "CFLUZ"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP013 · CRBPDC0B7887 · Vence 25/01/2027",
-            "peso": 8.620455
+            "peso": 8.620455,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B01J9",
-            "peso": 8.000939
+            "peso": 8.000939,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B62J1",
-            "peso": 7.922459
+            "peso": 7.922459,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B79I7 · Vence 26/01/2028",
-            "peso": 5.202278
+            "peso": 5.202278,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "FINANCIERA MONGE S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN COLONES (ARTÍCULO 10) · 00FMONGE43B8 · Vence 23/03/2027",
-            "peso": 4.992971
+            "peso": 4.992971,
+            "simbolo": "FMONG"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Banco Central de Costa Rica",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "BANCO CENTRAL DE COSTA RICA · BONO DE ESTABILIZACION MONETARIA · CRBCCR0B7448 · Vence 20/10/2027",
-            "peso": 4.811559
+            "peso": 4.811559,
+            "simbolo": "BCCR"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B44J9",
-            "peso": 4.121033
+            "peso": 4.121033,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "BANCO POPULAR DESARROLLO COMUNAL",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO BPDC SERIE BP23-9 · CRBPDC0B8133 · Vence 06/09/2027",
-            "peso": 4.040416
+            "peso": 4.040416,
+            "simbolo": "BPDC"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T.P. COLONES · CRG0000B51J4 · Vence 22/03/2028",
-            "peso": 2.916899
+            "peso": 2.916899,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "FINANCIERA MONGE S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN COLONES (ARTÍCULO 10) · 00FMONGE3929 · Vence 23/09/2027",
-            "peso": 2.506208
+            "peso": 2.506208,
+            "simbolo": "FMONG"
           },
           {
             "clase": "Reportos",
             "nombre": "COMP.NACIONAL DE FUERZA Y LUZ S.A.",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "BONOS COMPAÑIA FUERZA Y LUZ SERIE B3 · CRCFLUZB0223",
-            "peso": 0.877652
+            "peso": 0.877652,
+            "simbolo": "CFLUZ"
           }
         ]
       }
@@ -20421,42 +22907,48 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · pus26 · US912797VG91 · Vence 10/12/2026",
-            "peso": 10.581308
+            "peso": 10.581308,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B01H3",
-            "peso": 10.448763
+            "peso": 10.448763,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · pus27 · US912797VS30 · Vence 07/01/2027",
-            "peso": 8.9717
+            "peso": 8.9717,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B91G6 · Vence 26/05/2027",
-            "peso": 7.623621
+            "peso": 7.623621,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda",
             "nombre": "INSTITUTO COSTARRICENSE DE ELECTRICIDAD",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "BONO DEL ICE SERIE F4 · CRICE00B0200 · Vence 07/09/2027",
-            "peso": 6.608576
+            "peso": 6.608576,
+            "simbolo": "ICE"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2045 · USP3699PGJ05",
-            "peso": 5.536163
+            "peso": 5.536163,
+            "simbolo": "G"
           },
           {
             "clase": "Efectivo",
@@ -20470,154 +22962,176 @@ window.carterasCR = {
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · pus27 · US912797WB95 · Vence 11/02/2027",
-            "peso": 5.260193
+            "peso": 5.260193,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · pus27 · US912797VF19 · Vence 10/06/2027",
-            "peso": 5.193285
+            "peso": 5.193285,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B45I8",
-            "peso": 4.919472
+            "peso": 4.919472,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · pus27 · US912797WW33 · Vence 29/04/2027",
-            "peso": 4.172569
+            "peso": 4.172569,
+            "simbolo": "USTES"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54J8",
-            "peso": 4.153856
+            "peso": 4.153856,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B20J9",
-            "peso": 3.04873
+            "peso": 3.04873,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B42J3",
-            "peso": 2.641897
+            "peso": 2.641897,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Tesoro de EE. UU.",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "UNITED STATES TREASURY (TESORERIA USA) · pus27 · US912797VQ73 · Vence 08/07/2027",
-            "peso": 2.587335
+            "peso": 2.587335,
+            "simbolo": "USTES"
           },
           {
             "clase": "Deuda",
             "nombre": "FINANCIERA MULTIMONEY S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00FINMME3622 · Vence 20/05/2027",
-            "peso": 1.590277
+            "peso": 1.590277,
+            "simbolo": "FINMM"
           },
           {
             "clase": "Deuda",
             "nombre": "FINANCIERA MONGE S.A.",
             "descripcion": "Título de deuda: el emisor se compromete a pagar al vencimiento.",
             "detalle": "CERT.INVERSIÓN DÓLARES (ARTÍCULO 10) · 00FMONGE38I3 · Vence 21/01/2027",
-            "peso": 1.589226
+            "peso": 1.589226,
+            "simbolo": "FMONG"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS COSTA RICA, REPUBLIC OF 2054 · USP3699PGN17",
-            "peso": 1.298951
+            "peso": 1.298951,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2044 · USP3699PGH49",
-            "peso": 1.195443
+            "peso": 1.195443,
+            "simbolo": "G"
           },
           {
             "clase": "Deuda pública",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Dinero prestado al Estado o al banco central a cambio de rendimiento.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B54I0 · Vence 21/07/2027",
-            "peso": 1.164132
+            "peso": 1.164132,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B53J0",
-            "peso": 1.104014
+            "peso": 1.104014,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B41J5",
-            "peso": 1.088591
+            "peso": 1.088591,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · BONOS DEUDA EXT. COSTA RICA 2031 · USP3699PGK77",
-            "peso": 1.001556
+            "peso": 1.001556,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B88H0",
-            "peso": 0.982738
+            "peso": 0.982738,
+            "simbolo": "G"
           },
           {
             "clase": "Reportos",
             "nombre": "México",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "UNITED MEXICAN STATES · BONOS UNITED MEXICAN STATES 2047 · US91087BAB62",
-            "peso": 0.518035
+            "peso": 0.518035,
+            "simbolo": "MEX"
           },
           {
             "clase": "Reportos",
             "nombre": "República Dominicana",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "DOMINICAN REPUBLIC · BONOS REPUBLICA DOMINICANA 2060 · USP3579ECG00",
-            "peso": 0.508846
+            "peso": 0.508846,
+            "simbolo": "DOM"
           },
           {
             "clase": "Reportos",
             "nombre": "Brasil",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "FED REPUBLIC OF BRAZIL · BONOS 4,75 BRAZIL, FED.REP.OF 19-2050 · US105756CB40",
-            "peso": 0.451627
+            "peso": 0.451627,
+            "simbolo": "BRAZI"
           },
           {
             "clase": "Reportos",
             "nombre": "Colombia",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "REPUBLICA DE COLOMBIA · BONOS REPUBLICA DE COLOMBIA 2041 · US195325BM66",
-            "peso": 0.256364
+            "peso": 0.256364,
+            "simbolo": "RCOLO"
           },
           {
             "clase": "Reportos",
             "nombre": "Costa Rica · Ministerio de Hacienda",
             "descripcion": "Reporto: préstamo de corto plazo respaldado por títulos de este emisor.",
             "detalle": "GOBIERNO (MINISTERIO DE HACIENDA) · T. P. DOLARES · CRG0000B33J2",
-            "peso": 0.080361
+            "peso": 0.080361,
+            "simbolo": "G"
           }
         ]
       }
@@ -20630,5 +23144,1649 @@ window.carterasCR = {
     },
     "efectivo": null,
     "nota": ""
+  }
+};
+window.semestresCR = {"FI-000000377": [], "SAJCPcFI": [["2016 S1", "2016-06-30", 2.41], ["2016 S2", "2016-12-30", 1.91], ["2017 S1", "2017-06-30", 2.43], ["2017 S2", "2017-12-29", 3.58], ["2018 S1", "2018-06-29", 4.69], ["2018 S2", "2018-12-31", 4.78], ["2019 S1", "2019-06-28", 4.66], ["2019 S2", "2019-12-31", 4.11], ["2020 S1", "2020-06-30", 2.68], ["2020 S2", "2020-12-31", 1.93], ["2021 S1", "2021-06-30", 1.33], ["2021 S2", "2021-12-31", 0.78], ["2022 S1", "2022-06-30", 0.71], ["2022 S2", "2022-12-30", 2.23], ["2023 S1", "2023-06-30", 5.29], ["2023 S2", "2023-12-29", 6.26], ["2024 S1", "2024-06-28", 4.95], ["2024 S2", "2024-12-31", 3.78], ["2025 S1", "2025-06-30", 3.15], ["2025 S2", "2025-12-31", 2.86], ["2026 S1", "2026-06-30", 2.65], ["2026 S2", "2026-12-11", 2.52]], "SAJCP$FI": [["2016 S1", "2016-06-30", 1.2], ["2016 S2", "2016-12-30", 1.64], ["2017 S1", "2017-06-30", 1.82], ["2017 S2", "2017-12-29", 1.78], ["2018 S1", "2018-06-29", 1.73], ["2018 S2", "2018-12-31", 2.03], ["2019 S1", "2019-06-28", 2.72], ["2019 S2", "2019-12-31", 2.46], ["2020 S1", "2020-06-30", 1.55], ["2020 S2", "2020-12-31", 1.19], ["2021 S1", "2021-06-30", 1.04], ["2021 S2", "2021-12-31", 0.96], ["2022 S1", "2022-06-30", 0.74], ["2022 S2", "2022-12-30", 1.13], ["2023 S1", "2023-06-30", 2.43], ["2023 S2", "2023-12-29", 3.37], ["2024 S1", "2024-06-28", 3.7], ["2024 S2", "2024-12-31", 3.73], ["2025 S1", "2025-06-30", 3.5], ["2025 S2", "2025-12-31", 3.33], ["2026 S1", "2026-06-30", 3.06], ["2026 S2", "2026-12-11", 2.9]], "FI-000000063": [["2016 S1", "2016-06-30", 1.2], ["2016 S2", "2016-12-30", 1.77], ["2017 S1", "2017-06-30", 3.39], ["2017 S2", "2017-12-29", 2.87], ["2018 S1", "2018-06-29", -1.22], ["2018 S2", "2018-12-31", -14.1], ["2019 S1", "2019-06-28", 2.5], ["2019 S2", "2019-12-31", 23.94], ["2020 S1", "2020-06-30", -0.85], ["2020 S2", "2020-12-31", 12.39], ["2021 S1", "2021-06-30", 34.26], ["2021 S2", "2021-12-31", 15.2], ["2022 S1", "2022-06-30", -16.51], ["2022 S2", "2022-12-30", -17.03], ["2023 S1", "2023-06-30", 12.33], ["2023 S2", "2023-12-29", 16.19], ["2024 S1", "2024-06-28", 14.34], ["2024 S2", "2024-12-31", 11.54], ["2025 S1", "2025-06-30", 11.88], ["2025 S2", "2025-12-31", 17.05], ["2026 S1", "2026-06-30", 17.81], ["2026 S2", "2026-12-11", 2.0]], "FI-000000336": [["2019 S1", "2019-06-28", 3.5], ["2019 S2", "2019-12-31", 14.39], ["2020 S1", "2020-06-30", 3.44], ["2020 S2", "2020-12-31", 0.95], ["2021 S1", "2021-06-30", 5.03], ["2021 S2", "2021-12-31", 2.14], ["2022 S1", "2022-06-30", -11.56], ["2022 S2", "2022-12-30", -12.23], ["2023 S1", "2023-06-30", 4.08], ["2023 S2", "2023-12-29", 9.34], ["2024 S1", "2024-06-28", 7.48], ["2024 S2", "2024-12-31", 5.63], ["2025 S1", "2025-06-30", 8.12], ["2025 S2", "2025-12-31", 12.44], ["2026 S1", "2026-06-30", 10.35], ["2026 S2", "2026-12-11", 0.21]], "SAJINGcFI": [["2016 S1", "2016-06-30", 4.95], ["2016 S2", "2016-12-30", 3.21], ["2017 S1", "2017-06-30", 2.2], ["2017 S2", "2017-12-29", 1.62], ["2018 S1", "2018-06-29", 3.11], ["2018 S2", "2018-12-31", 4.26], ["2019 S1", "2019-06-28", 7.33], ["2019 S2", "2019-12-31", 13.33], ["2020 S1", "2020-06-30", 8.0], ["2020 S2", "2020-12-31", 2.37], ["2021 S1", "2021-06-30", 12.29], ["2021 S2", "2021-12-31", 16.44], ["2022 S1", "2022-06-30", 4.86], ["2022 S2", "2022-12-30", -3.76], ["2023 S1", "2023-06-30", 4.44], ["2023 S2", "2023-12-29", 11.97], ["2024 S1", "2024-06-28", 7.66], ["2024 S2", "2024-12-31", 5.68], ["2025 S1", "2025-06-30", 4.06], ["2025 S2", "2025-12-31", 4.03], ["2026 S1", "2026-06-30", 5.03], ["2026 S2", "2026-12-11", 5.33]], "SAJING$FI": [["2016 S1", "2016-06-30", 0.98], ["2016 S2", "2016-12-30", 1.81], ["2017 S1", "2017-06-30", 3.32], ["2017 S2", "2017-12-29", 2.8], ["2018 S1", "2018-06-29", 0.8], ["2018 S2", "2018-12-31", -1.6], ["2019 S1", "2019-06-28", 4.74], ["2019 S2", "2019-12-31", 11.7], ["2020 S1", "2020-06-30", 3.75], ["2020 S2", "2020-12-31", 0.77], ["2021 S1", "2021-06-30", 6.93], ["2021 S2", "2021-12-31", 6.12], ["2022 S1", "2022-06-30", -2.41], ["2022 S2", "2022-12-30", -2.02], ["2023 S1", "2023-06-30", 3.81], ["2023 S2", "2023-12-29", 9.32], ["2024 S1", "2024-06-28", 4.47], ["2024 S2", "2024-12-31", -3.41], ["2025 S1", "2025-06-30", 0.43], ["2025 S2", "2025-12-31", 7.76], ["2026 S1", "2026-06-30", 5.89], ["2026 S2", "2026-12-11", -6.79]], "BCRINMOB$FI": [["2016 S1", "2016-06-30", 6.09], ["2016 S2", "2016-12-30", 5.99], ["2017 S1", "2017-06-30", 6.91], ["2017 S2", "2017-12-29", 9.96], ["2018 S1", "2018-06-29", 6.97], ["2018 S2", "2018-12-31", 7.49], ["2019 S1", "2019-06-28", 6.53], ["2019 S2", "2019-12-31", 4.97], ["2020 S1", "2020-06-30", 5.12], ["2020 S2", "2020-12-31", 3.44], ["2021 S1", "2021-06-30", 2.41], ["2021 S2", "2021-12-31", 4.11], ["2022 S1", "2022-06-30", 3.14], ["2022 S2", "2022-12-30", -1.08], ["2023 S1", "2023-06-30", -1.86], ["2023 S2", "2023-12-29", 0.6], ["2024 S1", "2024-06-28", -10.74], ["2024 S2", "2024-12-31", -11.65], ["2025 S1", "2025-06-30", 0.89], ["2025 S2", "2025-12-31", 4.98], ["2026 S1", "2026-06-30", 5.25], ["2026 S2", "2026-12-11", 25.35]], "BCRINMOCOMINDFI": [["2016 S1", "2016-06-30", 9.3], ["2016 S2", "2016-12-30", 10.97], ["2017 S1", "2017-06-30", 12.82], ["2017 S2", "2017-12-29", 12.5], ["2018 S1", "2018-06-29", 11.35], ["2018 S2", "2018-12-31", 8.64], ["2019 S1", "2019-06-28", 6.63], ["2019 S2", "2019-12-31", 5.39], ["2020 S1", "2020-06-30", 5.45], ["2020 S2", "2020-12-31", 2.86], ["2021 S1", "2021-06-30", 2.08], ["2021 S2", "2021-12-31", -0.53], ["2022 S1", "2022-06-30", -0.43], ["2022 S2", "2022-12-30", 1.25], ["2023 S1", "2023-06-30", 0.12], ["2023 S2", "2023-12-29", 0.09], ["2024 S1", "2024-06-28", 1.74], ["2024 S2", "2024-12-31", 4.24], ["2025 S1", "2025-06-30", 4.88], ["2025 S2", "2025-12-31", 9.34], ["2026 S1", "2026-06-30", 9.05], ["2026 S2", "2026-12-11", 7.23]], "FI-000000064": [["2016 S1", "2016-06-30", 11.08], ["2016 S2", "2016-12-30", 11.19], ["2017 S1", "2017-06-30", 16.92], ["2017 S2", "2017-12-29", 15.73], ["2018 S1", "2018-06-29", 11.16], ["2018 S2", "2018-12-31", 13.48], ["2019 S1", "2019-06-28", 9.43], ["2019 S2", "2019-12-31", 7.95], ["2020 S1", "2020-06-30", 8.47], ["2020 S2", "2020-12-31", 4.04], ["2021 S1", "2021-06-30", -0.37], ["2021 S2", "2021-12-31", -1.82], ["2022 S1", "2022-06-30", -0.19], ["2022 S2", "2022-12-30", -0.11], ["2023 S1", "2023-06-30", -2.52], ["2023 S2", "2023-12-29", -6.12], ["2024 S1", "2024-06-28", 5.18], ["2024 S2", "2024-12-31", 18.24], ["2025 S1", "2025-06-30", 10.82], ["2025 S2", "2025-12-31", 4.48], ["2026 S1", "2026-06-30", 3.37], ["2026 S2", "2026-12-11", -0.13]], "FI-000000291": [["2016 S1", "2016-06-30", 3.62], ["2016 S2", "2016-12-30", 3.23], ["2017 S1", "2017-06-30", 3.54], ["2017 S2", "2017-12-29", 4.14], ["2018 S1", "2018-06-29", 4.92], ["2018 S2", "2018-12-31", 5.18], ["2019 S1", "2019-06-28", 5.23], ["2019 S2", "2019-12-31", 4.79], ["2020 S1", "2020-06-30", 2.79], ["2020 S2", "2020-12-31", 1.17], ["2021 S1", "2021-06-30", 0.99], ["2021 S2", "2021-12-31", 0.9], ["2022 S1", "2022-06-30", 0.84], ["2022 S2", "2022-12-30", 2.95], ["2023 S1", "2023-06-30", 5.66], ["2023 S2", "2023-12-29", 5.28], ["2024 S1", "2024-06-28", 3.79], ["2024 S2", "2024-12-31", 2.93], ["2025 S1", "2025-06-30", 2.43], ["2025 S2", "2025-12-31", 2.39], ["2026 S1", "2026-06-30", 2.43], ["2026 S2", "2026-12-11", 2.35]], "FI-000000292": [["2016 S1", "2016-06-30", 1.27], ["2016 S2", "2016-12-30", 1.64], ["2017 S1", "2017-06-30", 1.99], ["2017 S2", "2017-12-29", 2.12], ["2018 S1", "2018-06-29", 2.09], ["2018 S2", "2018-12-31", 2.14], ["2019 S1", "2019-06-28", 2.57], ["2019 S2", "2019-12-31", 2.45], ["2020 S1", "2020-06-30", 1.56], ["2020 S2", "2020-12-31", 1.12], ["2021 S1", "2021-06-30", 1.27], ["2021 S2", "2021-12-31", 1.29], ["2022 S1", "2022-06-30", 0.82], ["2022 S2", "2022-12-30", 0.88], ["2023 S1", "2023-06-30", 2.0], ["2023 S2", "2023-12-29", 2.9], ["2024 S1", "2024-06-28", 2.98], ["2024 S2", "2024-12-31", 2.72], ["2025 S1", "2025-06-30", 2.19], ["2025 S2", "2025-12-31", 2.09], ["2026 S1", "2026-06-30", 2.0], ["2026 S2", "2026-12-11", 2.14]], "FI-000000075": [["2016 S1", "2016-06-30", 10.26], ["2016 S2", "2016-12-30", 6.0], ["2017 S1", "2017-06-30", 7.17], ["2017 S2", "2017-12-29", 10.75], ["2018 S1", "2018-06-29", 12.72], ["2018 S2", "2018-12-31", 9.48], ["2019 S1", "2019-06-28", 7.32], ["2019 S2", "2019-12-31", 5.65], ["2020 S1", "2020-06-30", 5.42], ["2020 S2", "2020-12-31", 3.39], ["2021 S1", "2021-06-30", 1.98], ["2021 S2", "2021-12-31", 0.76], ["2022 S1", "2022-06-30", 0.44], ["2022 S2", "2022-12-30", 1.03], ["2023 S1", "2023-06-30", 2.75], ["2023 S2", "2023-12-29", 3.05], ["2024 S1", "2024-06-28", 4.84], ["2024 S2", "2024-12-31", 7.32], ["2025 S1", "2025-06-30", 4.66], ["2025 S2", "2025-12-31", 0.51], ["2026 S1", "2026-06-30", -2.44], ["2026 S2", "2026-12-11", 1.71]], "BCRLIcFI": [["2016 S1", "2016-06-30", 2.91], ["2016 S2", "2016-12-30", 2.54], ["2017 S1", "2017-06-30", 2.83], ["2017 S2", "2017-12-29", 3.43], ["2018 S1", "2018-06-29", 4.03], ["2018 S2", "2018-12-31", 4.26], ["2019 S1", "2019-06-28", 4.5], ["2019 S2", "2019-12-31", 4.13], ["2020 S1", "2020-06-30", 2.47], ["2020 S2", "2020-12-31", 1.3], ["2021 S1", "2021-06-30", 0.76], ["2021 S2", "2021-12-31", 0.45], ["2022 S1", "2022-06-30", 0.62], ["2022 S2", "2022-12-30", 2.55], ["2023 S1", "2023-06-30", 5.15], ["2023 S2", "2023-12-29", 5.26], ["2024 S1", "2024-06-28", 4.02], ["2024 S2", "2024-12-31", 3.09], ["2025 S1", "2025-06-30", 2.56], ["2025 S2", "2025-12-31", 2.57], ["2026 S1", "2026-06-30", 2.61], ["2026 S2", "2026-12-11", 2.55]], "FI-000000022": [["2016 S1", "2016-06-30", 1.08], ["2016 S2", "2016-12-30", 1.49], ["2017 S1", "2017-06-30", 1.86], ["2017 S2", "2017-12-29", 1.97], ["2018 S1", "2018-06-29", 1.93], ["2018 S2", "2018-12-31", 2.09], ["2019 S1", "2019-06-28", 2.6], ["2019 S2", "2019-12-31", 2.45], ["2020 S1", "2020-06-30", 1.77], ["2020 S2", "2020-12-31", 1.71], ["2021 S1", "2021-06-30", 1.79], ["2021 S2", "2021-12-31", 1.47], ["2022 S1", "2022-06-30", 0.84], ["2022 S2", "2022-12-30", 1.02], ["2023 S1", "2023-06-30", 2.46], ["2023 S2", "2023-12-29", 3.49], ["2024 S1", "2024-06-28", 3.52], ["2024 S2", "2024-12-31", 3.06], ["2025 S1", "2025-06-30", 2.7], ["2025 S2", "2025-12-31", 2.6], ["2026 S1", "2026-06-30", 2.41], ["2026 S2", "2026-12-11", 2.41]], "BCRMX¢FI": [["2016 S1", "2016-06-30", 3.38], ["2016 S2", "2016-12-30", 2.86], ["2017 S1", "2017-06-30", 3.19], ["2017 S2", "2017-12-29", 3.81], ["2018 S1", "2018-06-29", 4.48], ["2018 S2", "2018-12-31", 4.64], ["2019 S1", "2019-06-28", 4.53], ["2019 S2", "2019-12-31", 4.01], ["2020 S1", "2020-06-30", 2.69], ["2020 S2", "2020-12-31", 1.67], ["2021 S1", "2021-06-30", 1.04], ["2021 S2", "2021-12-31", 0.65], ["2022 S1", "2022-06-30", 0.66], ["2022 S2", "2022-12-30", 2.48], ["2023 S1", "2023-06-30", 5.4], ["2023 S2", "2023-12-29", 5.62], ["2024 S1", "2024-06-28", 4.13], ["2024 S2", "2024-12-31", 3.27], ["2025 S1", "2025-06-30", 2.85], ["2025 S2", "2025-12-31", 2.71], ["2026 S1", "2026-06-30", 2.63], ["2026 S2", "2026-12-11", 2.59]], "FI-000000066": [["2016 S1", "2016-06-30", 1.35], ["2016 S2", "2016-12-30", 1.81], ["2017 S1", "2017-06-30", 2.06], ["2017 S2", "2017-12-29", 2.04], ["2018 S1", "2018-06-29", 2.02], ["2018 S2", "2018-12-31", 2.28], ["2019 S1", "2019-06-28", 2.83], ["2019 S2", "2019-12-31", 2.7], ["2020 S1", "2020-06-30", 2.18], ["2020 S2", "2020-12-31", 2.03], ["2021 S1", "2021-06-30", 1.89], ["2021 S2", "2021-12-31", 1.58], ["2022 S1", "2022-06-30", 0.96], ["2022 S2", "2022-12-30", 1.07], ["2023 S1", "2023-06-30", 2.4], ["2023 S2", "2023-12-29", 3.53], ["2024 S1", "2024-06-28", 3.78], ["2024 S2", "2024-12-31", 2.94], ["2025 S1", "2025-06-30", 2.82], ["2025 S2", "2025-12-31", 3.42], ["2026 S1", "2026-06-30", 3.13], ["2026 S2", "2026-12-11", 3.04]], "FI-000000329": [["2019 S1", "2019-06-28", 4.77], ["2019 S2", "2019-12-31", 6.27], ["2020 S1", "2020-06-30", -2.2], ["2020 S2", "2020-12-31", 4.37], ["2021 S1", "2021-06-30", -2.65], ["2021 S2", "2021-12-31", -12.72], ["2022 S1", "2022-06-30", -11.56], ["2022 S2", "2022-12-30", -2.81], ["2023 S1", "2023-06-30", 1.95], ["2023 S2", "2023-12-29", 6.47], ["2024 S1", "2024-06-28", 5.68], ["2024 S2", "2024-12-31", 4.56], ["2025 S1", "2025-06-30", 5.01], ["2025 S2", "2025-12-31", 4.97], ["2026 S1", "2026-06-30", 5.13], ["2026 S2", "2026-12-11", 4.69]], "FI-000000345": [["2021 S1", "2021-06-30", -0.71], ["2021 S2", "2021-12-31", -4.82], ["2022 S1", "2022-06-30", -11.47], ["2022 S2", "2022-12-30", 7.3], ["2023 S1", "2023-06-30", 11.59], ["2023 S2", "2023-12-29", 2.24], ["2024 S1", "2024-06-28", 1.71], ["2024 S2", "2024-12-31", -12.25], ["2025 S1", "2025-06-30", -12.29], ["2025 S2", "2025-12-31", 6.83], ["2026 S1", "2026-06-30", 8.63], ["2026 S2", "2026-12-11", 15.79]], "FI-000000340": [["2020 S2", "2020-12-31", 5.52], ["2021 S1", "2021-06-30", 8.43], ["2021 S2", "2021-12-31", 9.3], ["2022 S1", "2022-06-30", 3.71], ["2022 S2", "2022-12-30", 2.6], ["2023 S1", "2023-06-30", 6.62], ["2023 S2", "2023-12-29", 7.28], ["2024 S1", "2024-06-28", 5.56], ["2024 S2", "2024-12-31", 5.13], ["2025 S1", "2025-06-30", 5.03], ["2025 S2", "2025-12-31", 4.73], ["2026 S1", "2026-06-30", 4.52], ["2026 S2", "2026-12-11", 4.42]], "FI-000000164": [["2016 S1", "2016-06-30", 1.45], ["2016 S2", "2016-12-30", 1.78], ["2017 S1", "2017-06-30", 2.02], ["2017 S2", "2017-12-29", 2.02], ["2018 S1", "2018-06-29", 2.01], ["2018 S2", "2018-12-31", 2.23], ["2019 S1", "2019-06-28", 2.82], ["2019 S2", "2019-12-31", 2.61], ["2020 S1", "2020-06-30", 1.73], ["2020 S2", "2020-12-31", 1.31], ["2021 S1", "2021-06-30", 1.34], ["2021 S2", "2021-12-31", 1.43], ["2022 S1", "2022-06-30", 1.05], ["2022 S2", "2022-12-30", 1.13], ["2023 S1", "2023-06-30", 2.21], ["2023 S2", "2023-12-29", 3.34], ["2024 S1", "2024-06-28", 3.93], ["2024 S2", "2024-12-31", 3.93], ["2025 S1", "2025-06-30", 3.58], ["2025 S2", "2025-12-31", 3.27], ["2026 S1", "2026-06-30", 3.06], ["2026 S2", "2026-12-11", 3.01]], "FI-000000378": [["2025 S1", "2025-06-30", 5.14], ["2025 S2", "2025-12-31", 4.5], ["2026 S1", "2026-06-30", 2.79], ["2026 S2", "2026-12-11", 1.17]], "FI-000000341": [["2019 S2", "2019-12-31", 1.79], ["2020 S1", "2020-06-30", 1.22], ["2020 S2", "2020-12-31", 0.61], ["2021 S1", "2021-06-30", 0.36], ["2021 S2", "2021-12-31", -0.4], ["2022 S1", "2022-06-30", -4.72], ["2022 S2", "2022-12-30", -29.42], ["2023 S1", "2023-06-30", -26.74], ["2023 S2", "2023-12-29", 3.37], ["2024 S1", "2024-06-28", 5.12], ["2024 S2", "2024-12-31", 2.05], ["2025 S1", "2025-06-30", 4.69], ["2025 S2", "2025-12-31", 8.83], ["2026 S1", "2026-06-30", 5.92], ["2026 S2", "2026-12-11", -1.44]], "FI-000000359": [["2022 S2", "2022-12-30", -23.29], ["2023 S1", "2023-06-30", 18.18], ["2023 S2", "2023-12-29", 28.46], ["2024 S1", "2024-06-28", 19.7], ["2024 S2", "2024-12-31", 19.91], ["2025 S1", "2025-06-30", 13.16], ["2025 S2", "2025-12-31", 14.42], ["2026 S1", "2026-06-30", 19.54], ["2026 S2", "2026-12-11", 1.45]], "FI-000000005": [["2016 S1", "2016-06-30", 1.14], ["2016 S2", "2016-12-30", 1.48], ["2017 S1", "2017-06-30", 1.78], ["2017 S2", "2017-12-29", 1.87], ["2018 S1", "2018-06-29", 1.86], ["2018 S2", "2018-12-31", 2.08], ["2019 S1", "2019-06-28", 2.72], ["2019 S2", "2019-12-31", 2.52], ["2020 S1", "2020-06-30", 1.57], ["2020 S2", "2020-12-31", 1.2], ["2021 S1", "2021-06-30", 1.24], ["2021 S2", "2021-12-31", 1.22], ["2022 S1", "2022-06-30", 0.83], ["2022 S2", "2022-12-30", 0.95], ["2023 S1", "2023-06-30", 2.12], ["2023 S2", "2023-12-29", 3.36], ["2024 S1", "2024-06-28", 3.82], ["2024 S2", "2024-12-31", 3.76], ["2025 S1", "2025-06-30", 3.47], ["2025 S2", "2025-12-31", 3.11], ["2026 S1", "2026-06-30", 2.87], ["2026 S2", "2026-12-11", 2.81]], "BCTEMPREcFI": [["2016 S1", "2016-06-30", 3.17], ["2016 S2", "2016-12-30", 3.14], ["2017 S1", "2017-06-30", 3.47], ["2017 S2", "2017-12-29", 3.88], ["2018 S1", "2018-06-29", 4.68], ["2018 S2", "2018-12-31", 5.23], ["2019 S1", "2019-06-28", 5.56], ["2019 S2", "2019-12-31", 4.89], ["2020 S1", "2020-06-30", 3.22], ["2020 S2", "2020-12-31", 1.92], ["2021 S1", "2021-06-30", 1.27], ["2021 S2", "2021-12-31", 1.03], ["2022 S1", "2022-06-30", 0.82], ["2022 S2", "2022-12-30", 2.12], ["2023 S1", "2023-06-30", 4.75], ["2023 S2", "2023-12-29", 5.73], ["2024 S1", "2024-06-28", 4.66], ["2024 S2", "2024-12-31", 3.68], ["2025 S1", "2025-06-30", 3.25], ["2025 S2", "2025-12-31", 3.05], ["2026 S1", "2026-06-30", 2.96], ["2026 S2", "2026-12-11", 2.88]], "BNACRECIcFI": [["2016 S1", "2016-06-30", 7.33], ["2016 S2", "2016-12-30", 4.98], ["2017 S1", "2017-06-30", 4.61], ["2017 S2", "2017-12-29", 4.7], ["2018 S1", "2018-06-29", 6.04], ["2018 S2", "2018-12-31", 7.18], ["2019 S1", "2019-06-28", 8.24], ["2019 S2", "2019-12-31", 10.81], ["2020 S1", "2020-06-30", 8.92], ["2020 S2", "2020-12-31", 6.37], ["2021 S1", "2021-06-30", 8.24], ["2021 S2", "2021-12-31", 7.21], ["2022 S1", "2022-06-30", 1.9], ["2022 S2", "2022-12-30", 0.22], ["2023 S1", "2023-06-30", 4.92], ["2023 S2", "2023-12-29", 7.02], ["2024 S1", "2024-06-28", 5.72], ["2024 S2", "2024-12-31", 5.3], ["2025 S1", "2025-06-30", 4.63], ["2025 S2", "2025-12-31", 4.14], ["2026 S1", "2026-06-30", 4.26], ["2026 S2", "2026-12-11", 4.46]], "BNACRECI$FI": [["2016 S1", "2016-06-30", 2.82], ["2016 S2", "2016-12-30", 3.38], ["2017 S1", "2017-06-30", 4.55], ["2017 S2", "2017-12-29", 4.28], ["2018 S1", "2018-06-29", 3.52], ["2018 S2", "2018-12-31", 2.38], ["2019 S1", "2019-06-28", 6.15], ["2019 S2", "2019-12-31", 10.0], ["2020 S1", "2020-06-30", 5.39], ["2020 S2", "2020-12-31", 3.59], ["2021 S1", "2021-06-30", 9.2], ["2021 S2", "2021-12-31", 7.96], ["2022 S1", "2022-06-30", 1.28], ["2022 S2", "2022-12-30", 0.62], ["2023 S1", "2023-06-30", 3.6], ["2023 S2", "2023-12-29", 5.5], ["2024 S1", "2024-06-28", 4.94], ["2024 S2", "2024-12-31", 4.83], ["2025 S1", "2025-06-30", 4.91], ["2025 S2", "2025-12-31", 4.85], ["2026 S1", "2026-06-30", 4.59], ["2026 S2", "2026-12-11", 3.55]], "FI-000000001": [["2016 S1", "2016-06-30", 2.66], ["2016 S2", "2016-12-30", 2.33], ["2017 S1", "2017-06-30", 2.53], ["2017 S2", "2017-12-29", 3.3], ["2018 S1", "2018-06-29", 4.37], ["2018 S2", "2018-12-31", 4.7], ["2019 S1", "2019-06-28", 4.94], ["2019 S2", "2019-12-31", 4.53], ["2020 S1", "2020-06-30", 3.07], ["2020 S2", "2020-12-31", 1.84], ["2021 S1", "2021-06-30", 1.13], ["2021 S2", "2021-12-31", 0.75], ["2022 S1", "2022-06-30", 0.62], ["2022 S2", "2022-12-30", 2.05], ["2023 S1", "2023-06-30", 4.72], ["2023 S2", "2023-12-29", 5.26], ["2024 S1", "2024-06-28", 3.93], ["2024 S2", "2024-12-31", 2.86], ["2025 S1", "2025-06-30", 2.32], ["2025 S2", "2025-12-31", 2.34], ["2026 S1", "2026-06-30", 2.47], ["2026 S2", "2026-12-11", 2.46]], "FI-000000002": [["2016 S1", "2016-06-30", 0.82], ["2016 S2", "2016-12-30", 1.18], ["2017 S1", "2017-06-30", 1.5], ["2017 S2", "2017-12-29", 1.56], ["2018 S1", "2018-06-29", 1.46], ["2018 S2", "2018-12-31", 1.63], ["2019 S1", "2019-06-28", 2.15], ["2019 S2", "2019-12-31", 1.97], ["2020 S1", "2020-06-30", 1.39], ["2020 S2", "2020-12-31", 1.22], ["2021 S1", "2021-06-30", 1.06], ["2021 S2", "2021-12-31", 0.84], ["2022 S1", "2022-06-30", 0.59], ["2022 S2", "2022-12-30", 0.83], ["2023 S1", "2023-06-30", 1.78], ["2023 S2", "2023-12-29", 2.76], ["2024 S1", "2024-06-28", 3.18], ["2024 S2", "2024-12-31", 3.16], ["2025 S1", "2025-06-30", 2.86], ["2025 S2", "2025-12-31", 2.57], ["2026 S1", "2026-06-30", 2.37], ["2026 S2", "2026-12-11", 2.29]], "FI-000000386": [], "FI-000000383": [["2026 S1", "2026-06-30", 15.69], ["2026 S2", "2026-12-11", 1.0]], "FI-000000162": [["2016 S1", "2016-06-30", 2.38], ["2016 S2", "2016-12-30", 1.93], ["2017 S1", "2017-06-30", 2.2], ["2017 S2", "2017-12-29", 3.16], ["2018 S1", "2018-06-29", 4.27], ["2018 S2", "2018-12-31", 4.55], ["2019 S1", "2019-06-28", 4.68], ["2019 S2", "2019-12-31", 4.2], ["2020 S1", "2020-06-30", 2.62], ["2020 S2", "2020-12-31", 1.51], ["2021 S1", "2021-06-30", 1.01], ["2021 S2", "2021-12-31", 0.7], ["2022 S1", "2022-06-30", 0.58], ["2022 S2", "2022-12-30", 1.94], ["2023 S1", "2023-06-30", 4.61], ["2023 S2", "2023-12-29", 5.19], ["2024 S1", "2024-06-28", 3.74], ["2024 S2", "2024-12-31", 2.75], ["2025 S1", "2025-06-30", 2.37], ["2025 S2", "2025-12-31", 2.4], ["2026 S1", "2026-06-30", 2.5], ["2026 S2", "2026-12-11", 2.42]], "FI-000000163": [["2016 S1", "2016-06-30", 0.8], ["2016 S2", "2016-12-30", 1.15], ["2017 S1", "2017-06-30", 1.52], ["2017 S2", "2017-12-29", 1.64], ["2018 S1", "2018-06-29", 1.54], ["2018 S2", "2018-12-31", 1.69], ["2019 S1", "2019-06-28", 2.19], ["2019 S2", "2019-12-31", 2.09], ["2020 S1", "2020-06-30", 1.33], ["2020 S2", "2020-12-31", 0.96], ["2021 S1", "2021-06-30", 0.81], ["2021 S2", "2021-12-31", 0.43], ["2022 S1", "2022-06-30", 0.21], ["2022 S2", "2022-12-30", 0.28], ["2023 S1", "2023-06-30", 0.76], ["2023 S2", "2023-12-29", 1.66], ["2024 S1", "2024-06-28", 1.97], ["2024 S2", "2024-12-31", 1.91], ["2025 S1", "2025-06-30", 2.19], ["2025 S2", "2025-12-31", 2.54], ["2026 S1", "2026-06-30", 2.7], ["2026 S2", "2026-12-11", 2.79]], "FI-000000352": [["2022 S1", "2022-06-30", -8.81], ["2022 S2", "2022-12-30", -10.56], ["2023 S1", "2023-06-30", 11.09], ["2023 S2", "2023-12-29", 13.08], ["2024 S1", "2024-06-28", 12.96], ["2024 S2", "2024-12-31", 11.75], ["2025 S1", "2025-06-30", 7.81], ["2025 S2", "2025-12-31", 9.63], ["2026 S1", "2026-06-30", 7.52], ["2026 S2", "2026-12-11", -1.79]], "FI-000000355": [["2022 S1", "2022-06-30", 0.25], ["2022 S2", "2022-12-30", 1.12], ["2023 S1", "2023-06-30", 2.56], ["2023 S2", "2023-12-29", 3.66], ["2024 S1", "2024-06-28", 4.07], ["2024 S2", "2024-12-31", 3.99], ["2025 S1", "2025-06-30", 3.66], ["2025 S2", "2025-12-31", 3.2], ["2026 S1", "2026-06-30", 2.88], ["2026 S2", "2026-12-11", 2.8]], "FI-000000351": [["2022 S1", "2022-06-30", -7.33], ["2022 S2", "2022-12-30", -6.76], ["2023 S1", "2023-06-30", 7.69], ["2023 S2", "2023-12-29", 9.11], ["2024 S1", "2024-06-28", 8.8], ["2024 S2", "2024-12-31", 7.75], ["2025 S1", "2025-06-30", 6.7], ["2025 S2", "2025-12-31", 7.55], ["2026 S1", "2026-06-30", 5.06], ["2026 S2", "2026-12-11", -0.79]], "FI-000000350": [["2022 S1", "2022-06-30", -3.82], ["2022 S2", "2022-12-30", -1.9], ["2023 S1", "2023-06-30", 2.44], ["2023 S2", "2023-12-29", 3.26], ["2024 S1", "2024-06-28", 2.6], ["2024 S2", "2024-12-31", 1.08], ["2025 S1", "2025-06-30", 4.68], ["2025 S2", "2025-12-31", 6.97], ["2026 S1", "2026-06-30", 3.53], ["2026 S2", "2026-12-11", 0.4]], "BNAREDIMFI": [["2016 S1", "2016-06-30", 6.84], ["2016 S2", "2016-12-30", 4.9], ["2017 S1", "2017-06-30", 4.58], ["2017 S2", "2017-12-29", 4.92], ["2018 S1", "2018-06-29", 6.2], ["2018 S2", "2018-12-31", 7.23], ["2019 S1", "2019-06-28", 8.21], ["2019 S2", "2019-12-31", 10.82], ["2020 S1", "2020-06-30", 9.14], ["2020 S2", "2020-12-31", 6.37], ["2021 S1", "2021-06-30", 6.77], ["2021 S2", "2021-12-31", 5.44], ["2022 S1", "2022-06-30", 1.84], ["2022 S2", "2022-12-30", 1.34], ["2023 S1", "2023-06-30", 6.45], ["2023 S2", "2023-12-29", 8.04], ["2024 S1", "2024-06-28", 6.11], ["2024 S2", "2024-12-31", 5.22], ["2025 S1", "2025-06-30", 4.1], ["2025 S2", "2025-12-31", 3.77], ["2026 S1", "2026-06-30", 3.98], ["2026 S2", "2026-12-11", 4.0]], "FI-000000011": [["2016 S1", "2016-06-30", 2.82], ["2016 S2", "2016-12-30", 3.33], ["2017 S1", "2017-06-30", 4.22], ["2017 S2", "2017-12-29", 3.95], ["2018 S1", "2018-06-29", 3.05], ["2018 S2", "2018-12-31", 2.18], ["2019 S1", "2019-06-28", 5.64], ["2019 S2", "2019-12-31", 8.65], ["2020 S1", "2020-06-30", 4.83], ["2020 S2", "2020-12-31", 3.35], ["2021 S1", "2021-06-30", 7.45], ["2021 S2", "2021-12-31", 6.33], ["2022 S1", "2022-06-30", 1.05], ["2022 S2", "2022-12-30", 0.78], ["2023 S1", "2023-06-30", 3.42], ["2023 S2", "2023-12-29", 5.13], ["2024 S1", "2024-06-28", 4.61], ["2024 S2", "2024-12-31", 4.46], ["2025 S1", "2025-06-30", 4.82], ["2025 S2", "2025-12-31", 4.61], ["2026 S1", "2026-06-30", 4.1], ["2026 S2", "2026-12-11", 3.14]], "BNASUPERcFI": [["2016 S1", "2016-06-30", 2.99], ["2016 S2", "2016-12-30", 2.55], ["2017 S1", "2017-06-30", 2.84], ["2017 S2", "2017-12-29", 3.76], ["2018 S1", "2018-06-29", 4.72], ["2018 S2", "2018-12-31", 5.0], ["2019 S1", "2019-06-28", 5.33], ["2019 S2", "2019-12-31", 4.91], ["2020 S1", "2020-06-30", 3.25], ["2020 S2", "2020-12-31", 1.92], ["2021 S1", "2021-06-30", 1.18], ["2021 S2", "2021-12-31", 0.83], ["2022 S1", "2022-06-30", 0.79], ["2022 S2", "2022-12-30", 2.23], ["2023 S1", "2023-06-30", 4.74], ["2023 S2", "2023-12-29", 5.37], ["2024 S1", "2024-06-28", 4.22], ["2024 S2", "2024-12-31", 3.04], ["2025 S1", "2025-06-30", 2.45], ["2025 S2", "2025-12-31", 2.52], ["2026 S1", "2026-06-30", 2.62], ["2026 S2", "2026-12-11", 2.62]], "FI-000000296": [["2016 S1", "2016-06-30", 1.37], ["2016 S2", "2016-12-30", 1.66], ["2017 S1", "2017-06-30", 1.94], ["2017 S2", "2017-12-29", 1.97], ["2018 S1", "2018-06-29", 1.94], ["2018 S2", "2018-12-31", 2.08], ["2019 S1", "2019-06-28", 2.52], ["2019 S2", "2019-12-31", 2.42], ["2020 S1", "2020-06-30", 1.72], ["2020 S2", "2020-12-31", 1.31], ["2021 S1", "2021-06-30", 1.14], ["2021 S2", "2021-12-31", 0.91], ["2022 S1", "2022-06-30", 0.6], ["2022 S2", "2022-12-30", 1.05], ["2023 S1", "2023-06-30", 2.21], ["2023 S2", "2023-12-29", 3.28], ["2024 S1", "2024-06-28", 3.68], ["2024 S2", "2024-12-31", 3.57], ["2025 S1", "2025-06-30", 3.25], ["2025 S2", "2025-12-31", 2.88], ["2026 S1", "2026-06-30", 2.64], ["2026 S2", "2026-12-11", 2.58]], "FI-000000334": [["2023 S1", "2023-06-30", 1.21], ["2023 S2", "2023-12-29", 36.1], ["2024 S1", "2024-06-28", 40.78], ["2024 S2", "2024-12-31", -1.8], ["2025 S1", "2025-06-30", -1.54], ["2025 S2", "2025-12-31", 5.21], ["2026 S1", "2026-06-30", 5.69], ["2026 S2", "2026-12-11", 10.54]], "FI-000000314": [["2018 S2", "2018-12-31", 8.73], ["2019 S1", "2019-06-28", -1.27], ["2019 S2", "2019-12-31", 36.37], ["2020 S1", "2020-06-30", 38.43], ["2020 S2", "2020-12-31", 7.05], ["2021 S1", "2021-06-30", 7.91], ["2021 S2", "2021-12-31", 13.02], ["2022 S1", "2022-06-30", 12.87], ["2022 S2", "2022-12-30", 11.94], ["2023 S1", "2023-06-30", 12.98], ["2023 S2", "2023-12-29", 1.8], ["2024 S1", "2024-06-28", 2.03], ["2024 S2", "2024-12-31", 12.24], ["2025 S1", "2025-06-30", 12.1], ["2025 S2", "2025-12-31", 7.25], ["2026 S1", "2026-06-30", 6.86], ["2026 S2", "2026-12-11", 5.09]], "FI-000000381": [], "FI-000000384": [["2026 S1", "2026-06-30", -45.83], ["2026 S2", "2026-12-11", -48.71]], "FI-000000277|Serie A": [["2016 S1", "2016-06-30", 3.42], ["2016 S2", "2016-12-30", 2.73], ["2017 S1", "2017-06-30", 3.02], ["2017 S2", "2017-12-29", 4.01], ["2018 S1", "2018-06-29", 4.96], ["2018 S2", "2018-12-31", 5.2], ["2019 S1", "2019-06-28", 5.18], ["2019 S2", "2019-12-31", 4.79], ["2020 S1", "2020-06-30", 3.42], ["2020 S2", "2020-12-31", 2.24], ["2021 S1", "2021-06-30", 1.35], ["2021 S2", "2021-12-31", 0.69], ["2022 S1", "2022-06-30", 0.74], ["2022 S2", "2022-12-30", 2.44], ["2023 S1", "2023-06-30", 4.83], ["2023 S2", "2023-12-29", 4.87], ["2024 S1", "2024-06-28", 3.74], ["2024 S2", "2024-12-31", 3.12], ["2025 S1", "2025-06-30", 2.73], ["2025 S2", "2025-12-31", 2.64], ["2026 S1", "2026-06-30", 2.56], ["2026 S2", "2026-12-11", 2.42]], "FI-000000277|Serie AA": [["2016 S1", "2016-06-30", 3.52], ["2016 S2", "2016-12-30", 2.83], ["2017 S1", "2017-06-30", 3.13], ["2017 S2", "2017-12-29", 4.11], ["2018 S1", "2018-06-29", 5.06], ["2018 S2", "2018-12-31", 5.31], ["2019 S1", "2019-06-28", 5.29], ["2019 S2", "2019-12-31", 4.9], ["2020 S1", "2020-06-30", 3.53], ["2020 S2", "2020-12-31", 2.35], ["2021 S1", "2021-06-30", 1.46], ["2021 S2", "2021-12-31", 0.8], ["2022 S1", "2022-06-30", 0.85], ["2022 S2", "2022-12-30", 2.55], ["2023 S1", "2023-06-30", 4.95], ["2023 S2", "2023-12-29", 4.98], ["2024 S1", "2024-06-28", 3.85], ["2024 S2", "2024-12-31", 3.23], ["2025 S1", "2025-06-30", 2.84], ["2025 S2", "2025-12-31", 2.76], ["2026 S1", "2026-06-30", 2.67], ["2026 S2", "2026-12-11", 2.54]], "FI-000000277|Serie AAA": [["2016 S1", "2016-06-30", 3.09], ["2016 S2", "2016-12-30", 2.83], ["2017 S1", "2017-06-30", 3.13], ["2017 S2", "2017-12-29", 4.11], ["2018 S1", "2018-06-29", 5.13], ["2018 S2", "2018-12-31", 5.12], ["2019 S1", "2019-06-28", 5.29], ["2023 S1", "2023-06-30", 4.62], ["2023 S2", "2023-12-29", 4.26], ["2024 S1", "2024-06-28", 3.85], ["2024 S2", "2024-12-31", 3.23], ["2025 S1", "2025-06-30", 2.84], ["2025 S2", "2025-12-31", 2.76], ["2026 S1", "2026-06-30", 2.67], ["2026 S2", "2026-12-11", 2.54]], "FI-000000277|Serie B": [["2016 S1", "2016-06-30", 3.37], ["2016 S2", "2016-12-30", 2.68], ["2017 S1", "2017-06-30", 2.97], ["2017 S2", "2017-12-29", 3.95], ["2018 S1", "2018-06-29", 4.9], ["2018 S2", "2018-12-31", 5.15], ["2019 S1", "2019-06-28", 5.13], ["2019 S2", "2019-12-31", 4.73], ["2020 S1", "2020-06-30", 3.36], ["2020 S2", "2020-12-31", 2.18], ["2021 S1", "2021-06-30", 1.29], ["2021 S2", "2021-12-31", 0.63], ["2022 S1", "2022-06-30", 0.68], ["2022 S2", "2022-12-30", 2.38], ["2023 S1", "2023-06-30", 4.77], ["2023 S2", "2023-12-29", 4.8], ["2024 S1", "2024-06-28", 3.67], ["2024 S2", "2024-12-31", 3.05], ["2025 S1", "2025-06-30", 2.67], ["2025 S2", "2025-12-31", 2.58], ["2026 S1", "2026-06-30", 2.5], ["2026 S2", "2026-12-11", 2.36]], "FI-000000278|Serie A": [["2016 S1", "2016-06-30", 1.19], ["2016 S2", "2016-12-30", 1.63], ["2017 S1", "2017-06-30", 1.9], ["2017 S2", "2017-12-29", 1.87], ["2018 S1", "2018-06-29", 1.74], ["2018 S2", "2018-12-31", 1.97], ["2019 S1", "2019-06-28", 2.39], ["2019 S2", "2019-12-31", 2.16], ["2020 S1", "2020-06-30", 1.76], ["2020 S2", "2020-12-31", 1.41], ["2021 S1", "2021-06-30", 1.22], ["2021 S2", "2021-12-31", 1.09], ["2022 S1", "2022-06-30", 0.67], ["2022 S2", "2022-12-30", 0.94], ["2023 S1", "2023-06-30", 2.19], ["2023 S2", "2023-12-29", 3.25], ["2024 S1", "2024-06-28", 3.62], ["2024 S2", "2024-12-31", 3.52], ["2025 S1", "2025-06-30", 3.28], ["2025 S2", "2025-12-31", 3.2], ["2026 S1", "2026-06-30", 3.01], ["2026 S2", "2026-12-11", 2.92]], "FI-000000278|Serie AA": [["2016 S1", "2016-06-30", 1.24], ["2016 S2", "2016-12-30", 1.68], ["2017 S1", "2017-06-30", 1.95], ["2017 S2", "2017-12-29", 1.92], ["2018 S1", "2018-06-29", 1.79], ["2018 S2", "2018-12-31", 2.02], ["2019 S1", "2019-06-28", 2.44], ["2019 S2", "2019-12-31", 2.21], ["2020 S1", "2020-06-30", 1.82], ["2020 S2", "2020-12-31", 1.47], ["2021 S1", "2021-06-30", 1.28], ["2021 S2", "2021-12-31", 1.15], ["2022 S1", "2022-06-30", 0.73], ["2022 S2", "2022-12-30", 1.0], ["2023 S1", "2023-06-30", 2.25], ["2023 S2", "2023-12-29", 3.31], ["2024 S1", "2024-06-28", 3.68], ["2024 S2", "2024-12-31", 3.59], ["2025 S1", "2025-06-30", 3.35], ["2025 S2", "2025-12-31", 3.26], ["2026 S1", "2026-06-30", 3.07], ["2026 S2", "2026-12-11", 2.98]], "FI-000000278|Serie AAA": [["2016 S1", "2016-06-30", 1.24], ["2016 S2", "2016-12-30", 1.68], ["2017 S1", "2017-06-30", 1.95], ["2017 S2", "2017-12-29", 1.92], ["2018 S1", "2018-06-29", 1.79], ["2018 S2", "2018-12-31", 2.02], ["2019 S1", "2019-06-28", 2.44], ["2019 S2", "2019-12-31", 2.21], ["2020 S1", "2020-06-30", 1.82], ["2020 S2", "2020-12-31", 1.47], ["2021 S1", "2021-06-30", 1.28], ["2021 S2", "2021-12-31", 1.15], ["2022 S1", "2022-06-30", 0.73], ["2022 S2", "2022-12-30", 1.0], ["2023 S1", "2023-06-30", 2.25], ["2023 S2", "2023-12-29", 3.31], ["2024 S1", "2024-06-28", 3.68], ["2024 S2", "2024-12-31", 3.59], ["2025 S1", "2025-06-30", 3.35], ["2025 S2", "2025-12-31", 3.26], ["2026 S1", "2026-06-30", 3.07], ["2026 S2", "2026-12-11", 2.98]], "FI-000000278|Serie B": [["2016 S1", "2016-06-30", 1.14], ["2016 S2", "2016-12-30", 1.58], ["2017 S1", "2017-06-30", 1.85], ["2017 S2", "2017-12-29", 1.82], ["2018 S1", "2018-06-29", 1.69], ["2018 S2", "2018-12-31", 1.92], ["2019 S1", "2019-06-28", 2.34], ["2019 S2", "2019-12-31", 2.1], ["2020 S1", "2020-06-30", 1.69], ["2020 S2", "2020-12-31", 1.35], ["2021 S1", "2021-06-30", 1.16], ["2021 S2", "2021-12-31", 1.03], ["2022 S1", "2022-06-30", 0.61], ["2022 S2", "2022-12-30", 0.88], ["2023 S1", "2023-06-30", 2.13], ["2023 S2", "2023-12-29", 3.19], ["2024 S1", "2024-06-28", 3.56], ["2024 S2", "2024-12-31", 3.46], ["2025 S1", "2025-06-30", 3.22], ["2025 S2", "2025-12-31", 3.14], ["2026 S1", "2026-06-30", 2.95], ["2026 S2", "2026-12-11", 2.86]], "FI-000000145|Serie A": [["2016 S1", "2016-06-30", -0.5], ["2016 S2", "2016-12-30", 7.87], ["2017 S1", "2017-06-30", 15.23], ["2017 S2", "2017-12-29", 15.4], ["2018 S1", "2018-06-29", 9.73], ["2018 S2", "2018-12-31", -13.23], ["2019 S1", "2019-06-28", -1.19], ["2019 S2", "2019-12-31", 23.01], ["2020 S1", "2020-06-30", -4.19], ["2020 S2", "2020-12-31", 5.68], ["2021 S1", "2021-06-30", 34.26], ["2021 S2", "2021-12-31", 18.56], ["2022 S1", "2022-06-30", -14.06], ["2022 S2", "2022-12-30", -16.42], ["2023 S1", "2023-06-30", 9.98], ["2023 S2", "2023-12-29", 13.34], ["2024 S1", "2024-06-28", 9.59], ["2024 S2", "2024-12-31", 4.35], ["2025 S1", "2025-06-30", 0.85], ["2025 S2", "2025-12-31", 13.68], ["2026 S1", "2026-06-30", 14.94], ["2026 S2", "2026-12-11", -4.56]], "FI-000000145|Serie AA": [["2016 S1", "2016-06-30", -0.25], ["2018 S1", "2018-06-29", -9.02], ["2021 S2", "2021-12-31", 5.78], ["2023 S1", "2023-06-30", 52.13], ["2023 S2", "2023-12-29", 55.81], ["2024 S1", "2024-06-28", 19.7], ["2024 S2", "2024-12-31", 4.61], ["2025 S1", "2025-06-30", 1.1], ["2025 S2", "2025-12-31", 13.97], ["2026 S1", "2026-06-30", 15.23], ["2026 S2", "2026-12-11", -4.32]], "FI-000000145|Serie B": [["2016 S1", "2016-06-30", -0.74], ["2016 S2", "2016-12-30", 7.6], ["2017 S1", "2017-06-30", 14.94], ["2017 S2", "2017-12-29", 15.11], ["2018 S1", "2018-06-29", 9.45], ["2018 S2", "2018-12-31", -13.44], ["2019 S1", "2019-06-28", -1.44], ["2019 S2", "2019-12-31", 22.71], ["2020 S1", "2020-06-30", -4.43], ["2020 S2", "2020-12-31", 5.42], ["2021 S1", "2021-06-30", 33.92], ["2021 S2", "2021-12-31", 18.26], ["2022 S1", "2022-06-30", -14.28], ["2022 S2", "2022-12-30", -16.63], ["2023 S1", "2023-06-30", 9.7], ["2023 S2", "2023-12-29", 13.06], ["2024 S1", "2024-06-28", 9.32], ["2024 S2", "2024-12-31", 4.09], ["2025 S1", "2025-06-30", 0.6], ["2025 S2", "2025-12-31", 13.4], ["2026 S1", "2026-06-30", 14.66], ["2026 S2", "2026-12-11", -4.8]], "FI-000000146|Serie A": [["2016 S1", "2016-06-30", -8.22], ["2016 S2", "2016-12-30", 5.14], ["2017 S1", "2017-06-30", 17.93], ["2017 S2", "2017-12-29", 22.77], ["2018 S1", "2018-06-29", 12.15], ["2018 S2", "2018-12-31", -18.66], ["2019 S1", "2019-06-28", -6.63], ["2019 S2", "2019-12-31", 19.54], ["2020 S1", "2020-06-30", -5.69], ["2020 S2", "2020-12-31", 6.22], ["2021 S1", "2021-06-30", 31.72], ["2021 S2", "2021-12-31", 14.28], ["2022 S1", "2022-06-30", -16.27], ["2022 S2", "2022-12-30", -16.87], ["2023 S1", "2023-06-30", 8.74], ["2023 S2", "2023-12-29", 11.83], ["2024 S1", "2024-06-28", 6.85], ["2024 S2", "2024-12-31", 1.28], ["2025 S1", "2025-06-30", 3.65], ["2025 S2", "2025-12-31", 18.65], ["2026 S1", "2026-06-30", 14.51], ["2026 S2", "2026-12-11", 5.56]], "FI-000000146|Serie B": [["2016 S1", "2016-06-30", -8.45], ["2016 S2", "2016-12-30", 4.88], ["2017 S1", "2017-06-30", 17.64], ["2017 S2", "2017-12-29", 22.46], ["2018 S1", "2018-06-29", 11.87], ["2018 S2", "2018-12-31", -18.87], ["2019 S1", "2019-06-28", -6.87], ["2019 S2", "2019-12-31", 19.24], ["2020 S1", "2020-06-30", -5.93], ["2020 S2", "2020-12-31", 5.95], ["2021 S1", "2021-06-30", 31.39], ["2021 S2", "2021-12-31", 14.0], ["2022 S1", "2022-06-30", -16.48], ["2022 S2", "2022-12-30", -17.07], ["2023 S1", "2023-06-30", 8.47], ["2023 S2", "2023-12-29", 11.55], ["2024 S1", "2024-06-28", 6.58], ["2024 S2", "2024-12-31", 1.03], ["2025 S1", "2025-06-30", 3.39], ["2025 S2", "2025-12-31", 18.36], ["2026 S1", "2026-06-30", 14.22], ["2026 S2", "2026-12-11", 5.29]], "FI-000000147|Serie A": [["2016 S1", "2016-06-30", 3.65], ["2016 S2", "2016-12-30", 1.16], ["2017 S1", "2017-06-30", -2.11], ["2017 S2", "2017-12-29", 1.09], ["2018 S1", "2018-06-29", -2.08], ["2018 S2", "2018-12-31", -2.15], ["2019 S1", "2019-06-28", 3.33], ["2019 S2", "2019-12-31", 5.39], ["2020 S1", "2020-06-30", 5.25], ["2020 S2", "2020-12-31", 5.71], ["2021 S1", "2021-06-30", 0.99], ["2021 S2", "2021-12-31", -0.97], ["2022 S1", "2022-06-30", -9.56], ["2022 S2", "2022-12-30", -10.13], ["2023 S1", "2023-06-30", -0.28], ["2023 S2", "2023-12-29", 3.07], ["2024 S1", "2024-06-28", 2.55], ["2024 S2", "2024-12-31", 1.01], ["2025 S1", "2025-06-30", 3.49], ["2025 S2", "2025-12-31", 5.08], ["2026 S1", "2026-06-30", 3.5], ["2026 S2", "2026-12-11", -1.53]], "FI-000000147|Serie B": [["2016 S1", "2016-06-30", 3.39], ["2016 S2", "2016-12-30", 0.91], ["2017 S1", "2017-06-30", -2.36], ["2017 S2", "2017-12-29", 0.84], ["2018 S1", "2018-06-29", -2.32], ["2018 S2", "2018-12-31", -2.4], ["2019 S1", "2019-06-28", 3.08], ["2019 S2", "2019-12-31", 5.13], ["2020 S1", "2020-06-30", 4.99], ["2020 S2", "2020-12-31", 5.44], ["2021 S1", "2021-06-30", 0.73], ["2021 S2", "2021-12-31", -1.22], ["2022 S1", "2022-06-30", -9.78], ["2022 S2", "2022-12-30", -10.36], ["2023 S1", "2023-06-30", -0.53], ["2023 S2", "2023-12-29", 2.81], ["2024 S1", "2024-06-28", 2.29], ["2024 S2", "2024-12-31", 0.76], ["2025 S1", "2025-06-30", 3.23], ["2025 S2", "2025-12-31", 4.81], ["2026 S1", "2026-06-30", 3.24], ["2026 S2", "2026-12-11", -1.77]], "FI-000000388": [], "FI-000000368": [["2024 S1", "2024-06-28", 4.98], ["2024 S2", "2024-12-31", 4.19], ["2025 S1", "2025-06-30", 3.63], ["2025 S2", "2025-12-31", 3.33], ["2026 S1", "2026-06-30", 3.09], ["2026 S2", "2026-12-11", 2.92]], "FI-000000367": [["2024 S1", "2024-06-28", 4.44], ["2024 S2", "2024-12-31", 4.44], ["2025 S1", "2025-06-30", 4.07], ["2025 S2", "2025-12-31", 3.66], ["2026 S1", "2026-06-30", 3.32], ["2026 S2", "2026-12-11", 3.21]], "FI-000000382": [["2026 S1", "2026-06-30", 10.62], ["2026 S2", "2026-12-11", 0.73]], "GIBRALINMOB$FI": [["2016 S1", "2016-06-30", 7.54], ["2016 S2", "2016-12-30", 6.58], ["2017 S1", "2017-06-30", 7.29], ["2017 S2", "2017-12-29", 7.38], ["2018 S1", "2018-06-29", 6.74], ["2018 S2", "2018-12-31", 6.45], ["2019 S1", "2019-06-28", 4.84], ["2019 S2", "2019-12-31", 5.19], ["2020 S1", "2020-06-30", 6.27], ["2020 S2", "2020-12-31", 5.07], ["2021 S1", "2021-06-30", 5.62], ["2021 S2", "2021-12-31", 5.83], ["2022 S1", "2022-06-30", 3.48], ["2022 S2", "2022-12-30", 3.26], ["2023 S1", "2023-06-30", 1.55], ["2023 S2", "2023-12-29", 0.03], ["2024 S1", "2024-06-28", 1.1], ["2024 S2", "2024-12-31", 3.56], ["2025 S1", "2025-06-30", 3.57], ["2025 S2", "2025-12-31", 1.59], ["2026 S1", "2026-06-30", 2.1], ["2026 S2", "2026-12-11", 1.29]], "FI-000000086": [["2016 S1", "2016-06-30", 7.79], ["2016 S2", "2016-12-30", 5.34], ["2017 S1", "2017-06-30", 5.07], ["2017 S2", "2017-12-29", 4.99], ["2018 S1", "2018-06-29", 7.0], ["2018 S2", "2018-12-31", 6.59], ["2019 S1", "2019-06-28", 3.04], ["2019 S2", "2019-12-31", 1.16], ["2020 S1", "2020-06-30", 2.45], ["2020 S2", "2020-12-31", 3.24], ["2021 S1", "2021-06-30", 5.36], ["2021 S2", "2021-12-31", 6.25], ["2022 S1", "2022-06-30", 3.73], ["2022 S2", "2022-12-30", 2.68], ["2023 S1", "2023-06-30", 1.26], ["2023 S2", "2023-12-29", 0.17], ["2024 S1", "2024-06-28", -1.2], ["2024 S2", "2024-12-31", 0.4], ["2025 S1", "2025-06-30", 3.03], ["2025 S2", "2025-12-31", 3.04], ["2026 S1", "2026-06-30", 1.88], ["2026 S2", "2026-12-11", 1.16]], "BNAINMOFIO1FI": [["2016 S1", "2016-06-30", 5.31], ["2016 S2", "2016-12-30", 6.47], ["2017 S1", "2017-06-30", 6.37], ["2017 S2", "2017-12-29", 9.05], ["2018 S1", "2018-06-29", 9.26], ["2018 S2", "2018-12-31", 5.47], ["2019 S1", "2019-06-28", 4.32], ["2019 S2", "2019-12-31", 6.16], ["2020 S1", "2020-06-30", 5.35], ["2020 S2", "2020-12-31", 1.87], ["2021 S1", "2021-06-30", 5.86], ["2021 S2", "2021-12-31", 7.62], ["2022 S1", "2022-06-30", 5.36], ["2022 S2", "2022-12-30", 6.73], ["2023 S1", "2023-06-30", 4.13], ["2023 S2", "2023-12-29", 5.3], ["2024 S1", "2024-06-28", 7.98], ["2024 S2", "2024-12-31", 7.0], ["2025 S1", "2025-06-30", 5.74], ["2025 S2", "2025-12-31", 5.54], ["2026 S1", "2026-06-30", 5.42], ["2026 S2", "2026-12-11", 4.78]], "FI-000000387": [], "FI-000000349": [["2020 S2", "2020-12-31", -2.98], ["2021 S1", "2021-06-30", -2.97], ["2021 S2", "2021-12-31", -3.03], ["2022 S1", "2022-06-30", 17.49], ["2022 S2", "2022-12-30", 17.37], ["2023 S1", "2023-06-30", -4.31], ["2023 S2", "2023-12-29", 1.43], ["2024 S1", "2024-06-28", 11.25], ["2024 S2", "2024-12-31", 68.09], ["2025 S1", "2025-06-30", 60.15], ["2025 S2", "2025-12-31", 10.34], ["2026 S1", "2026-06-30", 12.46], ["2026 S2", "2026-12-11", 10.84]], "FI-000000133": [["2016 S1", "2016-06-30", 6.08], ["2016 S2", "2016-12-30", 2.39], ["2017 S1", "2017-06-30", 3.25], ["2017 S2", "2017-12-29", 5.91], ["2018 S1", "2018-06-29", 7.52], ["2018 S2", "2018-12-31", 11.05], ["2019 S1", "2019-06-28", 10.21], ["2019 S2", "2019-12-31", 6.81], ["2020 S1", "2020-06-30", 6.57], ["2020 S2", "2020-12-31", 6.18], ["2021 S1", "2021-06-30", 5.89], ["2021 S2", "2021-12-31", 4.98], ["2022 S1", "2022-06-30", 4.29], ["2022 S2", "2022-12-30", 1.88], ["2023 S1", "2023-06-30", 0.73], ["2023 S2", "2023-12-29", 1.32], ["2024 S1", "2024-06-28", 2.29], ["2024 S2", "2024-12-31", 3.88], ["2025 S1", "2025-06-30", 4.22], ["2025 S2", "2025-12-31", 5.4], ["2026 S1", "2026-06-30", 6.03], ["2026 S2", "2026-12-11", 6.2]], "BACLACcFI": [["2016 S1", "2016-06-30", 3.42], ["2016 S2", "2016-12-30", 3.01], ["2017 S1", "2017-06-30", 3.34], ["2017 S2", "2017-12-29", 3.73], ["2018 S1", "2018-06-29", 4.47], ["2018 S2", "2018-12-31", 4.81], ["2019 S1", "2019-06-28", 4.88], ["2019 S2", "2019-12-31", 4.54], ["2020 S1", "2020-06-30", 3.0], ["2020 S2", "2020-12-31", 1.77], ["2021 S1", "2021-06-30", 1.27], ["2021 S2", "2021-12-31", 0.84], ["2022 S1", "2022-06-30", 0.74], ["2022 S2", "2022-12-30", 1.82], ["2023 S1", "2023-06-30", 4.42], ["2023 S2", "2023-12-29", 5.5], ["2024 S1", "2024-06-28", 4.33], ["2024 S2", "2024-12-31", 3.34], ["2025 S1", "2025-06-30", 2.8], ["2025 S2", "2025-12-31", 2.57], ["2026 S1", "2026-06-30", 2.46], ["2026 S2", "2026-12-11", 2.49]], "BACLAD$FI": [["2016 S1", "2016-06-30", 1.38], ["2016 S2", "2016-12-30", 1.81], ["2017 S1", "2017-06-30", 2.05], ["2017 S2", "2017-12-29", 2.11], ["2018 S1", "2018-06-29", 2.03], ["2018 S2", "2018-12-31", 2.08], ["2019 S1", "2019-06-28", 2.42], ["2019 S2", "2019-12-31", 2.31], ["2020 S1", "2020-06-30", 1.59], ["2020 S2", "2020-12-31", 1.24], ["2021 S1", "2021-06-30", 1.19], ["2021 S2", "2021-12-31", 0.96], ["2022 S1", "2022-06-30", 0.69], ["2022 S2", "2022-12-30", 0.97], ["2023 S1", "2023-06-30", 2.12], ["2023 S2", "2023-12-29", 3.15], ["2024 S1", "2024-06-28", 3.37], ["2024 S2", "2024-12-31", 3.44], ["2025 S1", "2025-06-30", 3.36], ["2025 S2", "2025-12-31", 3.11], ["2026 S1", "2026-06-30", 2.98], ["2026 S2", "2026-12-11", 2.92]], "BACREDILASC¢FI": [["2021 S1", "2021-06-30", 0.52], ["2021 S2", "2021-12-31", 0.35], ["2022 S1", "2022-06-30", 0.34], ["2022 S2", "2022-12-30", 1.8], ["2023 S1", "2023-06-30", 4.56], ["2023 S2", "2023-12-29", 5.18], ["2024 S1", "2024-06-28", 4.03], ["2024 S2", "2024-12-31", 3.2], ["2025 S1", "2025-06-30", 2.58], ["2025 S2", "2025-12-31", 2.36], ["2026 S1", "2026-06-30", 2.39], ["2026 S2", "2026-12-11", 2.42]], "BANCREDILASD$FI": [["2016 S1", "2016-06-30", 1.14], ["2016 S2", "2016-12-30", 1.68], ["2017 S1", "2017-06-30", 1.91], ["2017 S2", "2017-12-29", 1.91], ["2018 S1", "2018-06-29", 1.84], ["2018 S2", "2018-12-31", 1.87], ["2019 S1", "2019-06-28", 2.17], ["2019 S2", "2019-12-31", 2.09], ["2020 S1", "2020-06-30", 1.34], ["2020 S2", "2020-12-31", 0.8], ["2021 S1", "2021-06-30", 0.67], ["2021 S2", "2021-12-31", 0.56], ["2022 S1", "2022-06-30", 0.46], ["2022 S2", "2022-12-30", 0.74], ["2023 S1", "2023-06-30", 1.82], ["2023 S2", "2023-12-29", 2.89], ["2024 S1", "2024-06-28", 3.13], ["2024 S2", "2024-12-31", 3.01], ["2025 S1", "2025-06-30", 2.9], ["2025 S2", "2025-12-31", 2.77], ["2026 S1", "2026-06-30", 2.6], ["2026 S2", "2026-12-11", 2.43]], "FI-000000226": [["2016 S1", "2016-06-30", 9.07], ["2016 S2", "2016-12-30", 6.16], ["2017 S1", "2017-06-30", 4.62], ["2017 S2", "2017-12-29", 4.11], ["2018 S1", "2018-06-29", 5.39], ["2018 S2", "2018-12-31", 6.73], ["2019 S1", "2019-06-28", 6.94], ["2019 S2", "2019-12-31", 7.89], ["2020 S1", "2020-06-30", 7.21], ["2020 S2", "2020-12-31", 6.58], ["2021 S1", "2021-06-30", 6.8], ["2021 S2", "2021-12-31", 5.09], ["2022 S1", "2022-06-30", 2.05], ["2022 S2", "2022-12-30", 0.44], ["2023 S1", "2023-06-30", 4.64], ["2023 S2", "2023-12-29", 8.3], ["2024 S1", "2024-06-28", 8.17], ["2024 S2", "2024-12-31", 6.62], ["2025 S1", "2025-06-30", 4.06], ["2025 S2", "2025-12-31", 3.65], ["2026 S1", "2026-06-30", 3.83], ["2026 S2", "2026-12-11", 3.46]], "FI-000000311": [["2016 S1", "2016-06-30", 2.17], ["2016 S2", "2016-12-30", 4.11], ["2017 S1", "2017-06-30", 3.85], ["2017 S2", "2017-12-29", 3.52], ["2018 S1", "2018-06-29", 2.34], ["2018 S2", "2018-12-31", -0.11], ["2019 S1", "2019-06-28", 4.72], ["2019 S2", "2019-12-31", 11.01], ["2020 S1", "2020-06-30", 3.93], ["2020 S2", "2020-12-31", 2.11], ["2021 S1", "2021-06-30", 7.7], ["2021 S2", "2021-12-31", 6.14], ["2022 S1", "2022-06-30", 1.53], ["2022 S2", "2022-12-30", 1.24], ["2023 S1", "2023-06-30", 2.96], ["2023 S2", "2023-12-29", 3.86], ["2024 S1", "2024-06-28", 4.17], ["2024 S2", "2024-12-31", 4.52], ["2025 S1", "2025-06-30", 4.73], ["2025 S2", "2025-12-31", 5.34], ["2026 S1", "2026-06-30", 4.89], ["2026 S2", "2026-12-11", 3.09]], "FI-000000057": [["2016 S1", "2016-06-30", 3.97], ["2016 S2", "2016-12-30", 7.53], ["2017 S1", "2017-06-30", 3.99], ["2017 S2", "2017-12-29", 9.63], ["2018 S1", "2018-06-29", 1.33], ["2018 S2", "2018-12-31", -0.98], ["2019 S1", "2019-06-28", 6.56], ["2019 S2", "2019-12-31", 8.46], ["2020 S1", "2020-06-30", 4.2], ["2020 S2", "2020-12-31", 3.78], ["2021 S1", "2021-06-30", 3.67], ["2021 S2", "2021-12-31", 4.55], ["2022 S1", "2022-06-30", 4.64], ["2022 S2", "2022-12-30", 3.81], ["2023 S1", "2023-06-30", 3.81], ["2023 S2", "2023-12-29", 3.89], ["2024 S1", "2024-06-28", 3.94], ["2024 S2", "2024-12-31", 3.9], ["2025 S1", "2025-06-30", 3.94], ["2025 S2", "2025-12-31", 4.0], ["2026 S1", "2026-06-30", 4.04], ["2026 S2", "2026-12-11", 4.27]], "FI-000000131": [["2016 S1", "2016-06-30", -60.55], ["2019 S2", "2019-12-31", -61.9], ["2020 S1", "2020-06-30", -61.9], ["2022 S1", "2022-06-30", -3.63], ["2022 S2", "2022-12-30", -3.63], ["2024 S2", "2024-12-31", 5.45], ["2025 S1", "2025-06-30", 5.45], ["2025 S2", "2025-08-19", 5.45]], "FI-000000380": [["2026 S1", "2026-06-30", 18.32], ["2026 S2", "2026-12-11", 19.21]], "FI-000000056": [["2016 S1", "2016-06-30", 9.64], ["2016 S2", "2016-12-30", 4.87], ["2017 S1", "2017-06-30", 3.68], ["2017 S2", "2017-12-29", 1.27], ["2018 S1", "2018-06-29", 2.79], ["2018 S2", "2018-12-31", 3.72], ["2019 S1", "2019-06-28", 7.95], ["2019 S2", "2019-12-31", 18.07], ["2020 S1", "2020-06-30", 7.84], ["2020 S2", "2020-12-31", 8.45], ["2021 S1", "2021-06-30", 7.68], ["2021 S2", "2021-12-31", 7.44], ["2022 S1", "2022-06-30", 7.19], ["2022 S2", "2022-12-30", 6.94], ["2023 S1", "2023-06-30", 6.89], ["2023 S2", "2023-12-29", 7.41], ["2024 S1", "2024-06-28", 7.34], ["2024 S2", "2024-12-31", 6.69], ["2025 S1", "2025-06-30", 6.57], ["2025 S2", "2025-12-31", 6.5], ["2026 S1", "2026-06-30", 6.49], ["2026 S2", "2026-12-11", 6.44]], "FI-000000040": [["2016 S1", "2016-06-30", 1.19], ["2016 S2", "2016-12-30", 4.91], ["2017 S1", "2017-06-30", 5.97], ["2017 S2", "2017-12-29", 6.02], ["2018 S1", "2018-06-29", -0.89], ["2018 S2", "2018-12-31", -6.17], ["2019 S1", "2019-06-28", 4.33], ["2019 S2", "2019-12-31", 16.0], ["2020 S1", "2020-06-30", 4.02], ["2020 S2", "2020-12-31", 5.08], ["2021 S1", "2021-06-30", 4.55], ["2021 S2", "2021-12-31", 4.79], ["2022 S1", "2022-06-30", 4.94], ["2022 S2", "2022-12-30", 4.91], ["2023 S1", "2023-06-30", 4.68], ["2023 S2", "2023-12-29", 5.71], ["2024 S1", "2024-06-28", 5.95], ["2024 S2", "2024-12-31", 5.01], ["2025 S1", "2025-06-30", 5.07], ["2025 S2", "2025-12-31", 5.28], ["2026 S1", "2026-06-30", 5.26], ["2026 S2", "2026-12-11", 4.9]], "FI-000000366": [["2024 S1", "2024-06-28", 5.36], ["2024 S2", "2024-12-31", 4.11], ["2025 S1", "2025-06-30", 7.41], ["2025 S2", "2025-12-31", 10.73], ["2026 S1", "2026-06-30", 9.78], ["2026 S2", "2026-12-11", -0.11]], "FI-000000389": [], "FI-000000323": [["2017 S2", "2017-12-29", 12.52], ["2018 S1", "2018-06-29", 2.14], ["2018 S2", "2018-12-31", -9.72], ["2019 S1", "2019-06-28", 3.1], ["2019 S2", "2019-12-31", 14.81], ["2020 S1", "2020-06-30", 2.63], ["2020 S2", "2020-12-31", 14.85], ["2021 S1", "2021-06-30", 25.85], ["2021 S2", "2021-12-31", 8.38], ["2022 S1", "2022-06-30", -18.16], ["2022 S2", "2022-12-30", -17.77], ["2023 S1", "2023-06-30", 7.18], ["2023 S2", "2023-12-29", 12.91], ["2024 S1", "2024-06-28", 12.19], ["2024 S2", "2024-12-31", 10.65], ["2025 S1", "2025-06-30", 7.35], ["2025 S2", "2025-12-31", 9.82], ["2026 S1", "2026-06-30", 10.85], ["2026 S2", "2026-12-11", 0.46]], "FI-000000015": [["2016 S1", "2016-06-30", 7.17], ["2016 S2", "2016-12-30", 7.35], ["2017 S1", "2017-06-30", 7.91], ["2017 S2", "2017-12-29", 7.47], ["2018 S1", "2018-06-29", 7.06], ["2018 S2", "2018-12-31", 7.06], ["2019 S1", "2019-06-28", 7.86], ["2019 S2", "2019-12-31", 7.66], ["2020 S1", "2020-06-30", 5.41], ["2020 S2", "2020-12-31", 4.56], ["2021 S1", "2021-06-30", 5.91], ["2021 S2", "2021-12-31", 5.88], ["2022 S1", "2022-06-30", 4.59], ["2022 S2", "2022-12-30", 4.8], ["2023 S1", "2023-06-30", 4.6], ["2023 S2", "2023-12-29", 4.42], ["2024 S1", "2024-06-28", 2.04], ["2024 S2", "2024-12-31", 1.03], ["2025 S1", "2025-06-30", 3.37], ["2025 S2", "2025-12-31", 4.03], ["2026 S1", "2026-06-30", 4.19], ["2026 S2", "2026-12-11", 2.26]], "FI-000000092": [["2016 S1", "2016-06-30", 8.3], ["2016 S2", "2016-12-30", 13.67], ["2017 S1", "2017-06-30", 9.58], ["2017 S2", "2017-12-29", 9.32], ["2018 S1", "2018-06-29", -0.16], ["2018 S2", "2018-12-31", -5.38], ["2019 S1", "2019-06-28", 5.76], ["2019 S2", "2019-12-31", 18.11], ["2020 S1", "2020-06-30", 4.5], ["2020 S2", "2020-12-31", 5.92], ["2021 S1", "2021-06-30", 5.57], ["2021 S2", "2021-12-31", 5.42], ["2022 S1", "2022-06-30", 5.18], ["2022 S2", "2022-12-30", 5.01], ["2023 S1", "2023-06-30", 4.69], ["2023 S2", "2023-12-29", 5.82], ["2024 S1", "2024-06-28", 5.97], ["2024 S2", "2024-12-31", 4.82], ["2025 S1", "2025-06-30", 4.9], ["2025 S2", "2025-12-31", 4.96], ["2026 S1", "2026-06-30", 4.99], ["2026 S2", "2026-12-11", 4.91]], "MULPREMIUM$FI": [["2016 S1", "2016-06-30", 1.24], ["2016 S2", "2016-12-30", 1.58], ["2017 S1", "2017-06-30", 1.71], ["2017 S2", "2017-12-29", 1.66], ["2018 S1", "2018-06-29", 1.75], ["2018 S2", "2018-12-31", 1.97], ["2019 S1", "2019-06-28", 2.43], ["2019 S2", "2019-12-31", 2.48], ["2020 S1", "2020-06-30", 1.87], ["2020 S2", "2020-12-31", 1.37], ["2021 S1", "2021-06-30", 1.22], ["2021 S2", "2021-12-31", 1.27], ["2022 S1", "2022-06-30", 1.15], ["2022 S2", "2022-12-30", 1.17], ["2023 S1", "2023-06-30", 2.11], ["2023 S2", "2023-12-29", 3.43], ["2024 S1", "2024-06-28", 3.99], ["2024 S2", "2024-12-31", 3.92], ["2025 S1", "2025-06-30", 3.58], ["2025 S2", "2025-12-31", 3.28], ["2026 S1", "2026-06-30", 3.03], ["2026 S2", "2026-12-11", 2.91]], "MULSUMAcFI": [["2016 S1", "2016-06-30", 3.27], ["2016 S2", "2016-12-30", 2.81], ["2017 S1", "2017-06-30", 2.83], ["2017 S2", "2017-12-29", 3.1], ["2018 S1", "2018-06-29", 3.39], ["2018 S2", "2018-12-31", 3.68], ["2019 S1", "2019-06-28", 4.14], ["2019 S2", "2019-12-31", 4.0], ["2020 S1", "2020-06-30", 2.91], ["2020 S2", "2020-12-31", 1.89], ["2021 S1", "2021-06-30", 1.3], ["2021 S2", "2021-12-31", 0.94], ["2022 S1", "2022-06-30", 0.71], ["2022 S2", "2022-12-30", 1.42], ["2023 S1", "2023-06-30", 4.05], ["2023 S2", "2023-12-29", 5.34], ["2024 S1", "2024-06-28", 4.13], ["2024 S2", "2024-12-31", 3.16], ["2025 S1", "2025-06-30", 2.75], ["2025 S2", "2025-12-31", 2.69], ["2026 S1", "2026-06-30", 2.61], ["2026 S2", "2026-12-11", 2.58]], "FI-000000357": [["2022 S2", "2022-12-30", 3.74], ["2023 S1", "2023-06-30", 6.2], ["2023 S2", "2023-12-29", 5.86], ["2024 S1", "2024-06-28", 4.4], ["2024 S2", "2024-12-31", 3.35], ["2025 S1", "2025-06-30", 2.59], ["2025 S2", "2025-12-31", 2.18], ["2026 S1", "2026-06-30", 1.82], ["2026 S2", "2026-12-11", 1.36]], "FI-000000356": [["2022 S2", "2022-12-30", 0.45], ["2023 S1", "2023-06-30", 1.32], ["2023 S2", "2023-12-29", 1.68], ["2024 S1", "2024-06-28", 1.24], ["2024 S2", "2024-12-31", 1.14], ["2025 S1", "2025-06-30", 1.29], ["2025 S2", "2025-12-31", 1.51], ["2026 S1", "2026-06-30", 1.32], ["2026 S2", "2026-12-11", 0.86]], "FI-000000374": [["2025 S1", "2025-06-30", 4.07], ["2025 S2", "2025-12-31", 4.02], ["2026 S1", "2026-06-30", 4.32], ["2026 S2", "2026-12-11", 4.37]], "FI-000000375": [["2025 S1", "2025-06-30", 3.82], ["2025 S2", "2025-12-31", 4.05], ["2026 S1", "2026-06-30", 3.62], ["2026 S2", "2026-12-11", 3.09]], "FI-000000061": [["2016 S1", "2016-06-30", 3.94], ["2016 S2", "2016-12-30", 2.11], ["2017 S1", "2017-06-30", 1.53], ["2017 S2", "2017-12-29", 2.17], ["2018 S1", "2018-06-29", 0.85], ["2018 S2", "2018-12-31", 4.47], ["2019 S1", "2019-06-28", 5.34], ["2019 S2", "2019-12-31", -4.94], ["2020 S1", "2020-06-30", -2.79], ["2020 S2", "2020-12-31", 1.15], ["2021 S1", "2021-06-30", 1.22], ["2021 S2", "2021-12-31", 12.34], ["2022 S1", "2022-06-30", 9.4], ["2022 S2", "2022-12-30", -3.48], ["2023 S1", "2023-06-30", -1.62], ["2023 S2", "2023-12-29", 2.29], ["2024 S1", "2024-06-28", 0.89], ["2024 S2", "2024-12-31", 2.37], ["2025 S1", "2025-06-30", 2.99], ["2025 S2", "2025-12-31", 3.13], ["2026 S1", "2026-06-30", 1.02], ["2026 S2", "2026-12-11", 0.9]], "FI-000000240": [["2016 S1", "2016-06-30", 9.48], ["2016 S2", "2016-12-30", 7.24], ["2017 S1", "2017-06-30", 6.8], ["2017 S2", "2017-12-29", 8.04], ["2018 S1", "2018-06-29", 6.17], ["2018 S2", "2018-12-31", 4.68], ["2019 S1", "2019-06-28", 5.51], ["2019 S2", "2019-12-31", 2.22], ["2020 S1", "2020-06-30", 0.55], ["2020 S2", "2020-12-31", -1.55], ["2021 S1", "2021-06-30", -0.24], ["2021 S2", "2021-12-31", 4.73], ["2022 S1", "2022-06-30", 4.14], ["2022 S2", "2022-12-30", 2.71], ["2023 S1", "2023-06-30", 2.34], ["2023 S2", "2023-12-29", 2.66], ["2024 S1", "2024-06-28", 5.62], ["2024 S2", "2024-12-31", 6.52], ["2025 S1", "2025-06-30", 3.48], ["2025 S2", "2025-12-31", 2.77], ["2026 S1", "2026-06-30", 3.06], ["2026 S2", "2026-12-11", 4.66]], "FI-000000182": [["2016 S1", "2016-06-30", 3.59], ["2016 S2", "2016-12-30", 3.21], ["2017 S1", "2017-06-30", 3.54], ["2017 S2", "2017-12-29", 4.22], ["2018 S1", "2018-06-29", 5.13], ["2018 S2", "2018-12-31", 5.58], ["2019 S1", "2019-06-28", 5.75], ["2019 S2", "2019-12-31", 5.26], ["2020 S1", "2020-06-30", 3.82], ["2020 S2", "2020-12-31", 2.58], ["2021 S1", "2021-06-30", 1.67], ["2021 S2", "2021-12-31", 0.96], ["2022 S1", "2022-06-30", 0.83], ["2022 S2", "2022-12-30", 2.74], ["2023 S1", "2023-06-30", 5.37], ["2023 S2", "2023-12-29", 5.33], ["2024 S1", "2024-06-28", 3.91], ["2024 S2", "2024-12-31", 3.1], ["2025 S1", "2025-06-30", 2.56], ["2025 S2", "2025-12-31", 2.31], ["2026 S1", "2026-06-30", 2.26], ["2026 S2", "2026-12-11", 2.36]], "FI-000000183": [["2016 S1", "2016-06-30", 1.65], ["2016 S2", "2016-12-30", 1.89], ["2017 S1", "2017-06-30", 2.08], ["2017 S2", "2017-12-29", 2.15], ["2018 S1", "2018-06-29", 2.24], ["2018 S2", "2018-12-31", 2.61], ["2019 S1", "2019-06-28", 3.1], ["2019 S2", "2019-12-31", 2.71], ["2020 S1", "2020-06-30", 2.02], ["2020 S2", "2020-12-31", 1.85], ["2021 S1", "2021-06-30", 1.56], ["2021 S2", "2021-12-31", 1.17], ["2022 S1", "2022-06-30", 0.77], ["2022 S2", "2022-12-30", 0.9], ["2023 S1", "2023-06-30", 2.16], ["2023 S2", "2023-12-29", 3.42], ["2024 S1", "2024-06-28", 3.91], ["2024 S2", "2024-12-31", 3.36], ["2025 S1", "2025-06-30", 2.66], ["2025 S2", "2025-12-31", 2.8], ["2026 S1", "2026-06-30", 2.7], ["2026 S2", "2026-12-11", 2.67]], "FI-000000006": [["2016 S1", "2016-06-30", 2.8], ["2016 S2", "2016-12-30", 2.47], ["2017 S1", "2017-06-30", 2.92], ["2017 S2", "2017-12-29", 3.72], ["2018 S1", "2018-06-29", 4.53], ["2018 S2", "2018-12-31", 4.82], ["2019 S1", "2019-06-28", 4.98], ["2019 S2", "2019-12-31", 4.5], ["2020 S1", "2020-06-30", 3.34], ["2020 S2", "2020-12-31", 2.44], ["2021 S1", "2021-06-30", 1.59], ["2021 S2", "2021-12-31", 0.97], ["2022 S1", "2022-06-30", 0.86], ["2022 S2", "2022-12-30", 2.6], ["2023 S1", "2023-06-30", 5.26], ["2023 S2", "2023-12-29", 5.53], ["2024 S1", "2024-06-28", 4.23], ["2024 S2", "2024-12-31", 3.34], ["2025 S1", "2025-06-30", 2.72], ["2025 S2", "2025-12-31", 2.38], ["2026 S1", "2026-06-30", 2.26], ["2026 S2", "2026-12-11", 2.19]], "FI-000000007": [["2016 S1", "2016-06-30", 1.25], ["2016 S2", "2016-12-30", 1.7], ["2017 S1", "2017-06-30", 1.94], ["2017 S2", "2017-12-29", 1.9], ["2018 S1", "2018-06-29", 1.91], ["2018 S2", "2018-12-31", 2.33], ["2019 S1", "2019-06-28", 3.06], ["2019 S2", "2019-12-31", 2.66], ["2020 S1", "2020-06-30", 1.79], ["2020 S2", "2020-12-31", 1.68], ["2021 S1", "2021-06-30", 1.56], ["2021 S2", "2021-12-31", 1.26], ["2022 S1", "2022-06-30", 0.84], ["2022 S2", "2022-12-30", 0.94], ["2023 S1", "2023-06-30", 2.31], ["2023 S2", "2023-12-29", 3.55], ["2024 S1", "2024-06-28", 3.75], ["2024 S2", "2024-12-31", 3.3], ["2025 S1", "2025-06-30", 2.63], ["2025 S2", "2025-12-31", 2.5], ["2026 S1", "2026-06-30", 2.51], ["2026 S2", "2026-12-11", 2.52]], "FI-000000335": [["2018 S2", "2018-12-31", 6.61], ["2019 S1", "2019-06-28", 9.79], ["2019 S2", "2019-12-31", 7.62], ["2020 S1", "2020-06-30", 5.36], ["2020 S2", "2020-12-31", 5.25], ["2021 S1", "2021-06-30", 5.77], ["2021 S2", "2021-12-31", 5.22], ["2022 S1", "2022-06-30", 4.74], ["2022 S2", "2022-12-30", 4.81], ["2023 S1", "2023-06-30", 3.27], ["2023 S2", "2023-12-29", 2.44], ["2024 S1", "2024-06-28", 4.96], ["2024 S2", "2024-12-31", 4.76], ["2025 S1", "2025-06-30", 5.28], ["2025 S2", "2025-12-31", 5.69], ["2026 S1", "2026-06-30", 4.61], ["2026 S2", "2026-12-11", 4.75]], "FI-000000339": [["2019 S1", "2019-06-28", 7.99], ["2019 S2", "2019-12-31", 19.32], ["2020 S1", "2020-06-30", -6.46], ["2020 S2", "2020-12-31", -5.17], ["2021 S1", "2021-06-30", 17.83], ["2021 S2", "2021-12-31", 10.95], ["2022 S1", "2022-06-30", -8.6], ["2022 S2", "2022-12-30", -0.46], ["2023 S1", "2023-06-30", 14.05], ["2023 S2", "2023-12-29", 12.57], ["2024 S1", "2024-06-28", 9.0], ["2024 S2", "2024-12-31", 2.46], ["2025 S1", "2025-06-30", 4.16], ["2025 S2", "2025-12-31", 11.21], ["2026 S1", "2026-06-30", 12.4], ["2026 S2", "2026-12-11", 0.68]], "FI-000000369": [["2024 S1", "2024-06-28", 6.84], ["2024 S2", "2024-12-31", 6.83], ["2025 S1", "2025-06-30", 5.6], ["2025 S2", "2025-12-31", 3.96], ["2026 S1", "2026-06-30", 4.02], ["2026 S2", "2026-12-11", 5.59]], "FI-000000361|Serie A": [["2024 S1", "2024-06-28", 4.51], ["2024 S2", "2024-12-31", 1.38], ["2025 S1", "2025-06-30", 4.36], ["2025 S2", "2025-12-31", 7.07], ["2026 S1", "2026-06-30", 9.23], ["2026 S2", "2026-12-11", -1.58]], "FI-000000361|Serie B": [["2024 S1", "2024-06-28", 5.5], ["2024 S2", "2024-12-31", 3.06], ["2025 S1", "2025-06-30", 5.07], ["2025 S2", "2025-12-31", 7.81], ["2026 S1", "2026-06-30", 10.06], ["2026 S2", "2026-12-11", -0.75]], "FI-000000326": [["2017 S2", "2017-12-29", 1.93], ["2018 S1", "2018-06-29", 2.0], ["2018 S2", "2018-12-31", 2.36], ["2019 S1", "2019-06-28", 2.83], ["2019 S2", "2019-12-31", 2.41], ["2020 S1", "2020-06-30", 1.71], ["2020 S2", "2020-12-31", 1.51], ["2021 S1", "2021-06-30", 1.4], ["2021 S2", "2021-12-31", 1.32], ["2022 S1", "2022-06-30", 1.0], ["2022 S2", "2022-12-30", 1.15], ["2023 S1", "2023-06-30", 2.44], ["2023 S2", "2023-12-29", 3.62], ["2024 S1", "2024-06-28", 4.07], ["2024 S2", "2024-12-31", 3.95], ["2025 S1", "2025-06-30", 3.44], ["2025 S2", "2025-12-31", 3.13], ["2026 S1", "2026-06-30", 2.95], ["2026 S2", "2026-12-11", 2.82]], "FI-000000327": [["2018 S1", "2018-06-29", 4.6], ["2018 S2", "2018-12-31", 4.65], ["2019 S1", "2019-06-28", 4.53], ["2019 S2", "2019-12-31", 3.98], ["2020 S1", "2020-06-30", 3.14], ["2020 S2", "2020-12-31", 2.61], ["2021 S1", "2021-06-30", 2.03], ["2021 S2", "2021-12-31", 1.45], ["2022 S1", "2022-06-30", 1.18], ["2022 S2", "2022-12-30", 1.73], ["2023 S1", "2023-06-30", 3.99], ["2023 S2", "2023-12-29", 5.23], ["2024 S1", "2024-06-28", 4.38], ["2024 S2", "2024-12-31", 3.39], ["2025 S1", "2025-06-30", 2.72], ["2025 S2", "2025-12-31", 2.75], ["2026 S1", "2026-06-30", 2.65], ["2026 S2", "2026-12-11", 2.54]], "FI-000000010": [["2016 S1", "2016-06-30", 2.39], ["2016 S2", "2016-12-30", 2.34], ["2017 S1", "2017-06-30", 2.77], ["2017 S2", "2017-12-29", 3.24], ["2018 S1", "2018-06-29", 4.04], ["2018 S2", "2018-12-31", 4.37], ["2019 S1", "2019-06-28", 4.38], ["2019 S2", "2019-12-31", 3.98], ["2020 S1", "2020-06-30", 2.9], ["2020 S2", "2020-12-31", 2.13], ["2021 S1", "2021-06-30", 1.47], ["2021 S2", "2021-12-31", 0.82], ["2022 S1", "2022-06-30", 0.85], ["2022 S2", "2022-12-30", 2.58], ["2023 S1", "2023-06-30", 4.93], ["2023 S2", "2023-12-29", 5.35], ["2024 S1", "2024-06-28", 4.3], ["2024 S2", "2024-12-31", 3.29], ["2025 S1", "2025-06-30", 2.73], ["2025 S2", "2025-12-31", 2.51], ["2026 S1", "2026-06-30", 2.49], ["2026 S2", "2026-12-11", 2.46]], "FI-000000041": [["2016 S1", "2016-06-30", 1.67], ["2016 S2", "2016-12-30", 1.89], ["2017 S1", "2017-06-30", 1.91], ["2017 S2", "2017-12-29", 1.84], ["2018 S1", "2018-06-29", 1.83], ["2018 S2", "2018-12-31", 2.14], ["2019 S1", "2019-06-28", 2.59], ["2019 S2", "2019-12-31", 2.43], ["2020 S1", "2020-06-30", 1.79], ["2020 S2", "2020-12-31", 1.4], ["2021 S1", "2021-06-30", 1.24], ["2021 S2", "2021-12-31", 1.09], ["2022 S1", "2022-06-30", 0.8], ["2022 S2", "2022-12-30", 1.07], ["2023 S1", "2023-06-30", 2.15], ["2023 S2", "2023-12-29", 3.05], ["2024 S1", "2024-06-28", 3.38], ["2024 S2", "2024-12-31", 3.62], ["2025 S1", "2025-06-30", 3.49], ["2025 S2", "2025-12-31", 3.12], ["2026 S1", "2026-06-30", 2.91], ["2026 S2", "2026-12-11", 2.86]], "FI-000000385": [], "FI-000000360": [["2023 S1", "2023-06-30", 17.19], ["2023 S2", "2023-12-29", 21.25], ["2024 S1", "2024-06-28", 21.21], ["2024 S2", "2024-12-31", 21.44], ["2025 S1", "2025-06-30", 9.59], ["2025 S2", "2025-12-31", 11.33], ["2026 S1", "2026-06-30", 21.84], ["2026 S2", "2026-12-11", -2.95]], "VISCREcFI": [["2016 S1", "2016-06-30", 8.29], ["2016 S2", "2016-12-30", 4.81], ["2017 S1", "2017-06-30", 4.27], ["2017 S2", "2017-12-29", 5.12], ["2018 S1", "2018-06-29", 6.78], ["2018 S2", "2018-12-31", 6.24], ["2019 S1", "2019-06-28", 7.9], ["2019 S2", "2019-12-31", 12.63], ["2020 S1", "2020-06-30", 8.17], ["2020 S2", "2020-12-31", 4.98], ["2021 S1", "2021-06-30", 13.9], ["2021 S2", "2021-12-31", 18.8], ["2022 S1", "2022-06-30", 10.54], ["2022 S2", "2022-12-30", 0.37], ["2023 S1", "2023-06-30", 2.19], ["2023 S2", "2023-12-29", 6.68], ["2024 S1", "2024-06-28", 6.39], ["2024 S2", "2024-12-31", 5.73], ["2025 S1", "2025-06-30", 5.39], ["2025 S2", "2025-12-31", 6.51], ["2026 S1", "2026-06-30", 7.33], ["2026 S2", "2026-12-11", 6.97]], "FI-000000319": [["2017 S1", "2017-06-30", 5.33], ["2017 S2", "2017-12-29", 4.34], ["2018 S1", "2018-06-29", 1.43], ["2018 S2", "2018-12-31", -2.2], ["2019 S1", "2019-06-28", 7.57], ["2019 S2", "2019-12-31", 16.64], ["2020 S1", "2020-06-30", -0.24], ["2020 S2", "2020-12-31", -2.54], ["2021 S1", "2021-06-30", 16.17], ["2021 S2", "2021-12-31", 14.18], ["2022 S1", "2022-06-30", -1.62], ["2022 S2", "2022-12-30", 0.49], ["2023 S1", "2023-06-30", 8.03], ["2023 S2", "2023-12-29", 8.5], ["2024 S1", "2024-06-28", 5.8], ["2024 S2", "2024-12-31", 1.53], ["2025 S1", "2025-06-30", 3.94], ["2025 S2", "2025-12-31", 7.49], ["2026 S1", "2026-06-30", 0.96], ["2026 S2", "2026-12-11", -3.64]], "ALDINMRENTAFI": [["2016 S1", "2016-06-30", 4.92], ["2016 S2", "2016-12-30", 6.6], ["2017 S1", "2017-06-30", 6.92], ["2017 S2", "2017-12-29", 5.41], ["2018 S1", "2018-06-29", 4.53], ["2018 S2", "2018-12-31", 4.17], ["2019 S1", "2019-06-28", 4.59], ["2019 S2", "2019-12-31", 2.64], ["2020 S1", "2020-06-30", 1.38], ["2020 S2", "2020-12-31", -6.48], ["2021 S1", "2021-06-30", -4.9], ["2021 S2", "2021-12-31", 4.9], ["2022 S1", "2022-06-30", 5.35], ["2022 S2", "2022-12-30", 5.77], ["2023 S1", "2023-06-30", 2.27], ["2023 S2", "2023-12-29", 1.71], ["2024 S1", "2024-06-28", 7.76], ["2024 S2", "2024-12-31", 6.67], ["2025 S1", "2025-06-30", 0.92], ["2025 S2", "2025-12-31", -1.54], ["2026 S1", "2026-06-30", 8.7], ["2026 S2", "2026-12-11", 8.33]], "VISINMOFI": [["2016 S1", "2016-06-30", 8.68], ["2016 S2", "2016-12-30", 7.42], ["2017 S1", "2017-06-30", 6.69], ["2017 S2", "2017-12-29", 6.33], ["2018 S1", "2018-06-29", 6.6], ["2018 S2", "2018-12-31", 6.17], ["2019 S1", "2019-06-28", 5.41], ["2019 S2", "2019-12-31", 5.42], ["2020 S1", "2020-06-30", 5.06], ["2020 S2", "2020-12-31", 3.39], ["2021 S1", "2021-06-30", 2.26], ["2021 S2", "2021-12-31", 3.17], ["2022 S1", "2022-06-30", 3.11], ["2022 S2", "2022-12-30", 2.66], ["2023 S1", "2023-06-30", 3.49], ["2023 S2", "2023-12-29", 3.49], ["2024 S1", "2024-06-28", 1.86], ["2024 S2", "2024-12-31", 0.19], ["2025 S1", "2025-06-30", 1.9], ["2025 S2", "2025-12-31", 2.83], ["2026 S1", "2026-06-30", -0.13], ["2026 S2", "2026-12-11", 0.66]], "VISLIcFI": [["2016 S1", "2016-06-30", 3.48], ["2016 S2", "2016-12-30", 3.05], ["2017 S1", "2017-06-30", 3.38], ["2017 S2", "2017-12-29", 4.11], ["2018 S1", "2018-06-29", 4.87], ["2018 S2", "2018-12-31", 5.28], ["2019 S1", "2019-06-28", 5.73], ["2019 S2", "2019-12-31", 5.34], ["2020 S1", "2020-06-30", 3.44], ["2020 S2", "2020-12-31", 2.14], ["2021 S1", "2021-06-30", 1.45], ["2021 S2", "2021-12-31", 0.82], ["2022 S1", "2022-06-30", 0.86], ["2022 S2", "2022-12-30", 2.87], ["2023 S1", "2023-06-30", 5.68], ["2023 S2", "2023-12-29", 5.81], ["2024 S1", "2024-06-28", 4.36], ["2024 S2", "2024-12-31", 3.33], ["2025 S1", "2025-06-30", 3.1], ["2025 S2", "2025-12-31", 3.35], ["2026 S1", "2026-06-30", 3.39], ["2026 S2", "2026-12-11", 3.5]], "VISLI$FI": [["2016 S1", "2016-06-30", 1.76], ["2016 S2", "2016-12-30", 1.87], ["2017 S1", "2017-06-30", 1.93], ["2017 S2", "2017-12-29", 2.15], ["2018 S1", "2018-06-29", 2.31], ["2018 S2", "2018-12-31", 2.54], ["2019 S1", "2019-06-28", 3.13], ["2019 S2", "2019-12-31", 3.07], ["2020 S1", "2020-06-30", 2.29], ["2020 S2", "2020-12-31", 1.89], ["2021 S1", "2021-06-30", 1.9], ["2021 S2", "2021-12-31", 1.49], ["2022 S1", "2022-06-30", 0.68], ["2022 S2", "2022-12-30", 1.02], ["2023 S1", "2023-06-30", 2.65], ["2023 S2", "2023-12-29", 3.87], ["2024 S1", "2024-06-28", 4.01], ["2024 S2", "2024-12-31", 3.97], ["2025 S1", "2025-06-30", 3.79], ["2025 S2", "2025-12-31", 3.37], ["2026 S1", "2026-06-30", 3.05], ["2026 S2", "2026-12-11", 2.89]]};
+window.documentosCR = {
+  "FI-000000377": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000377-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 2024,
+      "nombreDescarga": "Prospecto - DE CAPITAL DE RIESGO SENIOR PARA INFRAESTRUCTURA EN COSTA RICA BAC - CAF-AM.docx"
+    },
+    "informe": null
+  },
+  "SAJCPcFI": {
+    "prospecto": {
+      "ruta": "documentos/SAJCPcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 169,
+      "nombreDescarga": "Prospecto - IMPULSO C BAC CREDOMATIC.docx"
+    },
+    "informe": {
+      "ruta": "documentos/SAJCPcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 441,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - IMPULSO C BAC CREDOMATIC.pdf"
+    }
+  },
+  "SAJCP$FI": {
+    "prospecto": {
+      "ruta": "documentos/SAJCPUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 166,
+      "nombreDescarga": "Prospecto - IMPULSO D BAC CREDOMATIC.docx"
+    },
+    "informe": {
+      "ruta": "documentos/SAJCPUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 441,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - IMPULSO D BAC CREDOMATIC.pdf"
+    }
+  },
+  "FI-000000063": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000063-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 166,
+      "nombreDescarga": "Prospecto - MILLENNIUM BAC CREDOMATIC.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000063-informe.pdf",
+      "formato": "PDF",
+      "kb": 441,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - MILLENNIUM BAC CREDOMATIC.pdf"
+    }
+  },
+  "FI-000000336": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000336-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 172,
+      "nombreDescarga": "Prospecto - POSIBLE BAC CREDOMATIC.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000336-informe.pdf",
+      "formato": "PDF",
+      "kb": 441,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POSIBLE BAC CREDOMATIC.pdf"
+    }
+  },
+  "SAJINGcFI": {
+    "prospecto": {
+      "ruta": "documentos/SAJINGcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 170,
+      "nombreDescarga": "Prospecto - PROPOSITO BAC CREDOMATIC.docx"
+    },
+    "informe": {
+      "ruta": "documentos/SAJINGcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 441,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - PROPOSITO BAC CREDOMATIC.pdf"
+    }
+  },
+  "SAJING$FI": {
+    "prospecto": {
+      "ruta": "documentos/SAJINGUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 172,
+      "nombreDescarga": "Prospecto - SIN FRONTERAS BAC CREDOMATIC.docx"
+    },
+    "informe": {
+      "ruta": "documentos/SAJINGUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 441,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - SIN FRONTERAS BAC CREDOMATIC.pdf"
+    }
+  },
+  "BCRINMOB$FI": {
+    "prospecto": {
+      "ruta": "documentos/BCRINMOBUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 279,
+      "nombreDescarga": "Prospecto - BCR FONDO DE INVERSION INMOBILIARIO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BCRINMOBUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 281,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR FONDO DE INVERSION INMOBILIARIO.pdf"
+    }
+  },
+  "BCRINMOCOMINDFI": {
+    "prospecto": {
+      "ruta": "documentos/BCRINMOCOMINDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 275,
+      "nombreDescarga": "Prospecto - BCR FONDO DE INVERSION INMOBILIARIO DEL COMERCIO Y LA INDUSTRIA (FCI).docx"
+    },
+    "informe": {
+      "ruta": "documentos/BCRINMOCOMINDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 284,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR FONDO DE INVERSION INMOBILIARIO DEL COMERCIO Y LA INDUSTRIA (FCI).pdf"
+    }
+  },
+  "FI-000000064": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000064-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 279,
+      "nombreDescarga": "Prospecto - BCR FONDO DE INVERSION INMOBILIARIO RENTAS MIXTAS.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000064-informe.pdf",
+      "formato": "PDF",
+      "kb": 320,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR FONDO DE INVERSION INMOBILIARIO RENTAS MIXTAS.pdf"
+    }
+  },
+  "FI-000000291": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000291-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 250,
+      "nombreDescarga": "Prospecto - BCR FONDO DE INVERSION PORTAFOLIO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000291-informe.pdf",
+      "formato": "PDF",
+      "kb": 214,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR FONDO DE INVERSION PORTAFOLIO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000292": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000292-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 225,
+      "nombreDescarga": "Prospecto - BCR FONDO DE INVERSION PORTAFOLIO DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000292-informe.pdf",
+      "formato": "PDF",
+      "kb": 234,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR FONDO DE INVERSION PORTAFOLIO DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000075": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000075-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 271,
+      "nombreDescarga": "Prospecto - BCR FONDO DE INVERSION PROGRESO INMOBILIARIO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000075-informe.pdf",
+      "formato": "PDF",
+      "kb": 282,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR FONDO DE INVERSION PROGRESO INMOBILIARIO.pdf"
+    }
+  },
+  "BCRLIcFI": {
+    "prospecto": {
+      "ruta": "documentos/BCRLIcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 252,
+      "nombreDescarga": "Prospecto - BCR CORTO PLAZO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BCRLIcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 225,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR CORTO PLAZO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000022": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000022-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 238,
+      "nombreDescarga": "Prospecto - BCR LIQUIDEZ DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000022-informe.pdf",
+      "formato": "PDF",
+      "kb": 218,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR LIQUIDEZ DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "BCRMX¢FI": {
+    "prospecto": {
+      "ruta": "documentos/BCRMXCRCFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 248,
+      "nombreDescarga": "Prospecto - BCR MIXTO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BCRMXCRCFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 219,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR MIXTO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000066": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000066-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 250,
+      "nombreDescarga": "Prospecto - BCR MIXTO DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000066-informe.pdf",
+      "formato": "PDF",
+      "kb": 224,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCR MIXTO DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000329": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000329-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 260,
+      "nombreDescarga": "Prospecto - CRECIMIENTO FLEXIBLE NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000329-informe.pdf",
+      "formato": "PDF",
+      "kb": 226,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - CRECIMIENTO FLEXIBLE NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000345": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000345-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1252,
+      "nombreDescarga": "Prospecto - DE DESARROLLO DE PROYECTOS PARQUE EMPRESARIAL LINDORA.docx",
+      "tieneAnexos": true
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000345-informe.pdf",
+      "formato": "PDF",
+      "kb": 319,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - DE DESARROLLO DE PROYECTOS PARQUE EMPRESARIAL LINDORA.pdf"
+    }
+  },
+  "FI-000000340": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000340-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 229,
+      "nombreDescarga": "Prospecto - MEDIANO PLAZO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000340-informe.pdf",
+      "formato": "PDF",
+      "kb": 221,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - MEDIANO PLAZO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000164": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000164-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 168,
+      "nombreDescarga": "Prospecto - AHORRO BCT D - NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000164-informe.pdf",
+      "formato": "PDF",
+      "kb": 321,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-13",
+      "nombreDescarga": "Informe Trimestre 3 2026 - AHORRO BCT D - NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000378": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000378-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 167,
+      "nombreDescarga": "Prospecto - BCT FONDTESORO EUA NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000378-informe.pdf",
+      "formato": "PDF",
+      "kb": 268,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-13",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCT FONDTESORO EUA NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000341": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000341-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 175,
+      "nombreDescarga": "Prospecto - BCT RENTA FIJA INTERNACIONAL- NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000341-informe.pdf",
+      "formato": "PDF",
+      "kb": 379,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-13",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCT RENTA FIJA INTERNACIONAL- NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000359": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000359-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 170,
+      "nombreDescarga": "Prospecto - BCT RENTA VARIABLE USA NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000359-informe.pdf",
+      "formato": "PDF",
+      "kb": 297,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-13",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BCT RENTA VARIABLE USA NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000005": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000005-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 171,
+      "nombreDescarga": "Prospecto - LIQUIDEZ BCT D NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000005-informe.pdf",
+      "formato": "PDF",
+      "kb": 314,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-13",
+      "nombreDescarga": "Informe Trimestre 3 2026 - LIQUIDEZ BCT D NO DIVERSIFICADO.pdf"
+    }
+  },
+  "BCTEMPREcFI": {
+    "prospecto": {
+      "ruta": "documentos/BCTEMPREcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 172,
+      "nombreDescarga": "Prospecto - LIQUIDO BCT C NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BCTEMPREcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 316,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-13",
+      "nombreDescarga": "Informe Trimestre 3 2026 - LIQUIDO BCT C NO DIVERSIFICADO.pdf"
+    }
+  },
+  "BNACRECIcFI": {
+    "prospecto": {
+      "ruta": "documentos/BNACRECIcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 744,
+      "nombreDescarga": "Prospecto - BN CRECIFONDO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BNACRECIcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 742,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN CRECIFONDO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "BNACRECI$FI": {
+    "prospecto": {
+      "ruta": "documentos/BNACRECIUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 743,
+      "nombreDescarga": "Prospecto - BN CRECIFONDO DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BNACRECIUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 731,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN CRECIFONDO DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000001": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000001-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 742,
+      "nombreDescarga": "Prospecto - BN DINERFONDO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000001-informe.pdf",
+      "formato": "PDF",
+      "kb": 713,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN DINERFONDO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000002": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000002-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 742,
+      "nombreDescarga": "Prospecto - BN DINERFONDO DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000002-informe.pdf",
+      "formato": "PDF",
+      "kb": 715,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN DINERFONDO DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000386": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000386-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1131,
+      "nombreDescarga": "Prospecto - BN ETF GOLD.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000386-informe.pdf",
+      "formato": "PDF",
+      "kb": 591,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN ETF GOLD.pdf"
+    }
+  },
+  "FI-000000383": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000383-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 783,
+      "nombreDescarga": "Prospecto - BN ETF500 NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000383-informe.pdf",
+      "formato": "PDF",
+      "kb": 720,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN ETF500 NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000162": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000162-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1044,
+      "nombreDescarga": "Prospecto - BN FONDEPOSITO COLONES.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000162-informe.pdf",
+      "formato": "PDF",
+      "kb": 707,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN FONDEPOSITO COLONES.pdf"
+    }
+  },
+  "FI-000000163": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000163-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 897,
+      "nombreDescarga": "Prospecto - BN FONDEPOSITO DOLARES.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000163-informe.pdf",
+      "formato": "PDF",
+      "kb": 722,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN FONDEPOSITO DOLARES.pdf"
+    }
+  },
+  "FI-000000352": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000352-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 740,
+      "nombreDescarga": "Prospecto - BN INTERNACIONAL CRECE NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000352-informe.pdf",
+      "formato": "PDF",
+      "kb": 682,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN INTERNACIONAL CRECE NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000355": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000355-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 735,
+      "nombreDescarga": "Prospecto - BN INTERNACIONAL LIQUIDEZ NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000355-informe.pdf",
+      "formato": "PDF",
+      "kb": 727,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN INTERNACIONAL LIQUIDEZ NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000351": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000351-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 740,
+      "nombreDescarga": "Prospecto - BN INTERNACIONAL SUMA NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000351-informe.pdf",
+      "formato": "PDF",
+      "kb": 724,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN INTERNACIONAL SUMA NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000350": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000350-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 831,
+      "nombreDescarga": "Prospecto - BN INTERNACIONAL VALOR NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000350-informe.pdf",
+      "formato": "PDF",
+      "kb": 723,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN INTERNACIONAL VALOR NO DIVERSIFICADO.pdf"
+    }
+  },
+  "BNAREDIMFI": {
+    "prospecto": {
+      "ruta": "documentos/BNAREDIMFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 750,
+      "nombreDescarga": "Prospecto - BN REDIFONDO MENSUAL COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BNAREDIMFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 739,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN REDIFONDO MENSUAL COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000011": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000011-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 751,
+      "nombreDescarga": "Prospecto - BN REDIFONDO MENSUAL DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000011-informe.pdf",
+      "formato": "PDF",
+      "kb": 736,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN REDIFONDO MENSUAL DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "BNASUPERcFI": {
+    "prospecto": {
+      "ruta": "documentos/BNASUPERcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 749,
+      "nombreDescarga": "Prospecto - BN SUPERFONDO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BNASUPERcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 725,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN SUPERFONDO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000296": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000296-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 814,
+      "nombreDescarga": "Prospecto - BN SUPERFONDO DOLARES PLUS NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000296-informe.pdf",
+      "formato": "PDF",
+      "kb": 742,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - BN SUPERFONDO DOLARES PLUS NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000334": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000334-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 11268,
+      "nombreDescarga": "Prospecto - DE DESARROLLO DE PROYECTOS BN I.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000334-informe.pdf",
+      "formato": "PDF",
+      "kb": 622,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - DE DESARROLLO DE PROYECTOS BN I.pdf"
+    }
+  },
+  "FI-000000314": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000314-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 10320,
+      "nombreDescarga": "Prospecto - DE DESARROLLO DE PROYECTOS DE INFRAESTRUCTURA PUBLICA - 1.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000314-informe.pdf",
+      "formato": "PDF",
+      "kb": 606,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - DE DESARROLLO DE PROYECTOS DE INFRAESTRUCTURA PUBLICA - 1.pdf"
+    }
+  },
+  "FI-000000381": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000381-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 692,
+      "nombreDescarga": "Prospecto - DE ELECTROMOVILIDAD FONDO DE CAPITAL DE RIESGO.docx"
+    },
+    "informe": null
+  },
+  "FI-000000384": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000384-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 755,
+      "nombreDescarga": "Prospecto - ETF BITCOIN NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000384-informe.pdf",
+      "formato": "PDF",
+      "kb": 710,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - ETF BITCOIN NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000277": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000277-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 135,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO DAVIBANK CERTIFONDO C.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000277-informe.pdf",
+      "formato": "PDF",
+      "kb": 860,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO DAVIBANK CERTIFONDO C.pdf"
+    }
+  },
+  "FI-000000278": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000278-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 135,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO DAVIBANK CERTIFONDO D.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000278-informe.pdf",
+      "formato": "PDF",
+      "kb": 916,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO DAVIBANK CERTIFONDO D.pdf"
+    }
+  },
+  "FI-000000145": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000145-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 139,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES ESTADOS UNIDOS..docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000145-informe.pdf",
+      "formato": "PDF",
+      "kb": 887,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES ESTADOS UNIDOS..pdf"
+    }
+  },
+  "FI-000000146": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000146-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 135,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES GLOBALES.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000146-informe.pdf",
+      "formato": "PDF",
+      "kb": 841,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO DAVIBANK EXPOSICION A ACCIONES GLOBALES.pdf"
+    }
+  },
+  "FI-000000147": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000147-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 136,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO DAVIBANK EXPOSICION A RENTA FIJA GLOBAL.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000147-informe.pdf",
+      "formato": "PDF",
+      "kb": 903,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO DAVIBANK EXPOSICION A RENTA FIJA GLOBAL.pdf"
+    }
+  },
+  "FI-000000388": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000388-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 5742,
+      "nombreDescarga": "Prospecto - IMPRO RENTA.docx"
+    },
+    "informe": null
+  },
+  "FI-000000368": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000368-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 5627,
+      "nombreDescarga": "Prospecto - IMPROCASH COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000368-informe.pdf",
+      "formato": "PDF",
+      "kb": 738,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - IMPROCASH COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000367": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000367-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 5607,
+      "nombreDescarga": "Prospecto - IMPROCASH DÓLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000367-informe.pdf",
+      "formato": "PDF",
+      "kb": 760,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - IMPROCASH DÓLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000382": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000382-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 3134,
+      "nombreDescarga": "Prospecto - IMPROGO NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000382-informe.pdf",
+      "formato": "PDF",
+      "kb": 701,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - IMPROGO NO DIVERSIFICADO.pdf"
+    }
+  },
+  "GIBRALINMOB$FI": {
+    "prospecto": {
+      "ruta": "documentos/GIBRALINMOBUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 6723,
+      "nombreDescarga": "Prospecto - INMOBILIARIO GIBRALTAR.docx"
+    },
+    "informe": {
+      "ruta": "documentos/GIBRALINMOBUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 972,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INMOBILIARIO GIBRALTAR.pdf"
+    }
+  },
+  "FI-000000086": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000086-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 291,
+      "nombreDescarga": "Prospecto - INMOBILIARIO LOS CRESTONES.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000086-informe.pdf",
+      "formato": "PDF",
+      "kb": 969,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INMOBILIARIO LOS CRESTONES.pdf"
+    }
+  },
+  "BNAINMOFIO1FI": {
+    "prospecto": {
+      "ruta": "documentos/BNAINMOFIO1FI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 941,
+      "nombreDescarga": "Prospecto - IMPROSA FONDO DE INVERSION INMOBILIARIO CUATRO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BNAINMOFIO1FI-informe.pdf",
+      "formato": "PDF",
+      "kb": 799,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - IMPROSA FONDO DE INVERSION INMOBILIARIO CUATRO.pdf"
+    }
+  },
+  "FI-000000387": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000387-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 205,
+      "nombreDescarga": "Prospecto - CONCENTRADO EN DOLARES EL MERCADO (THE MARKET).docx"
+    },
+    "informe": null
+  },
+  "FI-000000349": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000349-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 194,
+      "nombreDescarga": "Prospecto - INMOBILIARIO CENTROS DE SALUD INS.docx",
+      "tieneAnexos": true
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000349-informe.docx",
+      "formato": "DOCX",
+      "kb": 764,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INMOBILIARIO CENTROS DE SALUD INS.docx"
+    }
+  },
+  "FI-000000133": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000133-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 340,
+      "nombreDescarga": "Prospecto - INS INMOBILIARIO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000133-informe.docx",
+      "formato": "DOCX",
+      "kb": 811,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INS INMOBILIARIO.docx"
+    }
+  },
+  "BACLACcFI": {
+    "prospecto": {
+      "ruta": "documentos/BACLACcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 597,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO INS - LIQUIDEZ C.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BACLACcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 887,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO INS - LIQUIDEZ C.pdf"
+    }
+  },
+  "BACLAD$FI": {
+    "prospecto": {
+      "ruta": "documentos/BACLADUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 755,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO INS - LIQUIDEZ D.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BACLADUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 891,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO INS - LIQUIDEZ D.pdf"
+    }
+  },
+  "BACREDILASC¢FI": {
+    "prospecto": {
+      "ruta": "documentos/BACREDILASCCRCFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 564,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO INS - LIQUIDEZ PUBLICO C.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BACREDILASCCRCFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 941,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO INS - LIQUIDEZ PUBLICO C.pdf"
+    }
+  },
+  "BANCREDILASD$FI": {
+    "prospecto": {
+      "ruta": "documentos/BANCREDILASDUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 607,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO INS - LIQUIDEZ PUBLICO D.docx"
+    },
+    "informe": {
+      "ruta": "documentos/BANCREDILASDUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 829,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO INS - LIQUIDEZ PUBLICO D.pdf"
+    }
+  },
+  "FI-000000226": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000226-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 206,
+      "nombreDescarga": "Prospecto - INS FONDO DE INVERSION FINANCIERO ABIERTO DE CRECIMIENTO NO DIVERSIFICADO C.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000226-informe.pdf",
+      "formato": "PDF",
+      "kb": 789,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INS FONDO DE INVERSION FINANCIERO ABIERTO DE CRECIMIENTO NO DIVERSIFICADO C.pdf"
+    }
+  },
+  "FI-000000311": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000311-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 201,
+      "nombreDescarga": "Prospecto - INS FONDO DE INVERSION FINANCIERO ABIERTO DE CRECIMIENTO NO DIVERSIFICADO D.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000311-informe.pdf",
+      "formato": "PDF",
+      "kb": 867,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INS FONDO DE INVERSION FINANCIERO ABIERTO DE CRECIMIENTO NO DIVERSIFICADO D.pdf"
+    }
+  },
+  "FI-000000057": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000057-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1007,
+      "nombreDescarga": "Prospecto - CONCENTRADO CERRADO DE DEUDAS SOBERANAS MUNDIALES MULTIFONDOS NO DIVERSIFIC.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000057-informe.pdf",
+      "formato": "PDF",
+      "kb": 242,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - CONCENTRADO CERRADO DE DEUDAS SOBERANAS MUNDIALES MULTIFONDOS NO DIVERSIFIC.pdf"
+    }
+  },
+  "FI-000000131": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000131-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 2662,
+      "nombreDescarga": "Prospecto - DE DESARROLLO DE PROYECTOS MULTIFONDOS.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000131-informe.pdf",
+      "formato": "PDF",
+      "kb": 583,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-19",
+      "nombreDescarga": "Informe Trimestre 3 2026 - DE DESARROLLO DE PROYECTOS MULTIFONDOS.pdf"
+    }
+  },
+  "FI-000000380": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000380-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 2524,
+      "nombreDescarga": "Prospecto - DE DESARROLLO DE PROYECTOS MULTIFONDOS SECRT ESCALANTE.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000380-informe.pdf",
+      "formato": "PDF",
+      "kb": 651,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-19",
+      "nombreDescarga": "Informe Trimestre 3 2026 - DE DESARROLLO DE PROYECTOS MULTIFONDOS SECRT ESCALANTE.pdf"
+    }
+  },
+  "FI-000000056": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000056-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1005,
+      "nombreDescarga": "Prospecto - DE INGRESO CERRADO C MULTIFONDOS NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000056-informe.pdf",
+      "formato": "PDF",
+      "kb": 241,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - DE INGRESO CERRADO C MULTIFONDOS NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000040": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000040-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1012,
+      "nombreDescarga": "Prospecto - DE INGRESO CERRADO MULTIFONDOS NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000040-informe.pdf",
+      "formato": "PDF",
+      "kb": 251,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - DE INGRESO CERRADO MULTIFONDOS NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000366": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000366-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1012,
+      "nombreDescarga": "Prospecto - EQUILIBRIO MULTIFONDOS NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000366-informe.pdf",
+      "formato": "PDF",
+      "kb": 496,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - EQUILIBRIO MULTIFONDOS NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000389": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000389-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1035,
+      "nombreDescarga": "Prospecto - FLUJO MULTIFONDOS COLONES.docx"
+    },
+    "informe": null
+  },
+  "FI-000000323": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000323-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 869,
+      "nombreDescarga": "Prospecto - GLOBAL MULTIFONDOS NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000323-informe.pdf",
+      "formato": "PDF",
+      "kb": 255,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - GLOBAL MULTIFONDOS NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000015": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000015-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 898,
+      "nombreDescarga": "Prospecto - INMOBILIARIO MULTIFONDOS.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000015-informe.pdf",
+      "formato": "PDF",
+      "kb": 200,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INMOBILIARIO MULTIFONDOS.pdf"
+    }
+  },
+  "FI-000000092": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000092-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 1021,
+      "nombreDescarga": "Prospecto - NO DIVERSIFICADO CERRADO DE PRODUCTOS FINANCIEROS MULTIFONDOS.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000092-informe.pdf",
+      "formato": "PDF",
+      "kb": 259,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - NO DIVERSIFICADO CERRADO DE PRODUCTOS FINANCIEROS MULTIFONDOS.pdf"
+    }
+  },
+  "MULPREMIUM$FI": {
+    "prospecto": {
+      "ruta": "documentos/MULPREMIUMUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 987,
+      "nombreDescarga": "Prospecto - PREMIUM NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/MULPREMIUMUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 253,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - PREMIUM NO DIVERSIFICADO.pdf"
+    }
+  },
+  "MULSUMAcFI": {
+    "prospecto": {
+      "ruta": "documentos/MULSUMAcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 990,
+      "nombreDescarga": "Prospecto - SUMA NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/MULSUMAcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 252,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - SUMA NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000357": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000357-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 573,
+      "nombreDescarga": "Prospecto - CONFIANZA BP COLONES (NO DIVERSIFICADO).docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000357-informe.pdf",
+      "formato": "PDF",
+      "kb": 661,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - CONFIANZA BP COLONES (NO DIVERSIFICADO).pdf"
+    }
+  },
+  "FI-000000356": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000356-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 641,
+      "nombreDescarga": "Prospecto - CONFIANZA BP DOLARES (NO DIVERSIFICADO).docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000356-informe.pdf",
+      "formato": "PDF",
+      "kb": 668,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - CONFIANZA BP DOLARES (NO DIVERSIFICADO).pdf"
+    }
+  },
+  "FI-000000374": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000374-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 656,
+      "nombreDescarga": "Prospecto - POPULAR CRECIMIENTO MIXTO COLONES (NO DIVERSIFICADO).docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000374-informe.pdf",
+      "formato": "PDF",
+      "kb": 679,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR CRECIMIENTO MIXTO COLONES (NO DIVERSIFICADO).pdf"
+    }
+  },
+  "FI-000000375": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000375-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 656,
+      "nombreDescarga": "Prospecto - POPULAR CRECIMIENTO MIXTO DOLARES (NO DIVERSIFICADO).docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000375-informe.pdf",
+      "formato": "PDF",
+      "kb": 673,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR CRECIMIENTO MIXTO DOLARES (NO DIVERSIFICADO).pdf"
+    }
+  },
+  "FI-000000061": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000061-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 653,
+      "nombreDescarga": "Prospecto - POPULAR INMOBILIARIO (FINPO INMOBILIARIO).docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000061-informe.pdf",
+      "formato": "PDF",
+      "kb": 950,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR INMOBILIARIO (FINPO INMOBILIARIO).pdf"
+    }
+  },
+  "FI-000000240": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000240-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 785,
+      "nombreDescarga": "Prospecto - POPULAR INMOBILIARIO ZETA.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000240-informe.pdf",
+      "formato": "PDF",
+      "kb": 904,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR INMOBILIARIO ZETA.pdf"
+    }
+  },
+  "FI-000000182": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000182-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 589,
+      "nombreDescarga": "Prospecto - POPULAR LIQUIDEZ MIXTO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000182-informe.pdf",
+      "formato": "PDF",
+      "kb": 689,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR LIQUIDEZ MIXTO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000183": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000183-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 576,
+      "nombreDescarga": "Prospecto - POPULAR LIQUIDEZ MIXTO DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000183-informe.pdf",
+      "formato": "PDF",
+      "kb": 690,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR LIQUIDEZ MIXTO DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000006": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000006-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 609,
+      "nombreDescarga": "Prospecto - POPULAR MERCADO DE DINERO COLONES (NO DIVERSIFICADO).docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000006-informe.pdf",
+      "formato": "PDF",
+      "kb": 687,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR MERCADO DE DINERO COLONES (NO DIVERSIFICADO).pdf"
+    }
+  },
+  "FI-000000007": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000007-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 625,
+      "nombreDescarga": "Prospecto - POPULAR MERCADO DE DINERO DOLARES (NO DIVERSIFICADO).docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000007-informe.pdf",
+      "formato": "PDF",
+      "kb": 700,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - POPULAR MERCADO DE DINERO DOLARES (NO DIVERSIFICADO).pdf"
+    }
+  },
+  "FI-000000335": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000335-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 4060,
+      "nombreDescarga": "Prospecto - INMOBILIARIO PRIVAL.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000335-informe.docx",
+      "formato": "DOCX",
+      "kb": 78,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INMOBILIARIO PRIVAL.docx"
+    }
+  },
+  "FI-000000339": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000339-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 123,
+      "nombreDescarga": "Prospecto - PRIVAL FONDO DE INVERSION CERRADO DE RENTAS.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000339-informe.pdf",
+      "formato": "PDF",
+      "kb": 652,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - PRIVAL FONDO DE INVERSION CERRADO DE RENTAS.pdf"
+    }
+  },
+  "FI-000000369": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000369-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 110,
+      "nombreDescarga": "Prospecto - PRIVAL FONDO DE INVERSION CERRADO DE RENTAS COLONES.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000369-informe.pdf",
+      "formato": "PDF",
+      "kb": 767,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - PRIVAL FONDO DE INVERSION CERRADO DE RENTAS COLONES.pdf"
+    }
+  },
+  "FI-000000361": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000361-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 105,
+      "nombreDescarga": "Prospecto - PRIVAL FONDO DE INVERSION CRECIMIENTO DE MEGATENDENCIAS NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000361-informe.pdf",
+      "formato": "PDF",
+      "kb": 714,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - PRIVAL FONDO DE INVERSION CRECIMIENTO DE MEGATENDENCIAS NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000326": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000326-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 101,
+      "nombreDescarga": "Prospecto - PRIVAL FONDO DE INVERSION MERCADO DE DINERO DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000326-informe.pdf",
+      "formato": "PDF",
+      "kb": 637,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - PRIVAL FONDO DE INVERSION MERCADO DE DINERO DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000327": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000327-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 101,
+      "nombreDescarga": "Prospecto - PRIVAL FONDO DE INVERSION PUBLICO COLONES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000327-informe.pdf",
+      "formato": "PDF",
+      "kb": 714,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-20",
+      "nombreDescarga": "Informe Trimestre 3 2026 - PRIVAL FONDO DE INVERSION PUBLICO COLONES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000010": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000010-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 458,
+      "nombreDescarga": "Prospecto - SAMA LIQUIDEZ COLONES - NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000010-informe.pdf",
+      "formato": "PDF",
+      "kb": 481,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - SAMA LIQUIDEZ COLONES - NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000041": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000041-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 458,
+      "nombreDescarga": "Prospecto - SAMA LIQUIDEZ DOLARES - NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000041-informe.pdf",
+      "formato": "PDF",
+      "kb": 480,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - SAMA LIQUIDEZ DOLARES - NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000385": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000385-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 195,
+      "nombreDescarga": "Prospecto - ACCIONARIO VISTA PREMIER NO DIVERSIFICADO.docx"
+    },
+    "informe": null
+  },
+  "FI-000000360": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000360-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 165,
+      "nombreDescarga": "Prospecto - CONEXION VISTA DOLARES NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000360-informe.pdf",
+      "formato": "PDF",
+      "kb": 575,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - CONEXION VISTA DOLARES NO DIVERSIFICADO.pdf"
+    }
+  },
+  "VISCREcFI": {
+    "prospecto": {
+      "ruta": "documentos/VISCREcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 180,
+      "nombreDescarga": "Prospecto - FUTURO COLONES VISTA NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/VISCREcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 625,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - FUTURO COLONES VISTA NO DIVERSIFICADO.pdf"
+    }
+  },
+  "FI-000000319": {
+    "prospecto": {
+      "ruta": "documentos/FI-000000319-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 178,
+      "nombreDescarga": "Prospecto - FUTURO DOLARES VISTA NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/FI-000000319-informe.pdf",
+      "formato": "PDF",
+      "kb": 598,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - FUTURO DOLARES VISTA NO DIVERSIFICADO.pdf"
+    }
+  },
+  "ALDINMRENTAFI": {
+    "prospecto": {
+      "ruta": "documentos/ALDINMRENTAFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 222,
+      "nombreDescarga": "Prospecto - INMOBILIARIA DE RENTA Y PLUSVALIA.docx"
+    },
+    "informe": {
+      "ruta": "documentos/ALDINMRENTAFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 697,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INMOBILIARIA DE RENTA Y PLUSVALIA.pdf"
+    }
+  },
+  "VISINMOFI": {
+    "prospecto": {
+      "ruta": "documentos/VISINMOFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 215,
+      "nombreDescarga": "Prospecto - INMOBILIARIO VISTA.docx"
+    },
+    "informe": {
+      "ruta": "documentos/VISINMOFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 762,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - INMOBILIARIO VISTA.pdf"
+    }
+  },
+  "VISLIcFI": {
+    "prospecto": {
+      "ruta": "documentos/VISLIcFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 178,
+      "nombreDescarga": "Prospecto - LIQUIDEZ COLONES VISTA NO DIVERSIFICADO.docx",
+      "nota": "Versión del 14/05/2026; vigencia sin confirmar en SUGEVAL"
+    },
+    "informe": {
+      "ruta": "documentos/VISLIcFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 598,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - LIQUIDEZ COLONES VISTA NO DIVERSIFICADO.pdf"
+    }
+  },
+  "VISLI$FI": {
+    "prospecto": {
+      "ruta": "documentos/VISLIUSDFI-prospecto.docx",
+      "formato": "DOCX",
+      "kb": 176,
+      "nombreDescarga": "Prospecto - LIQUIDEZ DOLARES VISTA NO DIVERSIFICADO.docx"
+    },
+    "informe": {
+      "ruta": "documentos/VISLIUSDFI-informe.pdf",
+      "formato": "PDF",
+      "kb": 612,
+      "trimestre": "Trimestre 3, 2026",
+      "publicacion": "2026-10-21",
+      "nombreDescarga": "Informe Trimestre 3 2026 - LIQUIDEZ DOLARES VISTA NO DIVERSIFICADO.pdf"
+    }
   }
 };

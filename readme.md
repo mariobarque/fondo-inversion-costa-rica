@@ -1,17 +1,17 @@
 # Fondos CR
 
-Comparador independiente de fondos de inversión nacionales inscritos en Costa Rica. Permite explorar rendimientos, comisiones, calificaciones de riesgo y liquidez por administradora (SAFI), moneda, tipo de fondo y objetivo. No es asesoría de inversión ni un sitio oficial de SUGEVAL.
+Comparador independiente de fondos de inversión nacionales inscritos en Costa Rica. Permite explorar rendimientos, comisiones, nivel de riesgo, liquidez y composición por nombre, administradora (SAFI), riesgo, moneda, tipo de fondo, objetivo e instrumentos de inversión. No es asesoría de inversión ni un sitio oficial de SUGEVAL.
 
 El proyecto tiene dos partes:
 
-- **Sitio web:** `docs/` contiene el comparador y una copia de los indicadores para GitHub Pages. Funciona sin servidor de aplicaciones, base de datos ni servicios de terceros.
-- **Actualización local:** los scripts de Python consultan fuentes públicas, guardan documentos y series por fondo, calculan `indicadores.csv` y generan `docs/fondos.js`.
+- **Sitio web:** `docs/` contiene el explorador, el simulador, una copia de los indicadores (`fondos.js`) y los documentos descargables (`docs/documentos/`) para GitHub Pages. Funciona sin servidor de aplicaciones, base de datos ni servicios de terceros.
+- **Actualización local:** los scripts de Python consultan fuentes públicas, guardan documentos y series por fondo, calculan `indicadores.csv`, generan `docs/fondos.js` (incluyendo series semestrales y metadatos de documentos) y sincronizan el prospecto principal y el último informe trimestral de cada fondo en `docs/documentos/`.
 
 ## Ver el sitio en tu computadora
 
-Abrí `docs\index.html` con doble clic. Conservá juntos todos los archivos de `docs\`: los datos se cargan desde `fondos.js` y los cálculos se hacen en el navegador. No necesitás internet, Python ni servidor para explorar o simular.
+Abrí `docs\index.html` con doble clic. Conservá juntos todos los archivos y subcarpetas de `docs\` (`fondos.js` y `documentos\`): los datos se cargan localmente y los cálculos se hacen en el navegador. No necesitás internet, Python ni servidor para explorar, consultar documentos o simular.
 
-Elegí una moneda y un objetivo para comparar fondos similares. Cambiá el plazo del rendimiento o el indicador del eje horizontal. Seleccioná un punto del gráfico o un nombre en la tabla para abrir la ficha. El buscador también acepta códigos y series.
+Podés buscar por nombre, SAFI, nivel de riesgo, moneda, tipo, objetivo o por instrumentos, índices, países o empresas en cartera (por ejemplo: *deuda pública Costa Rica*, *SP500*, *empresas europeas*, *NVIDIA* o *ICE*). Alterná entre las vistas **Tarjetas**, **Tabla** y **Mapa**, compará el monto total (activo neto) y la cantidad de inversionistas (cuentas abiertas) de cada fondo, y abrí cualquier ficha para ver su gráfico de rendimientos semestrales, la cartera detallada y descargar el prospecto oficial y el último informe trimestral.
 
 ## Composición de la cartera
 
@@ -93,6 +93,7 @@ Los porcentajes se expresan en puntos porcentuales: `3.5` significa **3,5 %**. L
 | Indicador | Interpretación |
 |---|---|
 | Rendimiento a 12 meses | Rendimiento total del último informe diario. Se omite si no hay un año de observaciones. |
+| Evolución por semestre | Rendimiento total oficial a 12 meses registrado al cierre de cada semestre (S1: junio, S2: diciembre) más el último corte diario vigente. Se omiten cortes anteriores al primer año completo de historial. |
 | Rendimiento a 3, 5 y 10 años | Estimación anual compuesta: se multiplican los factores `1 + tasa / 100` de un corte por año y se toma la raíz correspondiente. Se usa el último mes cerrado y hasta cuatro días previos por aniversario. No se rellenan años ausentes. `Cortes…` identifica las fechas utilizadas. |
 | Comisión | La comisión aplicada sobre el activo neto no es el máximo autorizado ni el costo total. Revisá también entrada, salida y tramos. No la restés automáticamente de la rentabilidad publicada. |
 | Riesgo visual (1–7) | Indicador orientativo de volatilidad anualizada. El nivel 1 corresponde a menos de 0,5 % y los niveles 2 a 7 comienzan en 0,5 %, 2 %, 5 %, 10 %, 15 % y 25 %. Sin volatilidad comparable no se asigna nivel. No mide solvencia ni liquidez. |
@@ -105,7 +106,7 @@ Los rendimientos no se convierten entre monedas. Consultá el prospecto y los in
 
 ## Publicar con GitHub Pages
 
-1. Subí el proyecto a un repositorio de GitHub en la rama `main`. Incluí `docs/` completo, en particular `fondos.js` y `.nojekyll`. Revisá que los archivos originales y las carpetas de cada SAFI no estén incluidos.
+1. Subí el proyecto a un repositorio de GitHub en la rama `main`. Incluí `docs/` completo, en particular `fondos.js`, `documentos/` y `.nojekyll`. Revisá que los archivos originales y las carpetas de cada SAFI no estén incluidos.
 2. En **Settings → Pages → Build and deployment**, elegí **Deploy from a branch**.
 3. Seleccioná **main** y **/docs**. Guardá con **Save**.
 4. GitHub mostrará la URL publicada en esa pantalla. Para un repositorio de proyecto suele ser `https://<usuario>.github.io/<repositorio>/`.

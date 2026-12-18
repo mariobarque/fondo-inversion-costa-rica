@@ -8,7 +8,7 @@ import openpyxl
 # Solo clases que siguen el índice completo, no versiones sectoriales o de crecimiento.
 SP500 = {
     "US78462F1030": ("SPDR", "ETF de State Street que sigue las grandes empresas de EE. UU. del S&P 500."),
-    "IE00B6YX5C33": ("SPY5", "ETF europeo que sigue el S&P 500 y distribuye dividendos."),
+    "IE00B6YX5C33": ("SPY5", "ETF UCITS que sigue el S&P 500 y distribuye dividendos."),
     "US9229083632": ("VOO", "ETF de Vanguard que replica el S&P 500."),
     "IE00BFMXXD54": ("VUAA", "ETF de Vanguard que sigue el S&P 500 y reinvierte los dividendos."),
     "IE00B5BMR087": ("CSPX", "ETF de iShares que sigue el S&P 500 y reinvierte los dividendos."),
@@ -224,9 +224,15 @@ def bloque(titulo, corte, moneda, valores):
     total = sum(valores.values())
     if total <= 0 or any(v < 0 for v in valores.values()):
         return None
-    partes = [dict(clase=clase, nombre=nombre, descripcion=descripcion, detalle=detalle,
-                   peso=round(100 * valor / total, 6))
-              for (clase, nombre, descripcion, detalle), valor in valores.most_common() if valor]
+    partes = []
+    for (clase, nombre, descripcion, detalle, simbolo), valor in valores.most_common():
+        if not valor:
+            continue
+        item = dict(clase=clase, nombre=nombre, descripcion=descripcion, detalle=detalle,
+                    peso=round(100 * valor / total, 6))
+        if simbolo:
+            item["simbolo"] = simbolo
+        partes.append(item)
     return dict(titulo=titulo, fecha=corte, moneda=moneda, partes=partes)
 
 
@@ -241,7 +247,7 @@ def edificios(path):
     for r in filas:
         if r[2] == corte and r[27] is not None:
             descripcion = f"{str(r[8] or 'Inmueble').capitalize()} en {r[7]}, {r[6]}."
-            por_moneda[r[3]]["Inmuebles", r[5], descripcion, ""] += r[27]
+            por_moneda[r[3]]["Inmuebles", r[5], descripcion, "", ""] += r[27]
     return [bloque("Inmuebles por valor en libros", str(corte)[:10], moneda, valores)
             for moneda, valores in por_moneda.items()]
 
@@ -261,19 +267,20 @@ def componer(fila, carpeta, leer, fondo):
         if not valor:
             continue
         clase, nombre, descripcion = identificar(r)
+        simbolo = r.get("Nemotécnico Emisor", "").strip()
         vencimiento = r["Vencimiento"][:10] if r["Indicador Reporto"] == "N" else ""
         detalle = " · ".join(dict.fromkeys(x for x in (
             r["Nombre Emisor"].strip(), r["Nombre  Instrumento"].strip(), r["Código ISIN"],
             "Vence " + "/".join(vencimiento.split("-")[::-1]) if vencimiento else ""
         ) if x and x != nombre and "?" not in x))
-        por_moneda[r["Moneda título"]][clase, nombre, descripcion, detalle] += valor
+        por_moneda[r["Moneda título"]][clase, nombre, descripcion, detalle, simbolo] += valor
 
     # El informe diario expresa caja en miles de la moneda del fondo, a nivel agregado.
     caja = next((r for r in leer(carpeta / "diario.csv") if r["Fecha"][:10] == corte
                  and not r["Serie"] and r["Cajas Y Bancos"]), None)
     incluye_caja = bool(caja and caja["Código Moneda"] in por_moneda)
     if incluye_caja:
-        por_moneda[caja["Código Moneda"]]["Efectivo", "Efectivo", "Dinero disponible en caja y bancos.", ""] = (
+        por_moneda[caja["Código Moneda"]]["Efectivo", "Efectivo", "Dinero disponible en caja y bancos.", "", ""] = (
             1000 * float(caja["Cajas Y Bancos"]))
     for moneda, valores in por_moneda.items():
         titulo = "Valores a precio de mercado"

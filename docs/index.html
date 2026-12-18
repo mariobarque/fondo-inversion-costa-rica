@@ -3,29 +3,319 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fondos CR · Comparador de fondos de inversión</title>
+  <title>Fondos CR · Explorador y comparador de fondos de inversión</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a6c5d'/%3E%3Cpath d='M7 23V17.5H11V23ZM14 23V12.5H18V23ZM21 23V7.5H25V23Z' fill='%23fff'/%3E%3Ccircle cx='23' cy='7.5' r='2.2' fill='%237be0c3'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./estilos.css">
   <script defer src="./fondos.js"></script>
   <script defer src="./proyeccion.js"></script>
   <script defer src="./app.js"></script>
 </head>
 <body>
-  <header><div class="wrap">
-    <strong class="marca"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#00695b"/><path d="M6 21V16H10V21ZM13 21V11H17V21ZM20 21V6H24V21Z" fill="#fff"/></svg> Fondos CR</strong>
-    <span id="corte"></span>
-  </div></header>
-  <main class="wrap">
-    <h1>Compará fondos de inversión</h1>
-    <p>Explorá cuánto rindieron, cuánto cobran y cómo varió su valor. Empezá por la moneda en la que pensás invertir.</p>
-    <p id="estado" role="status">Cargando indicadores…</p>
-    <div hidden id="panel">
-      <nav aria-label="Herramientas">
-        <button id="verComparador" aria-pressed="true">Comparar fondos</button>
-        <button id="verSimulador" aria-pressed="false">Proyectar mi inversión</button>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#explorar" class="marca" id="irInicio">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#0a6c5d"/>
+          <path d="M7 23V17.5H11V23ZM14 23V12.5H18V23ZM21 23V7.5H25V23Z" fill="#fff"/>
+          <circle cx="23" cy="7.5" r="2.2" fill="#7be0c3"/>
+        </svg>
+        <span>
+          <strong>Fondos CR</strong>
+          <small>Costa Rica · RNVI</small>
+        </span>
+      </a>
+      <nav class="nav-principal" aria-label="Herramientas principales">
+        <button type="button" id="verComparador" aria-pressed="true">Explorar fondos</button>
+        <button type="button" id="verSimulador" aria-pressed="false">Proyectar inversión</button>
       </nav>
-      <section id="simulador" class="card" hidden>
-        <h2>¿Cuánto podría acumular?</h2>
-        <p>Probá con el rendimiento histórico del fondo o, si hay datos suficientes, con supuestos para su cartera actual. Tus montos no salen del navegador.</p>
+      <span id="corte" class="badge-corte"></span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="estado" class="estado-carga" role="status">Cargando indicadores de fondos…</p>
+
+    <div hidden id="panel">
+      <!-- ==================== EXPLORADOR Y COMPARADOR ==================== -->
+      <div id="comparador">
+        <section class="hero">
+          <div class="hero-texto">
+            <span class="eyebrow">Comparador independiente · Datos oficiales SUGEVAL y CAFI</span>
+            <h1>Encontrá y compará fondos de inversión en Costa Rica</h1>
+            <p>Buscá por nombre, SAFI, nivel de riesgo, moneda, tipo, objetivo o por los instrumentos, países y empresas en los que invierte cada cartera. Abrí cualquier fondo para ver su evolución semestral y descargar el prospecto y último informe trimestral.</p>
+          </div>
+          <div class="hero-stats" id="resumenMercado" aria-label="Resumen del mercado"></div>
+        </section>
+
+        <section class="card panel-filtros" aria-label="Búsqueda y filtros">
+          <form id="filtros" autocomplete="off">
+            <div class="buscadores-grid">
+              <div class="campo-buscar">
+                <label for="buscar">Buscar fondo</label>
+                <div class="input-wrap">
+                  <svg class="ico-input" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                  <input type="search" id="buscar" placeholder="Nombre del fondo, SAFI, código o serie…">
+                </div>
+              </div>
+
+              <div class="campo-buscar">
+                <label for="buscarInstrumento">Buscar por instrumento, índice, país o empresa</label>
+                <div class="input-wrap">
+                  <svg class="ico-input" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3 14.5L7.5 10L11 13L17 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M13.5 6.5H17V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <input type="search" id="buscarInstrumento" list="sugerenciasInstrumentos" placeholder="Ej: deuda pública Costa Rica, SP500, empresas europeas, NVIDIA, ICE…">
+                  <datalist id="sugerenciasInstrumentos"></datalist>
+                </div>
+              </div>
+            </div>
+
+            <div class="chips-rapidos" id="chipsInstrumentos" aria-label="Búsquedas rápidas de instrumentos">
+              <span class="chips-titulo">Populares:</span>
+            </div>
+
+            <div class="filtros-selects">
+              <label>Moneda
+                <select id="Moneda"><option value="">Ambas monedas</option></select>
+              </label>
+              <label>Administradora (SAFI)
+                <select id="SAFI"><option value="">Todas las SAFI</option></select>
+              </label>
+              <label>Nivel de riesgo
+                <select id="Riesgo">
+                  <option value="">Todos los niveles</option>
+                  <option value="bajo">Bajo (niveles 1–2)</option>
+                  <option value="moderado">Moderado (niveles 3–4)</option>
+                  <option value="alto">Alto (niveles 5–7)</option>
+                  <option value="1">Nivel 1 · Muy bajo (&lt;0,5 % vol.)</option>
+                  <option value="2">Nivel 2 · Bajo (0,5–2 % vol.)</option>
+                  <option value="3">Nivel 3 · Moderado-bajo (2–5 % vol.)</option>
+                  <option value="4">Nivel 4 · Moderado (5–10 % vol.)</option>
+                  <option value="5">Nivel 5 · Moderado-alto (10–15 % vol.)</option>
+                  <option value="6">Nivel 6 · Alto (15–25 % vol.)</option>
+                  <option value="7">Nivel 7 · Muy alto (≥25 % vol.)</option>
+                  <option value="sin_dato">Sin dato de riesgo</option>
+                </select>
+              </label>
+              <label>Tipo de fondo
+                <select id="Tipo"><option value="">Todos los tipos</option></select>
+              </label>
+              <label>Objetivo
+                <select id="Objetivo"><option value="">Todos los objetivos</option></select>
+              </label>
+            </div>
+
+            <div class="filtros-pie">
+              <div id="filtrosActivos" class="filtros-activos" aria-live="polite"></div>
+              <button type="reset" id="limpiarFiltros" class="btn-secundario" hidden>Limpiar filtros</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="barra-resultados" aria-label="Opciones de visualización">
+          <div class="barra-grupo">
+            <strong id="total" aria-live="polite"></strong>
+            <div id="periodos" class="segmented" role="group" aria-label="Plazo del rendimiento"></div>
+          </div>
+          <div class="barra-grupo">
+            <label class="orden-inline">
+              <span>Ordenar</span>
+              <select id="ordenSelect" aria-label="Ordenar fondos por"></select>
+            </label>
+            <div id="vistas" class="segmented" role="group" aria-label="Tipo de vista">
+              <button type="button" data-vista="tarjetas" aria-pressed="true">Tarjetas</button>
+              <button type="button" data-vista="tabla" aria-pressed="false">Tabla</button>
+              <button type="button" data-vista="mapa" aria-pressed="false">Mapa</button>
+            </div>
+          </div>
+        </section>
+
+        <div id="vacio" class="card estado-vacio" hidden>
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            <path d="M8.5 11H13.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <h3>No encontramos fondos con esos criterios</h3>
+          <p>Probá ampliando la búsqueda, cambiando de moneda o limpiando alguno de los filtros activos.</p>
+          <button type="button" id="resetDesdeVacio" class="btn-primario">Limpiar filtros</button>
+        </div>
+
+        <!-- Vista Tarjetas -->
+        <section id="vistaTarjetas" class="grid-tarjetas" aria-label="Listado de fondos en tarjetas"></section>
+
+        <!-- Vista Tabla -->
+        <section id="vistaTabla" class="card lista" hidden>
+          <div class="head">
+            <div>
+              <h2>Tabla comparativa</h2>
+              <p class="sub">Hacé clic en un fondo para abrir su ficha completa o en los encabezados para ordenar.</p>
+            </div>
+          </div>
+          <div class="scroll" tabindex="0" role="region" aria-label="Tabla de fondos">
+            <table>
+              <thead><tr id="columnas"></tr></thead>
+              <tbody id="filas"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Vista Mapa de Dispersión -->
+        <section id="vistaMapa" class="card" hidden>
+          <div class="head">
+            <div>
+              <h2>Mapa de rendimiento y riesgo</h2>
+              <p id="ayuda" class="sub"></p>
+            </div>
+            <label class="eje-label">Comparar con
+              <select id="eje">
+                <option value="VolatilidadValorAnualizadaPct">Volatilidad anualizada</option>
+                <option value="ComisionAdministracionActivoPct">Comisión de administración</option>
+                <option value="CaidaMaxValorPct">Magnitud de la caída máxima</option>
+              </select>
+            </label>
+          </div>
+          <div class="leyenda">
+            <span class="leg-crc">● Colones (CRC)</span>
+            <span class="leg-usd">◆ Dólares (USD)</span>
+          </div>
+          <div id="grafico">
+            <svg id="mapa" aria-label="Diagrama de dispersión de fondos. Los mismos valores están disponibles en las vistas de tarjetas y tabla."></svg>
+            <div id="tooltip" hidden></div>
+          </div>
+          <small id="cobertura"></small>
+        </section>
+
+        <details class="card guia-datos">
+          <summary>Cómo interpretar los indicadores y documentos</summary>
+          <div class="guia-grid">
+            <div>
+              <h4>Rendimientos y semestres</h4>
+              <p>El rendimiento a 12 meses es el total oficial publicado por SUGEVAL. Para 3, 5 y 10 años estimamos una tasa anual compuesta con un corte de 12 meses por aniversario. El gráfico semestral muestra el rendimiento total a 12 meses al cierre de cada semestre (junio y diciembre) y el último corte vigente.</p>
+            </div>
+            <div>
+              <h4>Riesgo visual (1–7) y volatilidad</h4>
+              <p>Escala orientativa basada en volatilidad anualizada del valor de participación diario (sin ajustar por distribuciones). El nivel 1 corresponde a menos de 0,5 % y los niveles 2 a 7 inician en 0,5 %, 2 %, 5 %, 10 %, 15 % y 25 %. No mide solvencia ni liquidez.</p>
+            </div>
+            <div>
+              <h4>Composición y búsqueda de instrumentos</h4>
+              <p>La búsqueda por instrumentos consulta la última cartera publicada en SUGEVAL (valores a precio de mercado, efectivo e inmuebles por valor en libros). Los ETF se muestran como posiciones del fondo local sin desglosar cada acción interna.</p>
+            </div>
+            <div>
+              <h4>Prospectos e informes trimestrales</h4>
+              <p>Cada ficha permite descargar el documento principal del prospecto registrado y el último informe trimestral disponible en el RNVI de SUGEVAL. Consultá siempre los documentos oficiales antes de invertir.</p>
+            </div>
+            <div class="guia-wide">
+              <h4>Monto total del fondo e inversionistas</h4>
+              <p>El <strong>monto total</strong> corresponde al <em>activo neto</em> (patrimonio administrado del fondo en su moneda, sumando todas las series en fondos seriados). La cantidad de <strong>inversionistas</strong> corresponde al indicador oficial de <em>cuentas abiertas</em> reportado por cada SAFI (fondos abiertos) o por las entidades de custodia (fondos cerrados); una misma persona o empresa puede mantener más de una cuenta.</p>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- ==================== PÁGINA DE DETALLE DEL FONDO ==================== -->
+      <section id="paginaFondo" hidden aria-labelledby="nombre">
+        <div class="ficha-nav">
+          <button type="button" id="volverListado" class="btn-volver">← Volver al explorador</button>
+          <span id="breadcrumbFondo" class="breadcrumb"></span>
+        </div>
+
+        <article class="card ficha-hero">
+          <div class="ficha-hero-top">
+            <div>
+              <div id="badgesFondo" class="badges-fila"></div>
+              <h1 id="nombre" class="ficha-titulo"></h1>
+              <p id="identidad" class="ficha-sub"></p>
+              <div id="selectorSeries" class="series-fila" hidden></div>
+            </div>
+            <div class="ficha-cta-col">
+              <button type="button" id="proyectar" class="btn-primario btn-lg">Proyectar con este fondo</button>
+            </div>
+          </div>
+
+          <div class="ficha-documentos" id="documentosFondo" aria-label="Documentos descargables del fondo"></div>
+        </article>
+
+        <section class="ficha-kpis" id="kpisFondo" aria-label="Indicadores principales"></section>
+
+        <!-- Gráfico de líneas: Rendimientos por semestre -->
+        <section class="card ficha-semestres" aria-labelledby="tituloSemestres">
+          <div class="head">
+            <div>
+              <h2 id="tituloSemestres">Evolución de rendimientos por semestre</h2>
+              <p class="sub">Rendimiento total a 12 meses registrado al cierre de cada semestre (S1: junio · S2: diciembre).</p>
+            </div>
+            <div id="rangoSemestres" class="segmented" role="group" aria-label="Ventana de semestres"></div>
+          </div>
+          <div id="statsSemestres" class="stats-semestres"></div>
+          <div id="contenedorSemestres" class="grafico-semestres-wrap">
+            <svg id="graficoSemestres" role="img" aria-label="Gráfico de líneas de rendimientos semestrales del fondo"></svg>
+            <div id="tooltipSemestre" class="tooltip-flotante" hidden></div>
+          </div>
+          <p id="vacioSemestres" class="sin-datos-msg" hidden></p>
+          <details id="tablaSemestresWrap" class="tabla-semestres-details" hidden>
+            <summary>Ver valores exactos por semestre</summary>
+            <div class="scroll-mini">
+              <table class="tabla-mini">
+                <thead><tr><th>Semestre</th><th>Fecha de corte</th><th>Rendimiento 12m</th><th>Var. vs anterior</th></tr></thead>
+                <tbody id="tablaSemestresBody"></tbody>
+              </table>
+            </div>
+          </details>
+        </section>
+
+        <div class="ficha-grid">
+          <div class="ficha-col-principal">
+            <section class="card">
+              <h2>¿En qué invierte?</h2>
+              <div id="coincidenciaCartera" class="alerta-coincidencia" hidden></div>
+              <div id="carteraFicha"></div>
+            </section>
+
+            <section class="card">
+              <h2>Rendimiento por plazo</h2>
+              <p class="sub">Comparación entre el rendimiento total a 12 meses y el rendimiento anual compuesto estimado a 3, 5 y 10 años.</p>
+              <div id="barras"></div>
+              <small id="notaPlazos"></small>
+            </section>
+          </div>
+
+          <aside class="ficha-col-lateral">
+            <section class="card">
+              <h2>Riesgo y calificación</h2>
+              <div id="riesgoFicha" class="riesgo-fondo"></div>
+              <details id="notaOficial" open>
+                <summary>Calificación de agencia calificadora</summary>
+                <p></p>
+              </details>
+            </section>
+
+            <section class="card">
+              <h2>Ficha técnica</h2>
+              <dl id="detalle"></dl>
+              <details id="plazoReembolso" class="reembolso-detalle" hidden>
+                <summary>Condiciones de reembolso (prospecto)</summary>
+                <p></p>
+              </details>
+              <p id="notas" class="notas-ficha"></p>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==================== SIMULADOR DE PROYECCIÓN ==================== -->
+      <section id="simulador" class="card simulador-card" hidden>
+        <div class="head simulador-head">
+          <div>
+            <span class="eyebrow">Simulador ilustrativo · 100 % privado en tu navegador</span>
+            <h2>¿Cuánto podría acumular mi inversión?</h2>
+            <p class="sub">Probá con el rendimiento histórico del fondo o con supuestos por clase de activo de su cartera actual. Tus montos no salen de tu dispositivo.</p>
+          </div>
+        </div>
         <form id="plan">
           <div class="campos">
             <label>Moneda
@@ -76,7 +366,10 @@
             <div>Cargos descontados aparte<strong id="cargos"></strong></div>
           </div>
           <p id="supuestos"></p>
-          <div class="leyenda"><span>━ Saldo al retirar</span><span>┄ Aportes acumulados</span></div>
+          <div class="leyenda">
+            <span class="leg-crc">━ Saldo al retirar</span>
+            <span class="leg-usd">┄ Aportes acumulados</span>
+          </div>
           <svg id="curva" role="img" aria-label="Evolución anual del saldo y los aportes. Usá el control de año para consultar los valores."></svg>
           <label id="inspector"><output id="lectura" for="anioVista"></output>
             <input type="range" min="0" id="anioVista" aria-label="Año de la proyección">
@@ -84,65 +377,13 @@
           <small>Estimación nominal con reinversión, aportes al final de cada mes y tasa constante. No predice el mercado ni contempla inflación, impuestos personales o variaciones cambiarias.</small>
         </div>
       </section>
-      <div id="comparador">
-      <form id="filtros">
-        <label>Buscar<input type="search" id="buscar" placeholder="Fondo, código o serie"></label>
-        <label>Moneda<select id="Moneda"><option value="">Ambas monedas</option></select></label>
-        <label>Administradora<select id="SAFI"><option value="">Todas las SAFI</option></select></label>
-        <label>Tipo<select id="Tipo"><option value="">Todos los tipos</option></select></label>
-        <label>Objetivo<select id="Objetivo"><option value="">Todos los objetivos</option></select></label>
-        <button type="reset">Limpiar filtros</button>
-      </form>
-      <section class="card">
-        <div class="head"><h2>Rendimiento y riesgo</h2>
-          <div id="periodos" role="group" aria-label="Plazo del rendimiento"></div>
-        </div>
-        <p id="ayuda"></p>
-        <div class="head">
-          <div class="leyenda"><span>● Colones</span> <span>◆ Dólares</span></div>
-          <label>Comparar con
-            <select id="eje">
-              <option value="VolatilidadValorAnualizadaPct">Volatilidad anualizada</option>
-              <option value="ComisionAdministracionActivoPct">Comisión de administración</option>
-              <option value="CaidaMaxValorPct">Magnitud de la caída máxima</option>
-            </select>
-          </label>
-        </div>
-        <div id="grafico"><svg id="mapa" aria-label="Diagrama de dispersión. Los mismos valores están en la tabla."></svg>
-          <div id="tooltip" hidden></div>
-        </div>
-        <small id="cobertura"></small>
-      </section>
-      <section class="card lista">
-        <div class="head"><h2>Todos los fondos</h2><strong id="total" aria-live="polite"></strong></div>
-        <p>Seleccioná un fondo para ver su ficha. Tocá los encabezados para ordenar. La escala de 1 a 7 mide cuánto varió el valor de la participación, no la solvencia.</p>
-        <div class="scroll" tabindex="0" role="region" aria-label="Tabla de fondos">
-          <table><thead><tr id="columnas"></tr></thead><tbody id="filas"></tbody></table>
-        </div>
-        <p id="vacio" hidden>No hay coincidencias. Probá con otros filtros.</p>
-      </section>
-      <details class="card"><summary>Cómo interpretar los datos</summary>
-        <p>Una serie es una clase del mismo fondo y puede tener otra comisión o rendimiento. Cada punto representa una fila de la tabla. Un guion indica que no hay un dato comparable, no que sea cero.</p>
-        <p>El rendimiento a 12 meses es el total publicado. Para 3, 5 y 10 años estimamos una tasa anual compuesta con un rendimiento de 12 meses por año. Los cortes pueden diferir unos días. Los valores no se convierten entre monedas.</p>
-        <p>La volatilidad mide la variación del valor de la participación. La caída máxima mide cuánto bajó desde un máximo previo. Ambas usan el historial diario disponible, que varía por fondo, sin ajustar por distribuciones. No equivalen al riesgo de perder el capital.</p>
-        <p>La escala visual es orientativa, no una calificación oficial. Los niveles 2 a 7 comienzan en 0,5 %, 2 %, 5 %, 10 %, 15 % y 25 % de volatilidad anualizada. El nivel 1 está por debajo de 0,5 %. Un nivel bajo no garantiza que puedas retirar el dinero ni que el fondo pueda pagar sus deudas.</p>
-        <p>La comisión sobre activo neto no representa todos los costos. No la restés automáticamente del rendimiento publicado. Las notas de riesgo dependen de la escala y la calificadora; no garantizan resultados.</p>
-      </details>
-      </div>
     </div>
   </main>
-  <footer class="wrap">Proyecto independiente con datos de <a href="https://www.sugeval.fi.cr/">SUGEVAL</a> y <a href="https://www.fondoscostarica.com/estadisticas/">CAFI</a>. No es asesoría financiera. El rendimiento pasado no garantiza resultados futuros.</footer>
-  <dialog id="ficha" aria-labelledby="nombre">
-    <form method="dialog"><button aria-label="Cerrar ficha">Cerrar ×</button></form>
-    <small id="identidad"></small><h2 id="nombre"></h2>
-    <button id="proyectar">Proyectar con este fondo</button>
-    <h3>¿En qué invierte?</h3>
-    <div id="carteraFicha"></div>
-    <div id="riesgoFicha" class="riesgo-fondo"></div>
-    <details id="notaOficial"><summary>Ver calificación de la agencia</summary><p></p></details>
-    <h3>Rendimiento por plazo</h3><div id="barras"></div>
-    <small>3, 5 y 10 años: rendimiento anual compuesto estimado.</small>
-    <dl id="detalle"></dl><p id="notas"></p>
-  </dialog>
+
+  <footer class="wrap pie">
+    <span>Proyecto independiente con datos públicos de <a href="https://www.sugeval.fi.cr/" target="_blank" rel="noopener">SUGEVAL</a> y <a href="https://www.fondoscostarica.com/estadisticas/" target="_blank" rel="noopener">CAFI</a>.</span>
+    <span>No es asesoría financiera. El rendimiento pasado no garantiza resultados futuros.</span>
+  </footer>
 </body>
 </html>
+
