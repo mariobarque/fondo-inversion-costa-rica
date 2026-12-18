@@ -156,8 +156,9 @@ const SINONIMOS = {
   depositos: ["deposito"]
 };
 
+const ORDEN_DEFAULT = "ActivoNetoFondoMilesCRC";
 let datos = [], visibles = [];
-let plazo = Object.keys(plazos)[0], orden = plazo, asc = false;
+let plazo = Object.keys(plazos)[0], orden = ORDEN_DEFAULT, asc = false;
 let vistaActual = "tarjetas";
 let fondoActual = null;
 let rangoSemestres = 10;
@@ -1095,9 +1096,9 @@ function grafico() {
 function actualizarOpcionesOrden(tieneInstrumento) {
   const sel = porId("ordenSelect");
   const opciones = [
+    ["ActivoNetoFondoMilesCRC:desc", "Mayor monto total"],
     [plazo + ":desc", `Mayor rendimiento (${plazos[plazo]})`],
     [plazo + ":asc", `Menor rendimiento (${plazos[plazo]})`],
-    ["ActivoNetoFondoMilesCRC:desc", "Mayor monto total"],
     ["Cuentas:desc", "Más inversionistas"],
     ["nivel:asc", "Menor riesgo (1 → 7)"],
     ["nivel:desc", "Mayor riesgo (7 → 1)"],
@@ -1113,7 +1114,7 @@ function actualizarOpcionesOrden(tieneInstrumento) {
   if ([...sel.options].some(o => o.value === actual)) {
     sel.value = actual;
   } else if (orden === "coincidencia" && !tieneInstrumento) {
-    orden = plazo;
+    orden = ORDEN_DEFAULT;
     asc = false;
     sel.value = `${orden}:desc`;
   } else {
@@ -1356,7 +1357,7 @@ function render() {
     orden = "coincidencia";
     asc = false;
   } else if (!tieneInst && teniaBusquedaInstrumento && orden === "coincidencia") {
-    orden = plazo;
+    orden = ORDEN_DEFAULT;
     asc = false;
   }
   teniaBusquedaInstrumento = tieneInst;
@@ -1567,9 +1568,8 @@ function iniciar() {
       porId("periodos").querySelector("[aria-pressed=true]").setAttribute("aria-pressed", false);
       boton.setAttribute("aria-pressed", true);
       plazo = k;
-      if (orden !== "coincidencia") {
+      if (Object.keys(plazos).includes(orden)) {
         orden = k;
-        asc = false;
       }
       render();
     };
